@@ -1,0 +1,109 @@
+# Orte der Europakarte
+# Küsten: Natural Earth land 1:50m (gemeinfrei) über das npm-Paket world-atlas 2.0.2 (ISC), vereinfacht und projiziert
+# (Plattkarte, Längengrade mit cos 47,5° gestaucht; x = (Länge - -11) * 19.6, y = (60 - Breite) * 29.0).
+# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden (Schema, Grenzen ungefähr), nach Fachliteratur
+# und frei lizenzierten Karten. Keine Schulatlanten abgezeichnet.
+- id: "tournai"
+  name: { "de": "Tournai", "en": "Tournai" }
+  x: 282.0
+  y: 272.6
+- id: "soissons"
+  name: { "de": "Soissons", "en": "Soissons" }
+  x: 280.9
+  y: 308.0
+- id: "reims"
+  name: { "de": "Reims (Taufe Chlodwigs)", "en": "Reims (Clovis's baptism)" }
+  x: 294.6
+  y: 311.8
+- id: "paris"
+  name: { "de": "Paris", "en": "Paris" }
+  x: 261.7
+  y: 323.1
+- id: "vouille"
+  name: { "de": "Vouillé", "en": "Vouillé" }
+  x: 218.9
+  y: 388.6
+- id: "zuelpich"
+  name: { "de": "Zülpich", "en": "Zülpich" }
+  x: 345.9
+  y: 269.7
+- id: "aachen"
+  name: { "de": "Aachen", "en": "Aachen" }
+  x: 334.8
+  y: 267.4
+- id: "paderborn"
+  name: { "de": "Paderborn", "en": "Paderborn" }
+  x: 387.1
+  y: 240.1
+- id: "verden"
+  name: { "de": "Verden", "en": "Verden" }
+  x: 396.5
+  y: 205.3
+- id: "pavia"
+  name: { "de": "Pavia", "en": "Pavia" }
+  x: 395.1
+  y: 429.5
+- id: "rom"
+  name: { "de": "Rom", "en": "Rome" }
+  x: 460.6
+  y: 524.9
+- id: "roncesvalles"
+  name: { "de": "Roncesvalles", "en": "Roncesvalles" }
+  x: 189.7
+  y: 492.4
+- id: "barcelona"
+  name: { "de": "Barcelona", "en": "Barcelona" }
+  x: 258.1
+  y: 539.7
+- id: "ingelheim"
+  name: { "de": "Ingelheim", "en": "Ingelheim" }
+  x: 373.4
+  y: 290.9
+- id: "regensburg"
+  name: { "de": "Regensburg", "en": "Regensburg" }
+  x: 452.8
+  y: 318.7
+- id: "konstantinopel"
+  name: { "de": "Konstantinopel", "en": "Constantinople" }
+  x: 783.6
+  y: 551.0
+- id: "verdun"
+  name: { "de": "Verdun", "en": "Verdun" }
+  x: 321.0
+  y: 314.4
+- id: "karthago"
+  name: { "de": "Karthago", "en": "Carthage" }
+  x: 417.5
+  y: 671.3
+- id: "ravenna"
+  name: { "de": "Ravenna", "en": "Ravenna" }
+  x: 454.7
+  y: 452.4
+- id: "toulouse"
+  name: { "de": "Toulouse", "en": "Toulouse" }
+  x: 243.8
+  y: 475.6
+- id: "magdeburg"
+  name: { "de": "Magdeburg", "en": "Magdeburg" }
+  x: 443.5
+  y: 228.5
+- id: "lechfeld"
+  name: { "de": "Lechfeld", "en": "Lechfeld" }
+  x: 428.3
+  y: 339.3
+- id: "worms"
+  name: { "de": "Worms", "en": "Worms" }
+  x: 379.5
+  y: 300.7
+- id: "nimwegen"
+  name: { "de": "Nimwegen", "en": "Nijmegen" }
+  x: 330.3
+  y: 236.6
+- id: "quedlinburg"
+  name: { "de": "Quedlinburg", "en": "Quedlinburg" }
+  x: 434.1
+  y: 238.1
+- id: "tours"
+  name: { "de": "Tours", "en": "Tours" }
+  x: 229.1
+  y: 365.7

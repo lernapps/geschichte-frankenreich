@@ -1,0 +1,278 @@
+# Gebiete der Europakarte (grob gezeichnet)
+# Küsten: Natural Earth land 1:50m (gemeinfrei) über das npm-Paket world-atlas 2.0.2 (ISC), vereinfacht und projiziert
+# (Plattkarte, Längengrade mit cos 47,5° gestaucht; x = (Länge - -11) * 19.6, y = (60 - Breite) * 29.0).
+# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden (Schema, Grenzen ungefähr), nach Fachliteratur
+# und frei lizenzierten Karten. Keine Schulatlanten abgezeichnet.
+- id: "roemisch375"
+  name: { "de": "Römisches Reich", "en": "Roman Empire" }
+  kuerzel: "R"
+  muster: 1
+  pfad: "M0.0 139.2L186.2 139.2L297.9 226.2L333.2 237.8L352.8 263.9L376.3 287.1L368.5 330.6L364.6 359.6L401.8 359.6L411.6 339.3L452.8 319.0L537.0 342.2L588.0 356.7L617.4 426.3L656.6 443.7L797.7 426.3L797.7 493.0L999.6 493.0L999.6 725.0L0.0 725.0Z"
+  x: 254.8
+  y: 435.0
+- id: "germanen375"
+  name: { "de": "Germanische Stämme", "en": "Germanic tribes" }
+  kuerzel: "G"
+  muster: 4
+  pfad: "M313.6 188.5L372.4 72.5L490.0 101.5L588.0 145.0L686.0 232.0L686.0 324.8L548.8 310.3L452.8 307.4L411.6 336.4L401.8 353.8L366.5 353.8L376.3 284.2L352.8 261.0L333.2 234.9Z"
+  x: 450.8
+  y: 217.5
+- id: "goten375"
+  name: { "de": "Goten", "en": "Goths" }
+  kuerzel: "T"
+  muster: 2
+  pfad: "M686.0 330.6L882.0 313.2L960.4 365.4L921.2 429.2L803.6 420.5L686.0 391.5Z"
+  x: 803.6
+  y: 348.0
+- id: "hunnen375"
+  name: { "de": "Hunnen", "en": "Huns" }
+  kuerzel: "H"
+  muster: 5
+  pfad: "M929.0 203.0L999.6 203.0L999.6 388.6L929.0 365.4Z"
+  x: 966.3
+  y: 290.0
+- id: "westrom450"
+  name: { "de": "Weströmisches Reich", "en": "Western Roman Empire" }
+  kuerzel: "W"
+  muster: 1
+  pfad: "M239.1 295.8L294.0 290.0L323.4 333.5L323.4 377.0L337.1 406.0L360.6 400.2L356.7 469.8L294.0 484.3L286.2 420.5L264.6 362.5L225.4 333.5ZM360.6 446.6L395.9 391.5L454.7 382.8L488.0 388.6L539.0 400.2L595.8 411.8L595.8 507.5L584.1 580.0L539.0 626.4L517.4 681.5L454.7 684.4L415.5 493.0L388.1 458.2ZM450.8 614.8L529.2 614.8L529.2 687.3L450.8 687.3Z"
+  x: 431.2
+  y: 464.0
+- id: "ostrom"
+  name: { "de": "Oströmisches Reich (Byzanz)", "en": "Eastern Roman Empire (Byzantium)" }
+  kuerzel: "O"
+  muster: 6
+  pfad: "M595.8 420.5L617.4 426.3L656.6 443.7L797.7 426.3L797.7 493.0L999.6 493.0L999.6 725.0L595.8 725.0L595.8 507.5Z"
+  x: 803.6
+  y: 585.8
+- id: "westgoten"
+  name: { "de": "Westgoten", "en": "Visigoths" }
+  kuerzel: "W"
+  muster: 2
+  pfad: "M0.0 469.8L172.5 368.3L245.0 388.6L301.8 455.3L305.8 493.0L282.2 510.4L278.3 638.0L186.2 690.2L109.8 696.0L0.0 696.0Z"
+  x: 152.9
+  y: 580.0
+- id: "vandalen"
+  name: { "de": "Vandalen", "en": "Vandals" }
+  kuerzel: "V"
+  muster: 3
+  pfad: "M372.4 655.4L443.0 655.4L443.0 725.0L372.4 725.0Z"
+  x: 388.1
+  y: 704.7
+- id: "burgunder"
+  name: { "de": "Burgunder", "en": "Burgundians" }
+  kuerzel: "B"
+  muster: 5
+  pfad: "M301.8 353.8L356.7 377.0L358.7 429.2L319.5 464.0L299.9 440.8Z"
+  x: 333.2
+  y: 411.8
+- id: "franken450"
+  name: { "de": "Franken", "en": "Franks" }
+  kuerzel: "F"
+  muster: 1
+  pfad: "M264.6 284.2L278.3 249.4L321.4 223.3L372.4 281.3L343.0 313.2L284.2 310.3Z"
+  x: 301.8
+  y: 269.7
+- id: "angelsachsen"
+  name: { "de": "Angelsachsen", "en": "Anglo-Saxons" }
+  kuerzel: "A"
+  muster: 4
+  pfad: "M192.1 272.6L250.9 255.2L250.9 185.6L188.2 185.6L160.7 232.0L172.5 272.6Z"
+  x: 211.7
+  y: 220.4
+- id: "hunnenreich"
+  name: { "de": "Hunnenreich", "en": "Hunnic Empire" }
+  kuerzel: "H"
+  muster: 5
+  pfad: "M529.2 342.2L656.6 333.5L695.8 406.0L607.6 440.8L548.8 411.8Z"
+  x: 617.4
+  y: 374.1
+- id: "ostgoten"
+  name: { "de": "Ostgoten", "en": "Ostrogoths" }
+  kuerzel: "O"
+  muster: 3
+  pfad: "M327.3 484.3L327.3 461.1L348.9 391.5L431.2 365.4L519.4 382.8L597.8 411.8L597.8 513.3L588.0 580.0L539.0 626.4L513.5 597.4L490.0 574.2L448.8 524.9L417.5 493.0L395.9 475.6L362.6 469.8ZM450.8 614.8L529.2 614.8L529.2 687.3L450.8 687.3Z"
+  x: 460.6
+  y: 484.3
+- id: "salier481"
+  name: { "de": "Reich Chlodwigs (Salische Franken)", "en": "Clovis's kingdom (Salian Franks)" }
+  kuerzel: "C"
+  muster: 1
+  pfad: "M260.7 287.1L278.3 255.2L317.5 246.5L329.3 275.5L323.4 301.6L294.0 307.4L274.4 301.6Z"
+  x: 294.0
+  y: 272.6
+- id: "syagrius"
+  name: { "de": "Römisches Restreich des Syagrius", "en": "Roman remnant under Syagrius" }
+  kuerzel: "S"
+  muster: 6
+  pfad: "M180.3 342.2L219.5 307.4L260.7 295.8L274.4 301.6L294.0 307.4L305.8 336.4L286.2 371.2L239.1 382.8L186.2 377.0Z"
+  x: 235.2
+  y: 350.9
+- id: "nordgallien"
+  name: { "de": "Nordgallien (fränkisch seit 486)", "en": "Northern Gaul (Frankish since 486)" }
+  kuerzel: "N"
+  muster: 1
+  pfad: "M180.3 342.2L219.5 307.4L260.7 295.8L274.4 301.6L294.0 307.4L305.8 336.4L286.2 371.2L239.1 382.8L186.2 377.0Z"
+  x: 235.2
+  y: 350.9
+- id: "alemannen"
+  name: { "de": "Alemannien (Nord)", "en": "Alemannia (north)" }
+  kuerzel: "A"
+  muster: 1
+  pfad: "M368.5 339.3L380.2 310.3L407.7 304.5L427.3 330.6L419.4 359.6L399.8 359.6L364.6 359.6Z"
+  x: 392.0
+  y: 321.9
+- id: "aquitanien"
+  name: { "de": "Aquitanien", "en": "Aquitaine" }
+  kuerzel: "Q"
+  muster: 1
+  pfad: "M172.5 368.3L239.1 379.9L270.5 420.5L264.6 466.9L254.8 493.0L250.9 504.6L180.3 484.3Z"
+  x: 219.5
+  y: 446.6
+- id: "burgund534"
+  name: { "de": "Burgund", "en": "Burgundy" }
+  kuerzel: "U"
+  muster: 1
+  pfad: "M301.8 353.8L329.3 353.8L356.7 371.2L356.7 411.8L348.9 446.6L319.5 464.0L303.8 446.6L297.9 406.0Z"
+  x: 321.4
+  y: 391.5
+- id: "thueringen"
+  name: { "de": "Thüringen", "en": "Thuringia" }
+  kuerzel: "Z"
+  muster: 1
+  pfad: "M405.7 240.7L446.9 232.0L474.3 252.3L458.6 284.2L421.4 290.0L407.7 272.6Z"
+  x: 435.1
+  y: 252.3
+- id: "provence"
+  name: { "de": "Provence", "en": "Provence" }
+  kuerzel: "P"
+  muster: 1
+  pfad: "M309.7 487.2L358.7 475.6L354.8 449.5L319.5 464.0L303.8 464.0Z"
+  x: 329.3
+  y: 472.7
+- id: "bayern560"
+  name: { "de": "Bayern (abhängig)", "en": "Bavaria (dependent)" }
+  kuerzel: "Y"
+  muster: 1
+  pfad: "M427.3 324.8L452.8 313.2L486.1 330.6L484.1 365.4L435.1 374.1L417.5 362.5Z"
+  x: 450.8
+  y: 339.3
+- id: "frk768"
+  name: { "de": "Frankenreich", "en": "Frankish kingdom" }
+  kuerzel: "F"
+  muster: 1
+  pfad: "M107.8 330.6L180.3 290.0L248.9 261.0L280.3 240.7L323.4 191.4L372.4 188.5L388.1 232.0L411.6 246.5L470.4 252.3L458.6 284.2L427.3 324.8L417.5 365.4L360.6 406.0L354.8 461.1L327.3 487.2L278.3 510.4L250.9 507.5L180.3 484.3L147.0 406.0L107.8 377.0Z"
+  x: 245.0
+  y: 377.0
+- id: "sachsen"
+  name: { "de": "Sachsen", "en": "Saxony" }
+  kuerzel: "S"
+  muster: 4
+  pfad: "M372.4 188.5L388.1 232.0L411.6 246.5L443.0 249.4L443.0 179.8L411.6 165.3L382.2 174.0Z"
+  x: 401.8
+  y: 220.4
+- id: "bayern768"
+  name: { "de": "Bayern", "en": "Bavaria" }
+  kuerzel: "Y"
+  muster: 3
+  pfad: "M427.3 324.8L452.8 310.3L486.1 330.6L488.0 382.8L454.7 382.8L419.4 388.6L417.5 362.5Z"
+  x: 456.7
+  y: 336.4
+- id: "langobarden"
+  name: { "de": "Langobarden", "en": "Lombards" }
+  kuerzel: "L"
+  muster: 2
+  pfad: "M352.8 458.2L356.7 406.0L395.9 391.5L454.7 382.8L488.0 388.6L484.1 420.5L462.6 437.9L454.7 461.1L439.0 487.2L433.2 510.4L411.6 498.8L382.2 475.6Z"
+  x: 427.3
+  y: 423.4
+- id: "papst"
+  name: { "de": "Kirchenstaat (Papst)", "en": "Papal territory" }
+  kuerzel: "K"
+  muster: 5
+  pfad: "M427.3 504.6L462.6 455.3L478.2 464.0L486.1 507.5L478.2 545.2L443.0 533.6Z"
+  x: 460.6
+  y: 516.2
+- id: "byzanz800"
+  name: { "de": "Byzanz", "en": "Byzantium" }
+  kuerzel: "Z"
+  muster: 6
+  pfad: "M595.8 507.5L656.6 443.7L797.7 426.3L797.7 493.0L999.6 493.0L999.6 725.0L595.8 725.0L588.0 580.0Z"
+  x: 725.2
+  y: 568.4
+- id: "italien774"
+  name: { "de": "Reich der Langobarden (fränkisch seit 774)", "en": "Lombard kingdom (Frankish since 774)" }
+  kuerzel: "I"
+  muster: 1
+  pfad: "M352.8 458.2L356.7 406.0L395.9 391.5L454.7 382.8L488.0 388.6L484.1 420.5L462.6 437.9L454.7 461.1L439.0 487.2L433.2 510.4L411.6 498.8L382.2 475.6Z"
+  x: 427.3
+  y: 423.4
+- id: "sachsen-fr"
+  name: { "de": "Sachsen (unterworfen)", "en": "Saxony (conquered)" }
+  kuerzel: "S"
+  muster: 1
+  pfad: "M372.4 188.5L388.1 232.0L411.6 246.5L443.0 249.4L443.0 179.8L411.6 165.3L382.2 174.0Z"
+  x: 401.8
+  y: 220.4
+- id: "bayern-fr"
+  name: { "de": "Bayern (fränkisch seit 788)", "en": "Bavaria (Frankish since 788)" }
+  kuerzel: "Y"
+  muster: 1
+  pfad: "M427.3 324.8L452.8 310.3L486.1 330.6L488.0 382.8L454.7 382.8L419.4 388.6L417.5 362.5Z"
+  x: 456.7
+  y: 336.4
+- id: "awarenmark"
+  name: { "de": "Awarenmark", "en": "Avar March" }
+  kuerzel: "M"
+  muster: 1
+  pfad: "M488.0 382.8L486.1 330.6L548.8 330.6L556.6 388.6L521.4 406.0Z"
+  x: 521.4
+  y: 371.2
+- id: "spanische-mark"
+  name: { "de": "Spanische Mark", "en": "Spanish March" }
+  kuerzel: "M"
+  muster: 1
+  pfad: "M180.3 484.3L250.9 504.6L280.3 510.4L278.3 545.2L233.2 553.9L207.8 533.6Z"
+  x: 243.0
+  y: 524.9
+- id: "westfranken"
+  name: { "de": "Westfrankenreich", "en": "West Frankish kingdom" }
+  kuerzel: "W"
+  muster: 1
+  pfad: "M107.8 333.5L180.3 290.0L248.9 261.0L282.2 252.3L294.0 275.5L309.7 310.3L317.5 342.2L313.6 391.5L305.8 435.0L309.7 469.8L280.3 510.4L250.9 507.5L180.3 484.3L147.0 406.0L107.8 377.0Z"
+  x: 245.0
+  y: 377.0
+- id: "mittelreich"
+  name: { "de": "Mittelreich (Lothar)", "en": "Middle kingdom (Lothair)" }
+  kuerzel: "M"
+  muster: 2
+  pfad: "M294.0 275.5L282.2 252.3L297.9 223.3L327.3 191.4L356.7 191.4L350.8 226.2L352.8 261.0L374.4 290.0L376.3 319.0L366.5 342.2L364.6 359.6L382.2 365.4L395.9 391.5L419.4 388.6L454.7 382.8L488.0 388.6L484.1 420.5L462.6 437.9L454.7 464.0L439.0 487.2L433.2 510.4L411.6 498.8L382.2 475.6L360.6 475.6L309.7 469.8L305.8 435.0L313.6 391.5L317.5 342.2L309.7 310.3Z"
+  x: 343.0
+  y: 362.5
+- id: "ostfranken"
+  name: { "de": "Ostfrankenreich", "en": "East Frankish kingdom" }
+  kuerzel: "O"
+  muster: 3
+  pfad: "M356.7 232.0L376.3 188.5L411.6 171.1L443.0 176.9L454.7 214.6L468.4 249.4L462.6 278.4L480.2 313.2L486.1 333.5L488.0 382.8L454.7 382.8L419.4 388.6L397.9 391.5L382.2 365.4L364.6 359.6L378.3 321.9L376.3 290.0L352.8 263.9L348.9 232.0Z"
+  x: 441.0
+  y: 281.3
+- id: "hrr962"
+  name: { "de": "Heiliges Römisches Reich (seit 962)", "en": "Holy Roman Empire (from 962)" }
+  kuerzel: "H"
+  muster: 3
+  pfad: "M292.0 275.5L282.2 252.3L297.9 223.3L327.3 191.4L376.3 182.7L411.6 159.5L450.8 168.2L493.9 188.5L501.8 246.5L501.8 304.5L490.0 339.3L488.0 388.6L454.7 382.8L419.4 388.6L397.9 391.5L364.6 359.6L366.5 342.2L317.5 342.2L309.7 310.3ZM350.8 458.2L352.8 406.0L395.9 391.5L454.7 382.8L488.0 388.6L484.1 420.5L462.6 437.9L454.7 461.1L439.0 487.2L433.2 510.4L415.5 487.2L399.8 466.9L360.6 466.9Z"
+  x: 441.0
+  y: 290.0
+- id: "westfranken962"
+  name: { "de": "Westfrankenreich", "en": "West Frankish kingdom" }
+  kuerzel: "W"
+  muster: 2
+  pfad: "M107.8 333.5L180.3 290.0L248.9 261.0L282.2 252.3L292.0 275.5L309.7 310.3L317.5 342.2L313.6 391.5L305.8 435.0L309.7 469.8L280.3 510.4L250.9 507.5L180.3 484.3L147.0 406.0L107.8 377.0Z"
+  x: 245.0
+  y: 377.0
+- id: "burgund962"
+  name: { "de": "Königreich Burgund", "en": "Kingdom of Burgundy" }
+  kuerzel: "B"
+  muster: 5
+  pfad: "M317.5 342.2L366.5 342.2L364.6 359.6L397.9 391.5L352.8 406.0L350.8 458.2L360.6 466.9L309.7 469.8L305.8 435.0L313.6 391.5Z"
+  x: 321.4
+  y: 411.8
