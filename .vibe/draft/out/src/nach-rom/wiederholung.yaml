@@ -1,0 +1,148 @@
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Wiederholung zu Epochen, Limes und frühem Christentum, bevor es um Völkerwanderung und Frankenreich geht."
+  en: "A reminder of periods, the limes and early Christianity before we turn to the Migration Period and the Frankish kingdom."
+recap:
+- geschichte/epochen
+- geschichte/limes
+- geschichte/christen-im-roemischen-reich
+blocks:
+- type: section
+  id: wiederholung
+  title:
+    de: Kannst du das schon?
+    en: Can you do this already?
+  blocks:
+  - type: text
+    text:
+      de: |
+        **Leitfrage dieses Kapitels: Was blieb vom Römischen Reich, als es im Westen zerfiel, und wer führte es weiter?**
+
+        Der Zeitstrahl zeigt, wo wir sind: Das Mittelalter beginnt. Davor stehen die Explainer über Ägypten, Griechenland und Rom.
+      en: |
+        **Key question of this chapter: What was left of the Roman Empire when it fell apart in the west, and who carried it on?**
+
+        The timeline shows where we are: the Middle Ages begin. Before it come the explainers on Egypt, Greece and Rome.
+  - type: vue-component
+    component: ZeitstrahlAnzeige
+    props:
+      massstab: gross
+      abschnitt:
+        von: 375
+        bis: 751
+        name:
+          de: Nach dem Ende Roms
+          en: After the end of Rome
+      frueher:
+      - name:
+          de: Ägypten
+          en: Egypt
+        jahr: -3000
+      - name:
+          de: Griechenland
+          en: Greece
+        jahr: -800
+      - name:
+          de: Rom
+          en: Rome
+        jahr: -753
+      ereignisse:
+      - name:
+          de: Ende des Weströmischen Reiches
+          en: End of the Western Roman Empire
+        jahr: 476
+      - name:
+          de: Taufe Chlodwigs
+          en: Baptism of Clovis
+        jahr: 500
+      texte:
+        massstab:
+          de: "Maßstab: große Zeitleiste"
+          en: "Scale: long timeline"
+        kaestchen:
+          de: ""
+          en: ""
+        satz:
+          de: "Zeitstrahl: Das Kapitel „Nach dem Ende Roms“ reicht von 375 bis 751 und liegt am Anfang des Mittelalters, nach Ägypten, Griechenland und Rom."
+          en: "Timeline: the chapter “After the end of Rome” runs from 375 to 751 and lies at the start of the Middle Ages, after Egypt, Greece and Rome."
+        ur:
+          de: Ur­ge­schich­te
+          en: Pre­his­tory
+        antike:
+          de: Antike
+          en: Ancient times
+        mittelalter:
+          de: Mittel­alter
+          en: Middle Ages
+        neuzeit:
+          de: Neuzeit
+          en: Modern times
+        schrift:
+          de: ca. 3000 v. Chr.
+          en: about 3000 BC
+        christi:
+          de: Christi Geburt
+          en: Birth of Christ
+        heute:
+          de: heute
+          en: today
+        vChr:
+          de: v. Chr.
+          en: BC
+        ereignisse:
+          de: "Eingetragen:"
+          en: "Marked:"
+        davor:
+          de: "Davor schon eingetragen:"
+          en: "Already marked before:"
+    nojs:
+      de: "Zeitstrahl mit vier Epochen. Hervorgehoben ist der Abschnitt von 375 bis 751 am Anfang des Mittelalters. Eingetragen sind 476 (Ende des Weströmischen Reiches) und um 500 (Taufe Chlodwigs). Davor: Ägypten, Griechenland und Rom."
+      en: "Timeline with four periods. The section from 375 to 751 at the start of the Middle Ages is marked. Marked: 476 (end of the Western Roman Empire) and about 500 (baptism of Clovis). Before it: Egypt, Greece and Rome."
+  - type: text
+    text:
+      de: |
+        Drei Dinge brauchst du für dieses Kapitel:
+
+        - **Epochen** (Epochen der Geschichte): Ich kann die Epochen Urgeschichte, Antike, Mittelalter und Neuzeit in die richtige Reihenfolge bringen und ungefähr datieren. Das Mittelalter beginnt um 500.
+        - **Limes** (Limes: Römer und Germanen): Ich kann erklären, was der Limes war und wie Römer und Germanen an dieser Grenze zusammenlebten und Handel trieben.
+        - **Christen im Römischen Reich**: Ich kann beschreiben, wie die Christen im Römischen Reich erst verfolgt wurden und das Christentum dann Staatsreligion wurde.
+      en: |
+        You need three things for this chapter:
+
+        - **Periods** (Historical periods): I can put the periods Prehistory, Ancient times, the Middle Ages and Modern times in order and date them roughly. The Middle Ages begin about AD 500.
+        - **Limes** (The Roman frontier): I can explain what the limes was and how Romans and Germanic peoples lived and traded together at this frontier.
+        - **Christians in the Roman Empire**: I can describe how Christians were first persecuted in the Roman Empire and how Christianity then became the state religion.
+  - type: self-test
+    question:
+      de: Der Limes war die Grenze des Römischen Reiches. Wer lebte auf der anderen Seite?
+      en: The limes was the frontier of the Roman Empire. Who lived on the other side?
+    options:
+    - text:
+        de: "Germanische Stämme, die oft mit den Römern Handel trieben"
+        en: Germanic tribes that often traded with the Romans
+      correct: true
+      info:
+        de: "Richtig: An der Grenze gab es Handel, aber auch Kämpfe."
+        en: "Right: there was trade at the frontier, but also fighting."
+    - text:
+        de: "Nur Wüste, es lebte dort niemand"
+        en: "Only desert, nobody lived there"
+      correct: false
+      info:
+        de: "Nördlich des Limes lebten viele Menschen, die Römer nannten sie Germanen."
+        en: Many people lived north of the limes. The Romans called them Germani.
+    - text:
+        de: Die Griechen
+        en: The Greeks
+      correct: false
+      info:
+        de: "Die Griechen lebten im Osten und im Süden, nicht jenseits des Limes im Norden."
+        en: "The Greeks lived in the east and south, not beyond the limes in the north."
+    right:
+      de: Gut. Dann kannst du weiterlesen.
+      en: Good. Then you can read on.
+    wrong:
+      de: "Lies noch einmal bei „Limes: Römer und Germanen“ nach."
+      en: Read “The Roman frontier (limes)” again.

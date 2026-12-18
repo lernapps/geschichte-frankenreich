@@ -1,0 +1,406 @@
+title:
+  de: "Von Karl zu Otto: das Heilige Römische Reich"
+  en: "From Charlemagne to Otto: the Holy Roman Empire"
+description:
+  de: "Wie das Reich Karls 843 geteilt wurde und wie unter Otto dem Großen 962 das Heilige Römische Reich entstand, warum es mit dem Kaisertum verbunden war und was das heute noch bedeutet."
+  en: "How Charlemagne's empire was divided in 843 and how the Holy Roman Empire arose under Otto the Great in 962, why it was tied to the emperorship, and what it still means today."
+competencies:
+- heiliges-roemisches-reich
+blocks:
+- type: section
+  id: einstieg
+  title:
+    de: Ein Reich wird geteilt
+    en: An empire is divided
+  blocks:
+  - type: text
+    text:
+      de: |
+        Nach dieser Seite kannst du erklären, wie unter Otto dem Großen das Heilige Römische Reich entstand und warum es mit dem Kaisertum verbunden war. Karls Sohn Ludwig der Fromme regierte als Kaiser bis 840. Dann stritten seine Söhne. 843 teilten sie das Reich im Vertrag von Verdun in drei Teile. Schalte die Stände der Karte um.
+      en: |
+        After this page you can explain how the Holy Roman Empire arose under Otto the Great and why it was tied to the emperorship. Charles's son Louis the Pious ruled as emperor until 840. Then his sons quarrelled. In 843 they divided the empire into three parts in the Treaty of Verdun. Switch between the stages of the map.
+  - type: vue-component
+    component: KarteAnzeige
+    props:
+      grundkarte:
+        data: europa-grundkarte
+      gebiete:
+        data: europa-gebiete
+      orte:
+        data: europa-orte
+      start: '843'
+      staende:
+      - id: '843'
+        name:
+          de: '843'
+          en: '843'
+        gebiete:
+        - westfranken
+        - mittelreich
+        - ostfranken
+        orte:
+        - verdun
+        - aachen
+        satz:
+          de: "843: Das Reich ist in drei geteilt: das Westfrankenreich, das Mittelreich und das Ostfrankenreich."
+          en: "843: The empire is divided in three: the West Frankish kingdom, the Middle kingdom and the East Frankish kingdom."
+        ausschnitt:
+          west: -6
+          ost: 22
+          sued: 40
+          nord: 56
+      - id: '962'
+        name:
+          de: '962'
+          en: '962'
+        gebiete:
+        - westfranken962
+        - hrr962
+        - burgund962
+        orte:
+        - magdeburg
+        - rom
+        - lechfeld
+        satz:
+          de: "962: Otto I. ist Kaiser. Sein Reich umfasst das Ostfrankenreich und Italien. Daraus wird das Heilige Römische Reich."
+          en: "962: Otto I is emperor. His empire includes the East Frankish kingdom and Italy. This becomes the Holy Roman Empire."
+        ausschnitt:
+          west: -6
+          ost: 22
+          sued: 40
+          nord: 56
+      texte:
+        staende:
+          de: Stand der Karte
+          en: Stage of the map
+        gebiete:
+          de: "Gebiete:"
+          en: "Areas:"
+        orte:
+          de: "Orte:"
+          en: "Places:"
+        neu:
+          de: neu
+          en: new
+        neuLegende:
+          de: "Neu:"
+          en: "New:"
+        schmal:
+          de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+          en: "The letters are in the map, the names in the list."
+        karte:
+          de: Karte Europas mit der Teilung von 843 und dem Reich Ottos von 962.
+          en: "Map of Europe with the division of 843 and Otto's empire of 962."
+    nojs:
+      de: "Karte in zwei Ständen. 843: Westfrankenreich, Mittelreich und Ostfrankenreich. 962: Westfrankenreich, Königreich Burgund und das Reich Ottos I. mit Ostfranken und Italien."
+      en: "Map in two stages. 843: West Frankish kingdom, Middle kingdom and East Frankish kingdom. 962: West Frankish kingdom, Kingdom of Burgundy and the empire of Otto I with East Francia and Italy."
+  - id: hrr-teilung
+    type: single-choice
+    text:
+      de: Wie viele Teile entstanden 843 aus dem Reich?
+      en: Into how many parts was the empire divided in 843?
+    options:
+    - text:
+        de: Drei
+        en: Three
+      correct: true
+      info:
+        de: "Westfranken, Mittelreich und Ostfranken."
+        en: "West Francia, the Middle kingdom and East Francia."
+    - text:
+        de: Zwei
+        en: Two
+      correct: false
+      info:
+        de: Es waren drei Söhne und drei Teile.
+        en: There were three sons and three parts.
+    - text:
+        de: Vier
+        en: Four
+      correct: false
+      info:
+        de: Es waren drei Teile.
+        en: There were three parts.
+    explanation:
+      de: Die Teilung unter den Söhnen war ein altes fränkisches Erbrecht.
+      en: Dividing among the sons was an old Frankish rule of inheritance.
+- type: section
+  id: erklaerung
+  title:
+    de: Otto wird Kaiser
+    en: Otto becomes emperor
+  blocks:
+  - type: text
+    text:
+      de: |
+        Im Ostfrankenreich starben die Karolinger aus. Ab 919 wählten die Herzöge einen König aus dem Herzogtum Sachsen. Der zweite sächsische König, Otto I., siegte 955 auf dem Lechfeld über die Ungarn, die immer wieder ins Land einfielen. Das Heer rief ihn dort zum Kaiser aus. Er herrschte schon über Italien, und 962 krönte ihn der Papst in Rom zum **Kaiser**. Otto knüpfte damit an Karl den Großen an: Wer das fränkisch-deutsche Reich regierte und zum Kaiser gekrönt wurde, war auch der Schutzherr der Kirche.
+
+        So entstand das Reich, das später **Heiliges Römisches Reich** hieß. „Römisch“ wegen des Kaisertitels, „heilig“ wegen der Verbindung mit der Kirche. Den Namen gab es erst später. Das Reich bestand bis 1806.
+      en: |
+        In the East Frankish kingdom the Carolingians died out. From 919 the dukes elected a king from the duchy of Saxony. The second Saxon king, Otto I, defeated the Hungarians at the Lechfeld in 955; they kept raiding the land. The army proclaimed him emperor there. He already ruled over Italy, and in 962 the pope crowned him **emperor** in Rome. In doing so Otto took up where Charlemagne had left off: whoever ruled the Frankish-German empire and was crowned emperor was also the protector of the Church.
+
+        This is how the empire arose that was later called the **Holy Roman Empire**. “Roman” because of the imperial title, “holy” because of the link with the Church. The name came only later. The empire lasted until 1806.
+  - type: definition
+    term:
+      de: Heiliges Römisches Reich
+      en: Holy Roman Empire
+    explanation:
+      de: "Das Reich der Kaiser, die vom Papst in Rom gekrönt wurden, seit Otto dem Großen 962 bis 1806."
+      en: "The empire of the emperors crowned by the pope in Rome, from Otto the Great in 962 to 1806."
+  - type: definition
+    term:
+      de: Kaiser
+      en: Emperor
+    explanation:
+      de: Der oberste Herrscher über mehrere Reiche. Im Westen war es seit Karl dem Großen ein vom Papst gekrönter Herrscher.
+      en: "The highest ruler over several kingdoms. In the west, since Charlemagne, it was a ruler crowned by the pope."
+  - type: quote
+    text:
+      de: Das Heer rief den König nach dem Sieg zum Vater des Vaterlandes und zum Kaiser aus.
+      en: After the victory the army proclaimed the king father of the fatherland and emperor.
+    origin:
+      author:
+        de: Widukind von Corvey
+        en: Widukind von Corvey
+      work:
+        de: "Sachsengeschichte, Buch 3, Kapitel 49"
+        en: "History of the Saxons, book 3, chapter 49"
+      year:
+        de: um 968
+        en: about 968
+    source:
+      de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
+      en: "own translation from the Latin, by sense and shortened"
+    licence: CC0-1.0
+  - type: table
+    caption:
+      de: Quellenkärtchen zu Widukind von Corvey
+      en: Source card for Widukind of Corvey
+    header:
+    - de: Frage
+      en: Question
+    - de: Antwort
+      en: Answer
+    rowHeaders: true
+    rows:
+    - - de: Was?
+        en: What?
+      - de: de
+        en: en
+    - - de: Wer?
+        en: Who?
+      - de: de
+        en: en
+    - - de: Wann?
+        en: When?
+      - de: de
+        en: en
+    - - de: Für wen?
+        en: For whom?
+      - de: de
+        en: en
+    - - de: Warum?
+        en: Why?
+      - de: de
+        en: en
+    - - de: Überrest oder Tradition?
+        en: Unintentional or intentional?
+      - de: de
+        en: en
+- type: section
+  id: uebung
+  title:
+    de: Üben
+    en: Practise
+  blocks:
+  - id: hrr-reihenfolge
+    type: ordering
+    text:
+      de: "Bringe die Ereignisse in die richtige Reihenfolge, das Früheste zuerst."
+      en: "Put the events in the right order, the earliest first."
+    items:
+    - de: Karl der Große wird zum Kaiser gekrönt
+      en: Charlemagne is crowned emperor
+    - de: Die Söhne Ludwigs teilen das Reich
+      en: The sons of Louis divide the empire
+    - de: Otto I. besiegt die Ungarn auf dem Lechfeld
+      en: Otto I defeats the Hungarians at the Lechfeld
+    - de: Der Papst krönt Otto I. zum Kaiser
+      en: The pope crowns Otto I as emperor
+    explanation:
+      de: "800 Karl, 843 Teilung, 955 Lechfeld, 962 Kaiserkrönung Ottos."
+      en: "800 Charlemagne, 843 division, 955 Lechfeld, 962 Otto's imperial coronation."
+  - id: hrr-abstand
+    type: number
+    text:
+      de: "Karl wurde 800 Kaiser, Otto I. 962. Wie viele Jahre liegen dazwischen?"
+      en: "Charles became emperor in 800, Otto I in 962. How many years lie between?"
+    answer: 162
+    tolerance: 0
+    unit:
+      de: Jahre
+      en: years
+    explanation:
+      de: "962 minus 800 sind 162 Jahre. Die Kaiserwürde im Westen ruhte lange, bevor Otto sie erneuerte."
+      en: 962 minus 800 is 162 years. The emperorship in the west lay dormant for a long time before Otto renewed it.
+  - id: hrr-warum-roemisch
+    type: single-choice
+    text:
+      de: Warum hieß das Reich „Römisch“ und „Heilig“?
+      en: Why was the empire called “Roman” and “Holy”?
+    options:
+    - text:
+        de: "„Römisch“ wegen des Kaisertitels, „heilig“ wegen der Verbindung mit der Kirche."
+        en: "“Roman” because of the imperial title, “holy” because of the link with the Church."
+      correct: true
+      info:
+        de: "Ja, beides geht auf die Krönung durch den Papst zurück."
+        en: "Yes, both go back to the coronation by the pope."
+    - text:
+        de: Weil Rom die Hauptstadt war.
+        en: Because Rome was the capital.
+      correct: false
+      info:
+        de: Der Kaiser regierte nicht von Rom aus.
+        en: The emperor did not rule from Rome.
+    - text:
+        de: Weil die Römer das Reich zurückerobert hatten.
+        en: Because the Romans had reconquered the empire.
+      correct: false
+      info:
+        de: Das stimmt nicht. Es ging um den Titel.
+        en: That is not true. It was about the title.
+    explanation:
+      de: "Der Name kam später, aber er zeigt die Verbindung von Kaisertum und Kirche."
+      en: "The name came later, but it shows the link between emperorship and Church."
+  - id: hrr-orte
+    type: matching
+    text:
+      de: Was gehört zu welcher Zeit? Ordne zu.
+      en: What belongs to which time? Match.
+    pairs:
+    - left:
+        de: Verdun
+        en: Verdun
+      right:
+        de: Teilung des Reiches Karls
+        en: "Division of Charles's empire"
+    - left:
+        de: Lechfeld
+        en: Lechfeld
+      right:
+        de: Sieg Ottos über die Ungarn
+        en: "Otto's victory over the Hungarians"
+    - left:
+        de: Rom
+        en: Rome
+      right:
+        de: Krönung zum Kaiser
+        en: Coronation as emperor
+    explanation:
+      de: Die Orte merken sich die Etappen von Karl zu Otto.
+      en: The places help you remember the stages from Charles to Otto.
+  - id: hrr-name
+    type: true-false
+    text:
+      de: Den Namen „Heiliges Römisches Reich“ gab es schon bei Ottos Krönung 962.
+      en: "The name “Holy Roman Empire” already existed at Otto's coronation in 962."
+    answer: false
+    explanation:
+      de: "Falsch: Der Name kam erst später auf. Aber das Reich geht auf Otto zurück."
+      en: "False: the name came into use only later. But the empire goes back to Otto."
+- type: section
+  id: urteil
+  title:
+    de: Urteil zur Leitfrage
+    en: Verdict on the key question
+  blocks:
+  - type: text
+    text:
+      de: |
+        Die Leitfrage lautete: **War Karl wirklich „der Große“, und warum wurde er Kaiser?**
+
+        Antwort: Karl vergrößerte das Reich stark und ordnete es mit Grafen und Königsboten. Dafür nannten ihn viele „den Großen“. Er führte aber auch Kriege mit Zwang, und Quellen wie Alkuins Brief zeigen, dass das schon damals kritisiert wurde. Kaiser wurde er, weil der Papst einen Beschützer brauchte und Karl mächtig war. Daraus entstand eine Verbindung von Kaisertum und Kirche, die bis zu Otto und zum Heiligen Römischen Reich führte.
+      en: |
+        The key question was: **Was Charlemagne really “the Great”, and why did he become emperor?**
+
+        Answer: Charles greatly enlarged the empire and ordered it with counts and royal envoys. For this many called him “the Great”. But he also fought wars by force, and sources such as Alcuin's letter show that this was criticised even then. He became emperor because the pope needed a protector and Charles was powerful. This created a link between emperorship and Church which led to Otto and the Holy Roman Empire.
+  - id: hrr-urteil-belege
+    type: multiple-choice
+    text:
+      de: Welche Belege stützen die Antwort? Wähle alle.
+      en: Which pieces of evidence support the answer? Choose all.
+    options:
+    - text:
+        de: Das Reich reichte 800 von Spanien bis zur Donau.
+        en: In 800 the empire reached from Spain to the Danube.
+      correct: true
+      info:
+        de: "Ja, das zeigt die Karte."
+        en: "Yes, the map shows this."
+    - text:
+        de: Alkuin kritisierte Zwangstaufen.
+        en: Alcuin criticised forced baptisms.
+      correct: true
+      info:
+        de: "Ja, das spricht gegen reines Lob."
+        en: "Yes, this speaks against pure praise."
+    - text:
+        de: Karl wurde im Jahr 800 vom Papst gekrönt.
+        en: Charles was crowned by the pope in 800.
+      correct: true
+      info:
+        de: "Ja, das ist die Grundlage des Kaisertums."
+        en: "Yes, this is the basis of the emperorship."
+    - text:
+        de: Karl hat nie Krieg geführt.
+        en: Charles never fought a war.
+      correct: false
+      info:
+        de: Das Gegenteil stimmt.
+        en: The opposite is true.
+    explanation:
+      de: "Gute Urteile stützen sich auf mehrere Belege, auch auf solche, die nicht ins Bild passen."
+      en: "Good verdicts rest on several pieces of evidence, also on those that do not fit the picture."
+  - id: hrr-urteil-art
+    type: single-choice
+    text:
+      de: Welche Antwort ist die beste?
+      en: Which answer is best?
+    options:
+    - text:
+        de: "Karl war in vieler Hinsicht groß, aber nicht nur: Es gab Zwang und Kritik. Kaiser wurde er mit dem Papst."
+        en: "Charles was great in many respects, but not only: there was force and criticism. He became emperor together with the pope."
+      correct: true
+      info:
+        de: Diese Antwort wägt ab und nennt Gründe.
+        en: This answer weighs things up and gives reasons.
+    - text:
+        de: Karl war ein perfekter Held.
+        en: Charles was a perfect hero.
+      correct: false
+      info:
+        de: Das übersieht die Kritik der Zeitgenossen.
+        en: This overlooks the criticism of his contemporaries.
+    - text:
+        de: "Karl war schlecht, weil er Krieg führte."
+        en: Charles was bad because he fought wars.
+      correct: false
+      info:
+        de: "Das übersieht, was er aufbaute."
+        en: This overlooks what he built.
+    explanation:
+      de: Ein Urteil wägt ab.
+      en: A verdict weighs things up.
+- type: section
+  id: gegenwart
+  title:
+    de: Und heute?
+    en: And today?
+  blocks:
+  - type: text
+    text:
+      de: |
+        In Aachen wird seit 1950 der **Karlspreis** verliehen, für Verdienste um Europa. Karl wird manchmal „Vater Europas“ genannt. Fragen darfst du immer: Ist das eine Darstellung von heute, die Karl benutzt? Und was würde Alkuin dazu sagen?
+      en: |
+        Since 1950 the **Charlemagne Prize** has been awarded in Aachen for services to Europe. Charles is sometimes called the “father of Europe”. You can always ask: is this an account from today that uses Charles? And what would Alcuin say about it?
