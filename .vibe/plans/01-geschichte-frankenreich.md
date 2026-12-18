@@ -36,9 +36,13 @@ Lernende erklären, wie nach dem Ende Roms im Westen neue Reiche entstanden, wie
 ## Notes
 
 - Strang `geschichte/mittelalter`. Kapitel 1 „Nach dem Ende Roms“: `voelkerwanderung`, `frankenreich` (zwei Seiten). Kapitel 2 „Karl der Große und das Kaisertum“: `karl-der-grosse` (zwei Seiten), `kaiserkroenung-800`, `heiliges-roemisches-reich`.
+- Seiten: Kapitel `nach-rom`: wiederholung (recap), voelkerwanderung, chlodwig + grossreich (frankenreich). Kapitel `karl-und-kaisertum`: karl-reich + regieren (karl-der-grosse), kaiserkroenung (kaiserkroenung-800), heiliges-roemisches-reich. Nicht geübte Voraussetzungen: epochen, limes, christen-im-roemischen-reich (Wiederholung vor Kapitel 1).
 - Wiederholung (`recap`) vor Kapitel 1: `geschichte/epochen`, `geschichte/limes`, `geschichte/christen-im-roemischen-reich`.
 - Fachquellen: Lernlandkarte `map/geschichte.yaml`; `.vibe/research-geschichte.md`; Einhard, Vita Karoli Magni; Reichsannalen; Liber Pontificalis; Gregor von Tours II,31; Vertrag von Verdun 843; Krönung Ottos I. 962.
-- Offen: Bildrechte (Commons gesperrt?), Kürzung der Quellentexte.
+- Geöffnet: Lernlandkarte (`map/geschichte.yaml`), `.vibe/research-geschichte.md`, Konzepte G-01/G-02. NICHT geprüft (aus dem Gedächtnis, vor dem PR vom Fachprüfer zu prüfen): Wortlaut und Stellenangaben von Gregor von Tours II,30, Einhard 22/25/28, Reichsannalen 749/801, Liber Pontificalis, Alkuin-Brief, Widukind III,49, Marcellinus Comes; Jahreszahlen der Reichsteile.
+- Wege und Fehlvorstellungen: voelkerwanderung: Karte in drei Ständen umschalten, Gründe ableiten; Fehlvorstellung „476 als Stichtag“. frankenreich: Karte und Gregor-Quelle befragen, Tabelle der drei Traditionen; Fehlvorstellung „Taufe aus reinem Glauben“ und „Quelle = Wahrheit“. karl-der-grosse: Karten vergleichen, Reisekönig und Kontrolle selbst erschließen; Fehlvorstellung „Karl als reiner Held“. kaiserkroenung-800: zwei Sichten zuordnen; Fehlvorstellung „Papst gab die Krone allein / Karl nahm sie“. heiliges-roemisches-reich: Zeitfolge und Namensherkunft; Fehlvorstellung „Name seit 962“.
+- Scope: drin: Völkerwanderung bis Ende Westrom und germanische Reiche, Chlodwig, Merowinger zu Karolingern, Karl, Kaiserkrönung 800, Teilung 843, Otto 962. Draußen: Islam und Dreiteilung der Mittelmeerwelt (#508), Lehnswesen und Grundherrschaft (#510), Streit Kaiser/Papst/Fürsten (#511), Königserhebung als eigenes Thema. Kartenausschnitt 11° W–40° O, 35–60° N. Sprachen Deutsch und Englisch.
+- Offen: Bildrechte (nur eigene SVG, keine Fremdbilder).
 
 
 ## Explore
@@ -54,26 +58,26 @@ Lernende erklären, wie nach dem Ende Roms im Westen neue Reiche entstanden, wie
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
 - [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -88,7 +92,7 @@ Lernende erklären, wie nach dem Ende Roms im Westen neue Reiche entstanden, wie
 - Content: Claude aus Quellen, mit Belegen; Bilder eigene SVG.
 - Amount: alle Kapitel (2), 8 Seiten.
 - Languages: Deutsch und Englisch.
-- Look and feel: ruhig, Epochenfarben der Plattform.
+- Look and feel: fixed by the archetype (Epochenfarben der Plattform).
 - Terms: Frankenreich, Völkerwanderung, Kaiserkrönung, Heiliges Römisches Reich.
 - Finding the app: Karl der Große, Frankenreich, Chlodwig, Kaiserkrönung 800, Völkerwanderung.
 
