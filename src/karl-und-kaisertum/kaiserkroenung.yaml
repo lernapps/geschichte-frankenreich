@@ -1,0 +1,376 @@
+title:
+  de: "Weihnachten 800: Karl wird Kaiser"
+  en: "Christmas 800: Charles becomes emperor"
+description:
+  de: Warum Karl der Große im Jahr 800 vom Papst zum Kaiser gekrönt wurde und was das für Kaiser und Papst bedeutete; mit zwei Sichten auf dasselbe Ereignis.
+  en: "Why Charlemagne was crowned emperor by the pope in 800, and what this meant for emperor and pope; with two views of the same event."
+competencies:
+  - kaiserkroenung-800
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Weihnachtsfest in Rom
+      en: A Christmas in Rome
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du erklären, warum Karl im Jahr 800 zum Kaiser gekrönt wurde und was das für Kaiser und Papst bedeutete. Ein **Kaiser** ist der oberste Herrscher über mehrere Reiche. Im Westen gab es seit 476 keinen mehr. Im Osten herrschte in Konstantinopel noch ein römischer Kaiser, 797 aber an seiner Stelle eine Frau, Irene.
+
+            Papst Leo III. war 799 in Rom von Gegnern angegriffen worden. Er floh zu Karl nach Paderborn. Karl kam Ende 800 nach Rom und sorgte für Ordnung.
+          en: |
+            After this page you can explain why Charles was crowned emperor in 800 and what this meant for emperor and pope. An **emperor** is the highest ruler over several kingdoms. In the west there had been none since 476. In the east, in Constantinople, a Roman emperor still ruled, but since 797 a woman, Irene, held the throne instead.
+
+            Pope Leo III had been attacked in Rome by opponents in 799. He fled to Charles at Paderborn. Charles came to Rome at the end of 800 and restored order.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: europa-grundkarte
+          gebiete:
+            data: europa-gebiete
+          orte:
+            data: europa-orte
+          start: rom800
+          staende:
+            - id: rom800
+              name:
+                de: "800"
+                en: "800"
+              gebiete:
+                - frk768
+                - sachsen-fr
+                - bayern-fr
+                - italien774
+                - papst
+                - byzanz800
+              orte:
+                - aachen
+                - paderborn
+                - rom
+                - konstantinopel
+              satz:
+                de: "800: Karl herrscht über das fränkische Reich mit Italien. Der Papst in Rom und der Kaiser in Konstantinopel sind die anderen Mächte."
+                en: "800: Charles rules the Frankish empire with Italy. The pope in Rome and the emperor in Constantinople are the other powers."
+              ausschnitt:
+                west: -6
+                ost: 32
+                sued: 38
+                nord: 56
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte:
+              de: "Karte mit Aachen, Paderborn, Rom und Konstantinopel."
+              en: "Map with Aachen, Paderborn, Rome and Constantinople."
+        nojs:
+          de: "Karte um 800: das Reich Karls mit Italien, der Kirchenstaat des Papstes, Byzanz. Orte: Aachen, Paderborn, Rom, Konstantinopel."
+          en: "Map about 800: Charles's empire with Italy, the papal territory, Byzantium. Places: Aachen, Paderborn, Rome, Constantinople."
+      - id: kaiser-wer
+        type: single-choice
+        text:
+          de: Wer herrschte um 800 als einziger Kaiser?
+          en: Who ruled as the only emperor about 800?
+        options:
+          - text:
+              de: Der Herrscher in Konstantinopel
+              en: The ruler in Constantinople
+            correct: true
+            info:
+              de: "Ja, das Oströmische Reich bestand weiter."
+              en: "Yes, the Eastern Roman Empire went on."
+          - text:
+              de: Der Papst in Rom
+              en: The pope in Rome
+            correct: false
+            info:
+              de: "Der Papst war Kirchenoberhaupt, kein Kaiser."
+              en: "The pope was head of the Church, not an emperor."
+          - text:
+              de: "Karl, schon seit 768"
+              en: "Charles, since 768"
+            correct: false
+            info:
+              de: "Karl war bis 800 König, nicht Kaiser."
+              en: "Charles was king until 800, not emperor."
+        explanation:
+          de: "Vor der Krönung gab es im Westen keinen Kaiser, nur den in Konstantinopel."
+          en: "Before the coronation there was no emperor in the west, only the one in Constantinople."
+  - type: section
+    id: quellen
+    title:
+      de: Zwei Berichte über dieselbe Krönung
+      en: Two reports of the same coronation
+    blocks:
+      - type: text
+        text:
+          de: |
+            Am 25. Dezember 800 setzte der Papst Karl in der Peterskirche in Rom eine Krone auf. Das ist sicher. Wie man es erzählt, ist verschieden. Hier sprechen zwei Stimmen. Die Stimmen sind **erfunden**, aber sie sagen nur, was in den Quellen steht.
+          en: |
+            On 25 December 800 the pope put a crown on Charles in St Peter's church in Rome. That is certain. How it is told differs. Here two voices speak. The voices are **invented**, but they say only what the sources say.
+      - type: text
+        text:
+          de: |
+            **Fränkischer Hofgeistlicher** (erfunden, gestützt auf die Reichsannalen): „Das römische Volk rief: Karl, dem von Gott gekrönten Kaiser, Leben und Sieg! Das Volk hat ihn gewählt, Gott hat ihn bestimmt.“
+
+            **Römischer Geistlicher** (erfunden, gestützt auf das Papstbuch): „Unser Papst hat Karl mit eigenen Händen gekrönt. Ohne den Papst gibt es im Westen keinen Kaiser.“
+          en: |
+            **Frankish court clergyman** (invented, based on the Royal Frankish Annals): “The Roman people cried: To Charles, crowned by God, life and victory! The people chose him, God appointed him.”
+
+            **Roman clergyman** (invented, based on the Book of the Popes): “Our pope crowned Charles with his own hands. Without the pope there is no emperor in the west.”
+      - type: quote
+        text:
+          de: "Der Papst setzte ihm eine Krone auf, und das ganze römische Volk rief: Karl, dem Augustus, von Gott gekrönten, großen, friedenbringenden Kaiser der Römer, Leben und Sieg! Er wurde nun Kaiser und Augustus genannt."
+          en: "The pope put a crown on him, and the whole Roman people cried: To Charles, Augustus, crowned by God, great and peace-bringing emperor of the Romans, life and victory! He was now called emperor and Augustus."
+        origin:
+          author:
+            de: Reichsannalen
+            en: Reichsannalen
+          work:
+            de: Eintrag zum Jahr 801 (nach heutiger Zählung 800)
+            en: Entry for the year 801 (800 by our count)
+          year:
+            de: kurz nach 800
+            en: shortly after 800
+        source:
+          de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
+          en: "own translation from the Latin, by sense and shortened"
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu den Reichsannalen (Krönung)
+          en: Source card for the Royal Frankish Annals (coronation)
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: de
+              en: en
+          - - de: Wer?
+              en: Who?
+            - de: de
+              en: en
+          - - de: Wann?
+              en: When?
+            - de: de
+              en: en
+          - - de: Für wen?
+              en: For whom?
+            - de: de
+              en: en
+          - - de: Warum?
+              en: Why?
+            - de: de
+              en: en
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: de
+              en: en
+      - type: quote
+        text:
+          de: Der Papst krönte Karl mit eigener Hand mit einer sehr kostbaren Krone.
+          en: The pope crowned Charles with his own hand with a very precious crown.
+        origin:
+          author:
+            de: Liber Pontificalis (Leben Leos III.)
+            en: Liber Pontificalis (Leben Leos III.)
+          work:
+            de: Lebensbeschreibung Papst Leos III.
+            en: Life of Pope Leo III
+          year:
+            de: kurz nach 800
+            en: shortly after 800
+        source:
+          de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
+          en: "own translation from the Latin, by sense and shortened"
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Papstbuch (Liber Pontificalis)
+          en: Source card for the Book of the Popes (Liber Pontificalis)
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: de
+              en: en
+          - - de: Wer?
+              en: Who?
+            - de: de
+              en: en
+          - - de: Wann?
+              en: When?
+            - de: de
+              en: en
+          - - de: Für wen?
+              en: For whom?
+            - de: de
+              en: en
+          - - de: Warum?
+              en: Why?
+            - de: de
+              en: en
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: de
+              en: en
+      - type: quote
+        text:
+          de: "Wenn er die Absicht des Papstes vorher gewusst hätte, wäre er an jenem Tag nicht in die Kirche gegangen, obwohl es ein hohes Fest war."
+          en: "If he had known the pope's intention beforehand, he would not have gone into the church that day, although it was a high feast."
+        origin:
+          author:
+            de: Einhard
+            en: Einhard
+          work:
+            de: "Das Leben Karls des Großen, Kapitel 28"
+            en: "The Life of Charlemagne, chapter 28"
+          year:
+            de: um 830
+            en: about 830
+        source:
+          de: "eigene Übersetzung aus dem Lateinischen, sinngemäß"
+          en: "own translation from the Latin, by sense"
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Einhard behauptet, Karl sei von der Krönung überrascht worden. Vielleicht wollte Karl nicht aussehen, als verdanke er den Titel dem Papst. Der Papst gab Karl den Titel und Schutz, Karl schützte die Kirche. Für beide Seiten brachte die Krönung Vorteile.
+          en: |
+            Einhard claims that Charles was surprised by the coronation. Perhaps Charles did not want to look as if he owed the title to the pope. The pope gave Charles the title and protection, and Charles protected the Church. The coronation brought advantages for both sides.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: kaiser-sicht
+        type: matching
+        text:
+          de: Welche Sicht gehört zu welcher Stimme? Ordne zu.
+          en: Which view belongs to which voice? Match.
+        pairs:
+          - left:
+              de: Fränkischer Hofgeistlicher
+              en: Frankish court clergyman
+            right:
+              de: Das Volk und Gott machten Karl zum Kaiser.
+              en: The people and God made Charles emperor.
+          - left:
+              de: Römischer Geistlicher
+              en: Roman clergyman
+            right:
+              de: Der Papst krönte Karl mit eigener Hand.
+              en: The pope crowned Charles with his own hand.
+          - left:
+              de: Einhard
+              en: Einhard
+            right:
+              de: "Karl hätte die Kirche nicht betreten, wenn er es gewusst hätte."
+              en: Charles would not have entered the church had he known.
+        explanation:
+          de: "Dasselbe Ereignis, drei Sichten. Jede Quelle hebt anderes hervor."
+          en: "The same event, three views. Each source stresses something different."
+      - id: kaiser-ablauf
+        type: ordering
+        text:
+          de: "Bringe die Ereignisse in die richtige Reihenfolge, das Früheste zuerst."
+          en: "Put the events in the right order, the earliest first."
+        items:
+          - de: Papst Leo III. wird in Rom angegriffen
+            en: Pope Leo III is attacked in Rome
+          - de: Leo III. sucht Hilfe bei Karl
+            en: Leo III seeks help from Charles
+          - de: Karl kommt nach Rom
+            en: Charles comes to Rome
+          - de: Der Papst krönt Karl in der Peterskirche
+            en: "The pope crowns Charles in St Peter's church"
+        explanation:
+          de: "799 Angriff, Flucht zu Karl, Ende 800 Karl in Rom, Weihnachten 800 Krönung."
+          en: "799 attack, flight to Charles, end of 800 Charles in Rome, Christmas 800 coronation."
+      - id: kaiser-gewinn
+        type: multiple-choice
+        text:
+          de: Was brachte die Krönung für Karl und für den Papst? Wähle alle zutreffenden Aussagen.
+          en: What did the coronation bring for Charles and for the pope? Choose all statements that apply.
+        options:
+          - text:
+              de: Karl stand nun dem Kaiser in Konstantinopel gleich.
+              en: Charles now stood on a level with the emperor in Constantinople.
+            correct: true
+            info:
+              de: "Ja, er trug den gleichen Titel."
+              en: "Yes, he bore the same title."
+          - text:
+              de: Der Papst gewann einen mächtigen Beschützer.
+              en: The pope gained a powerful protector.
+            correct: true
+            info:
+              de: "Ja, Karl schützte Rom und die Kirche."
+              en: "Yes, Charles protected Rome and the Church."
+          - text:
+              de: Der Papst wurde Kaiser.
+              en: The pope became emperor.
+            correct: false
+            info:
+              de: "Nein, er setzte nur die Krone auf."
+              en: "No, he only placed the crown."
+          - text:
+              de: Das Frankenreich wurde ein römischer Staat mit Senat.
+              en: The Frankish empire became a Roman state with a senate.
+            correct: false
+            info:
+              de: Das Frankenreich blieb ein fränkisches Reich.
+              en: The Frankish empire remained a Frankish empire.
+        explanation:
+          de: "Beide Seiten gewannen. Auch Streit war angelegt, wer wem verpflichtet sei."
+          en: Both sides gained. A quarrel was also planted over who owed what to whom.
+      - id: kaiser-koenig
+        type: number
+        text:
+          de: "Karl wurde 768 König und 800 Kaiser. Wie viele Jahre war er König, bevor er Kaiser wurde?"
+          en: Charles became king in 768 and emperor in 800. How many years was he king before he became emperor?
+        answer: 32
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+        explanation:
+          de: 800 minus 768 sind 32 Jahre.
+          en: 800 minus 768 is 32 years.
+      - id: kaiser-einhard
+        type: true-false
+        text:
+          de: "Einhards Satz über Karls Überraschung beweist, dass Karl die Krönung wirklich nicht erwartet hat."
+          en: "Einhard's sentence about Charles's surprise proves that Charles really did not expect the coronation."
+        answer: false
+        explanation:
+          de: "Falsch: Einhard schrieb 30 Jahre später und wollte Karl ehren. Vielleicht ist es Absicht, dass Karl nicht vom Papst abhängig scheint."
+          en: "False: Einhard wrote 30 years later and wanted to honour Charles. Perhaps it is deliberate that Charles does not seem to depend on the pope."

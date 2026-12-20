@@ -1,0 +1,19 @@
+format: 2
+strand: geschichte/mittelalter
+title:
+  de: Das Frankenreich und Karl der Große
+  en: The Frankish Empire and Charlemagne
+intro:
+  de: "Nach dem Ende des Weströmischen Reiches entstanden auf seinem Boden neue Reiche. Eines davon, das der Franken, wurde unter Karl dem Großen so mächtig, dass der Papst ihn im Jahr 800 zum Kaiser krönte. Du liest Quellen, vergleichst Karten und fragst: Wer schreibt hier, wann und warum?"
+  en: "After the end of the Western Roman Empire, new kingdoms arose on its soil. One of them, that of the Franks, grew so powerful under Charlemagne that the pope crowned him emperor in 800. You read sources, compare maps and ask: who is writing here, when and why?"
+languages:
+  - de
+  - en
+chapters:
+  - nach-rom
+  - karl-und-kaisertum
+sources:
+  - title:
+      de: "Lernlandkarte Geschichte: Mittelalter"
+      en: "Learning map History: Middle Ages"
+    url: "https://lernapps.net/apps/map/geschichte/"
