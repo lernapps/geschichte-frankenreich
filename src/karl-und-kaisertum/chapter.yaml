@@ -9,3 +9,18 @@ pages:
   - regieren
   - kaiserkroenung
   - heiliges-roemisches-reich
+selfAssessment:
+  pages:
+    - exercises:
+        - /karl-und-kaisertum/karl-reich/#karl-reihenfolge
+        - /karl-und-kaisertum/karl-reich/#karl-gegner
+    - exercises:
+        - /karl-und-kaisertum/regieren/#regieren-aemter
+        - /karl-und-kaisertum/regieren/#regieren-bote-ablauf
+    - exercises:
+        - /karl-und-kaisertum/kaiserkroenung/#kaiser-sicht
+        - /karl-und-kaisertum/kaiserkroenung/#kaiser-irene
+    - exercises:
+        - /karl-und-kaisertum/heiliges-roemisches-reich/#hrr-reihenfolge
+        - /karl-und-kaisertum/heiliges-roemisches-reich/#hrr-abstand
+        - /karl-und-kaisertum/heiliges-roemisches-reich/#hrr-warum-roemisch

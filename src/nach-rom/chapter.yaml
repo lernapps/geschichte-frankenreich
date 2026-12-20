@@ -9,3 +9,17 @@ pages:
   - voelkerwanderung
   - chlodwig
   - grossreich
+selfAssessment:
+  pages:
+    - exercises:
+        - /nach-rom/voelkerwanderung/#voelker-nicht-ein-jahr
+        - /nach-rom/voelkerwanderung/#voelker-reiche
+        - /nach-rom/voelkerwanderung/#voelker-jahre
+    - exercises:
+        - /nach-rom/chlodwig/#chlodwig-reihenfolge
+        - /nach-rom/chlodwig/#chlodwig-gruende
+        - /nach-rom/chlodwig/#chlodwig-sicher
+    - exercises:
+        - /nach-rom/grossreich/#gross-pippin
+        - /nach-rom/grossreich/#gross-wurzeln-zuordnen
+        - /nach-rom/grossreich/#gross-jahre

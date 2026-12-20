@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 1 }
 ---
@@ -43,6 +43,7 @@ Lernende erklären, wie nach dem Ende Roms im Westen neue Reiche entstanden, wie
 - Geöffnet: Lernlandkarte (`map/geschichte.yaml`), `.vibe/research-geschichte.md`, Konzepte G-01/G-02. NICHT geprüft (aus dem Gedächtnis, vor dem PR vom Fachprüfer zu prüfen): Wortlaut und Stellenangaben von Gregor von Tours II,30, Einhard 22/25/28, Reichsannalen 749/801, Liber Pontificalis, Alkuin-Brief, Widukind III,49, Marcellinus Comes; Jahreszahlen der Reichsteile.
 - Wege und Fehlvorstellungen: voelkerwanderung: Karte in drei Ständen umschalten, Gründe ableiten; Fehlvorstellung „476 als Stichtag“. frankenreich: Karte und Gregor-Quelle befragen, Tabelle der drei Traditionen; Fehlvorstellung „Taufe aus reinem Glauben“ und „Quelle = Wahrheit“. karl-der-grosse: Karten vergleichen, Reisekönig und Kontrolle selbst erschließen; Fehlvorstellung „Karl als reiner Held“. kaiserkroenung-800: zwei Sichten zuordnen; Fehlvorstellung „Papst gab die Krone allein / Karl nahm sie“. heiliges-roemisches-reich: Zeitfolge und Namensherkunft; Fehlvorstellung „Name seit 962“.
 - Scope: drin: Völkerwanderung bis Ende Westrom und germanische Reiche, Chlodwig, Merowinger zu Karolingern, Karl, Kaiserkrönung 800, Teilung 843, Otto 962. Draußen: Islam und Dreiteilung der Mittelmeerwelt (#508), Lehnswesen und Grundherrschaft (#510), Streit Kaiser/Papst/Fürsten (#511), Königserhebung als eigenes Thema. Kartenausschnitt 11° W–40° O, 35–60° N. Sprachen Deutsch und Englisch.
+- Prüfungen (ganze App, beide Prüfer): Fachprüfer fand leere Quellenkärtchen, Faktenfehler, Kartenfehler, triviale Übungen; Lernende-Prüfer fand Optionsmuster, Kürzel, fehlende Begriffserklärungen, Zeitstrahl-/Kartenprobleme auf 360 px (Komponenten, an Orchestrator gemeldet). Alles Behebbare ist eingearbeitet; Originalbilder statt Nachzeichnung (Nachtrag 4).
 - Offen: Bildrechte (nur eigene SVG, keine Fremdbilder).
 
 
@@ -182,20 +183,21 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Seiten wiederholung, chlodwig, grossreich (Kapitel nach-rom) aufbauen und bauen
-- [ ] Seiten karl-reich, regieren (karl-der-grosse) aufbauen und bauen
-- [ ] Seiten kaiserkroenung, heiliges-roemisches-reich mit Urteil und Gegenwartsbezug aufbauen
-- [ ] Bilder (SVG), Glossar, Sprachen de und en prüfen; Kärtchen und Quellen kennzeichnen
-- [ ] Zwei Prüfer (Lernende, Fach) starten, Funde einarbeiten
+      Creator: Freigabe Orchestrator für Recherche und Plan von #507 (Nachricht der Orchestrator-Session, 17.12.): karl-der-grosse auf zwei Seiten ist in Ordnung.
+- [x] Seiten wiederholung, chlodwig, grossreich (Kapitel nach-rom) aufbauen und bauen
+- [x] Seiten karl-reich, regieren (karl-der-grosse) aufbauen und bauen
+- [x] Seiten kaiserkroenung, heiliges-roemisches-reich mit Urteil und Gegenwartsbezug aufbauen
+- [x] Bilder (SVG), Glossar, Sprachen de und en prüfen; Kärtchen und Quellen kennzeichnen
+- [x] Zwei Prüfer (Lernende, Fach) starten, Funde einarbeiten
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
