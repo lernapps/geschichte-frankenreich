@@ -46,8 +46,8 @@ blocks:
               orte:
                 - konstantinopel
               satz:
-                de: "Um 375: Das Römische Reich reicht von Britannien bis Kleinasien. Im Norden leben Germanen und Goten, von Osten kommen die Hunnen."
-                en: "About 375: The Roman Empire reaches from Britain to Asia Minor. Germanic peoples and Goths live in the north, and the Huns come from the east."
+                de: "Um 375: Das Römische Reich reicht von Britannien bis in die heutige Türkei. Im Norden leben Germanen und Goten, von Osten kommen die Hunnen."
+                en: "About 375: The Roman Empire reaches from Britain to what is now Turkey. Germanic peoples and Goths live in the north, and the Huns come from the east."
             - id: "450"
               name:
                 de: Um 450
@@ -109,14 +109,21 @@ blocks:
               de: Europakarte mit Römischem Reich und germanischen Reichen.
               en: Map of Europe with the Roman Empire and Germanic kingdoms.
         nojs:
-          de: "Karte Europas in drei Ständen. Um 375: Römisches Reich von Britannien bis Kleinasien; im Norden Germanen und Goten, im Osten Hunnen. Um 450: Weströmisches Reich kleiner, Reiche der Westgoten, Vandalen, Burgunder, Franken und Angelsachsen, Hunnenreich in Pannonien, Oströmisches Reich. Um 500: kein Kaiser im Westen; Ostgoten in Italien, Westgoten in Spanien, Vandalen in Nordafrika, Burgunder, Franken, Angelsachsen, Oströmisches Reich."
-          en: "Map of Europe in three stages. About 375: Roman Empire from Britain to Asia Minor; Germanic peoples and Goths in the north, Huns in the east. About 450: smaller Western Roman Empire, kingdoms of the Visigoths, Vandals, Burgundians, Franks and Anglo-Saxons, Hunnic empire in Pannonia, Eastern Roman Empire. About 500: no emperor in the west; Ostrogoths in Italy, Visigoths in Spain, Vandals in North Africa, Burgundians, Franks, Anglo-Saxons, Eastern Roman Empire."
+          de: "Karte Europas in drei Ständen. Um 375: Römisches Reich von Britannien bis in die heutige Türkei; im Norden Germanen und Goten, im Osten Hunnen. Um 450: Weströmisches Reich kleiner, Reiche der Westgoten, Vandalen, Burgunder, Franken und Angelsachsen, Hunnenreich in Pannonien, Oströmisches Reich. Um 500: kein Kaiser im Westen; Ostgoten in Italien, Westgoten in Spanien, Vandalen in Nordafrika, Burgunder, Franken, Angelsachsen, Oströmisches Reich."
+          en: "Map of Europe in three stages. About 375: Roman Empire from Britain to what is now Turkey; Germanic peoples and Goths in the north, Huns in the east. About 450: smaller Western Roman Empire, kingdoms of the Visigoths, Vandals, Burgundians, Franks and Anglo-Saxons, Hunnic empire in Pannonia, Eastern Roman Empire. About 500: no emperor in the west; Ostrogoths in Italy, Visigoths in Spain, Vandals in North Africa, Burgundians, Franks, Anglo-Saxons, Eastern Roman Empire."
       - id: voelker-karte
         type: single-choice
         text:
           de: Was zeigt die Karte beim Vergleich von „Um 375“ und „Um 500“ im Westen?
           en: What does the map show in the west when you compare “About 375” with “About 500”?
         options:
+          - text:
+              de: Die Germanen haben das Reich bis Konstantinopel erobert.
+              en: The Germanic peoples have conquered the empire as far as Constantinople.
+            correct: false
+            info:
+              de: Der Osten bleibt oströmisch.
+              en: "The east stays Roman (Eastern Roman), shown in a colour of its own."
           - text:
               de: Mehrere germanische Könige herrschen statt eines Kaisers.
               en: Several Germanic kings rule instead of one emperor.
@@ -131,13 +138,6 @@ blocks:
             info:
               de: Die Karte zeigt das Gegenteil.
               en: "The map shows the opposite: there is no Roman Empire left in the west."
-          - text:
-              de: Die Germanen haben das Reich bis Konstantinopel erobert.
-              en: The Germanic peoples have conquered the empire as far as Constantinople.
-            correct: false
-            info:
-              de: Der Osten bleibt oströmisch.
-              en: "The east stays Roman (Eastern Roman), shown in a colour of its own."
         explanation:
           de: "Die Karte zeigt den Wandel: viele Reiche im Westen, der Osten bleibt."
           en: "The map shows the change: many kingdoms in the west, the east stays."
@@ -152,7 +152,7 @@ blocks:
           de: |
             Die Völkerwanderung hatte viele Gründe. Als um 375 die **Hunnen**, Reiter aus dem Osten, auf die Goten stießen, flohen diese Richtung Römisches Reich. Die Römer ließen Gruppen ins Land, brauchten sie als Soldaten und stritten oft mit ihnen. Im Jahr 410 plünderten Westgoten sogar Rom. Das Reich war zu groß, die Grenzen zu lang, der Kaiser im Westen zu schwach.
 
-            Im Jahr 476 setzte der Heerführer Odoaker den letzten Kaiser im Westen, den Jungen Romulus Augustulus, ab. Er schickte die Zeichen der Kaiserwürde nach Konstantinopel, wo noch ein Kaiser herrschte. Um 490 zog Theoderich, der König der **Ostgoten**, nach Italien und regierte dort.
+            Im Jahr 476 setzte der Heerführer Odoaker den letzten Kaiser im Westen, den jungen Romulus Augustulus, ab. Er schickte die Zeichen der Kaiserwürde nach Konstantinopel, wo noch ein Kaiser herrschte. Um 490 zog Theoderich, der König der **Ostgoten**, nach Italien und regierte dort.
           en: |
             The Migration Period had many causes. When the **Huns**, riders from the east, met the Goths about 375, the Goths fled towards the Roman Empire. The Romans let groups in, needed them as soldiers and often quarrelled with them. In 410 Visigoths even plundered Rome. The empire was too large, its borders too long, and the emperor in the west too weak.
 
@@ -207,7 +207,7 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: "Ein Satz aus einer Chronik: Mit dem letzten Kaiser des Westens ging das Westreich unter."
+            - de: "Ein Satz aus einer Chronik (einem Zeitbuch): Mit dem letzten Kaiser des Westens ging das Westreich unter."
               en: "A sentence from a chronicle: with the last emperor of the west, the Western Empire came to an end."
           - - de: Wer?
               en: Who?
@@ -232,6 +232,12 @@ blocks:
       - type: text
         text:
           de: |
+            In der letzten Zeile des Kärtchens steht, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gemacht, zum Beispiel ein Brief oder eine Münze) oder **Tradition** (absichtlich für spätere Leser geschrieben, zum Beispiel eine Chronik).
+          en: |
+            The last row of the card says whether the source is **unintentional** (not made for later readers, for example a letter or a coin) or **intentional** (written on purpose for later readers, for example a chronicle).
+      - type: text
+        text:
+          de: |
             Beachte: Marcellinus schreibt aus Konstantinopel, rund 40 Jahre später. In Italien selbst regierte Odoaker weiter und hielt sich für den Vertreter des Kaisers im Osten. Das Jahr 476 ist ein Deutungsvorschlag, kein Ereignis, das jeder damals so erlebte.
           en: |
             Note: Marcellinus writes from Constantinople, about 40 years later. In Italy itself Odoaker went on ruling and saw himself as the representative of the emperor in the east. The year 476 is a suggestion for interpreting events, not something that everybody experienced this way at the time.
@@ -248,20 +254,6 @@ blocks:
           en: Why can the beginning of the Middle Ages not be pinned to one year?
         options:
           - text:
-              de: Weil das Leben vieler Menschen gleich blieb und der Osten bestehen blieb.
-              en: Because life stayed the same for many people and the east lived on.
-            correct: true
-            info:
-              de: "Genau: Nach 476 gab es Römer, Latein und römische Beamte weiter, und in Konstantinopel herrschte noch ein Kaiser."
-              en: "Exactly: after 476 there were still Romans, Latin and Roman officials, and an emperor still ruled in Constantinople."
-          - text:
-              de: Weil die Germanen das ganze Reich schon 410 erobert hatten.
-              en: Because the Germanic peoples had already conquered the whole empire in 410.
-            correct: false
-            info:
-              de: "410 plünderten Westgoten Rom, sie eroberten aber nicht das ganze Reich."
-              en: "In 410 Visigoths plundered Rome, but they did not conquer the whole empire."
-          - text:
               de: Weil Odoaker 476 den Kaiser im Osten gestürzt hat.
               en: Because Odoaker overthrew the emperor in the east in 476.
             correct: false
@@ -275,6 +267,20 @@ blocks:
             info:
               de: Die Macht ging über Jahrzehnte an Heerführer und Könige.
               en: There was no willing handover. Power passed over decades to generals and kings.
+          - text:
+              de: Weil das Leben vieler Menschen gleich blieb und der Osten bestehen blieb.
+              en: Because life stayed the same for many people and the east lived on.
+            correct: true
+            info:
+              de: "Genau: Nach 476 gab es Römer, Latein und römische Beamte weiter, und in Konstantinopel herrschte noch ein Kaiser."
+              en: "Exactly: after 476 there were still Romans, Latin and Roman officials, and an emperor still ruled in Constantinople."
+          - text:
+              de: Weil die Germanen das ganze Reich schon 410 erobert hatten.
+              en: Because the Germanic peoples had already conquered the whole empire in 410.
+            correct: false
+            info:
+              de: "410 plünderten Westgoten Rom, sie eroberten aber nicht das ganze Reich."
+              en: "In 410 Visigoths plundered Rome, but they did not conquer the whole empire."
         explanation:
           de: "Geschichte wird in Epochen eingeteilt, um zu ordnen. Die Grenzen sind Vorschläge von Historikern, die wirklichen Veränderungen dauerten lange."
           en: History is divided into periods to bring order. The borders are suggestions by historians; the real changes took a long time.
@@ -366,6 +372,13 @@ blocks:
           en: Which things helped to end the Western Roman Empire? Choose all.
         options:
           - text:
+              de: Die Hunnen eroberten Rom und setzten den Kaiser ab.
+              en: The Huns conquered Rome and removed the emperor.
+            correct: false
+            info:
+              de: "Nein, die Hunnen waren Auslöser der Wanderungen. Den Kaiser setzte Odoaker ab."
+              en: "No, the Huns set off the migrations. Odoaker removed the emperor."
+          - text:
               de: "Gruppen zogen ins Reich, oft als Soldaten oder Flüchtlinge."
               en: "Groups moved into the empire, often as soldiers or refugees."
             correct: true
@@ -386,13 +399,6 @@ blocks:
             info:
               de: "Ja, wie bei Odoaker."
               en: "Yes, as with Odoaker."
-          - text:
-              de: Die Hunnen eroberten Rom und setzten den Kaiser ab.
-              en: The Huns conquered Rome and removed the emperor.
-            correct: false
-            info:
-              de: "Nein, die Hunnen waren Auslöser der Wanderungen. Den Kaiser setzte Odoaker ab."
-              en: "No, the Huns set off the migrations. Odoaker removed the emperor."
         explanation:
           de: Mehrere Gründe wirkten zusammen. Eine einzelne Ursache gab es nicht.
           en: Several causes worked together. There was no single cause.

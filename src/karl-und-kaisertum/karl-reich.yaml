@@ -31,8 +31,8 @@ blocks:
             von: 768
             bis: 962
             name:
-              de: Karl der Große
-              en: Charlemagne
+              de: Karl und die Folgen
+              en: Charlemagne and after
           frueher:
             - name:
                 de: Ägypten
@@ -48,17 +48,9 @@ blocks:
               jahr: -753
           ereignisse:
             - name:
-                de: Karl wird König
-                en: Charles becomes king
-              jahr: 768
-            - name:
                 de: Kaiserkrönung Karls
-                en: Coronation of Charles as emperor
+                en: Coronation of Charlemagne as emperor
               jahr: 800
-            - name:
-                de: Otto I. wird Kaiser
-                en: Otto I becomes emperor
-              jahr: 962
           texte:
             massstab:
               de: "Maßstab: große Zeitleiste"
@@ -68,7 +60,7 @@ blocks:
               en: ""
             satz:
               de: "Zeitstrahl: Von Karls Königserhebung 768 bis zur Kaiserkrönung Ottos I. 962, im Mittelalter, nach Rom und dem Frankenreich."
-              en: "Timeline: from Charles becoming king in 768 to the imperial coronation of Otto I in 962, in the Middle Ages, after Rome and the Frankish kingdom."
+              en: "Timeline: from Charlemagne becoming king in 768 to the imperial coronation of Otto I in 962, in the Middle Ages, after Rome and the Frankish kingdom."
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -100,14 +92,14 @@ blocks:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
         nojs:
-          de: "Zeitstrahl mit vier Epochen. Hervorgehoben ist der Abschnitt von 768 bis 962 im Mittelalter. Eingetragen: 768 Karl wird König, 800 Kaiserkrönung Karls, 962 Otto I. wird Kaiser."
-          en: "Timeline with four periods. The section from 768 to 962 in the Middle Ages is marked. Marked: 768 Charles becomes king, 800 coronation of Charles as emperor, 962 Otto I becomes emperor."
+          de: "Zeitstrahl mit vier Epochen. Hervorgehoben ist der Abschnitt von 768 bis 962 im Mittelalter. Eingetragen: 800 Kaiserkrönung Karls."
+          en: "Timeline with four periods. The section from 768 to 962 in the Middle Ages is marked. Marked: 800 coronation of Charlemagne as emperor."
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du beschreiben, wie Karl sein Reich vergrößerte. **Karl der Große** (lateinisch Carolus Magnus) war ein König der Franken aus der Familie der Karolinger. Er führte fast sein ganzes Leben Kriege. Schalte die Stände der Karte um: Was kommt dazu?
+            Nach dieser Seite kannst du beschreiben, wie Karl sein Reich vergrößerte. **Karl der Große** (lateinisch Carolus Magnus) war ein König der Franken aus der Familie der Karolinger. Er führte fast sein ganzes Leben Kriege. Schalte die Stände der Karte um: Was kommt dazu? Gebiete mit gleicher Farbe und gleichem Muster gehören zum selben Reich. Ein dicker Rand zeigt, was neu ist.
           en: |
-            After this page you can describe how Charles enlarged his empire. **Charlemagne** (Latin Carolus Magnus, “Charles the Great”) was a king of the Franks from the family of the Carolingians. He fought wars for almost his whole life. Switch between the stages of the map: what is added?
+            After this page you can describe how Charlemagne enlarged his empire. **Charlemagne** (Latin Carolus Magnus, “Charlemagne the Great”) was a king of the Franks from the family of the Carolingians. He fought wars for almost his whole life. Switch between the stages of the map: what is added? Areas with the same colour and pattern belong to the same empire. A thick border shows what is new.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -136,7 +128,7 @@ blocks:
                 - rom
               satz:
                 de: "768: Karl wird König (zuerst mit seinem Bruder Karlmann). Sachsen, Bayern und das Langobardenreich in Italien sind noch selbstständig. Der Papst hat ein Gebiet um Rom."
-                en: "768: Charles becomes king (at first together with his brother Carloman). Saxony, Bavaria and the Lombard kingdom in Italy are still independent. The pope has a territory around Rome."
+                en: "768: Charlemagne becomes king (at first together with his brother Carloman). Saxony, Bavaria and the Lombard kingdom in Italy are still independent. The pope has a territory around Rome."
               ausschnitt:
                 west: -6
                 ost: 22
@@ -159,7 +151,7 @@ blocks:
                 - rom
               satz:
                 de: "774: Karl hat die Langobarden besiegt und ist selbst König in Pavia. Sachsen und Bayern sind noch frei."
-                en: "774: Charles has defeated the Lombards and is king in Pavia himself. Saxony and Bavaria are still free."
+                en: "774: Charlemagne has defeated the Lombards and is king in Pavia himself. Saxony and Bavaria are still free."
               ausschnitt:
                 west: -6
                 ost: 22
@@ -224,19 +216,12 @@ blocks:
           en: Which large area was added to the empire between 768 and 774?
         options:
           - text:
-              de: Das Langobardenreich in Italien
-              en: The Lombard kingdom in Italy
-            correct: true
-            info:
-              de: "Ja, Karl eroberte es und wurde König der Langobarden."
-              en: "Yes, Charles conquered it and became king of the Lombards."
-          - text:
               de: Das Land der Awaren an der Donau
               en: The land of the Avars on the Danube
             correct: false
             info:
               de: Die Awaren besiegte Karl erst zwischen 791 und 796.
-              en: Charles defeated the Avars only between 791 and 796.
+              en: Charlemagne defeated the Avars only between 791 and 796.
           - text:
               de: Das Herzogtum Bayern
               en: The duchy of Bavaria
@@ -244,6 +229,13 @@ blocks:
             info:
               de: Bayern kam erst 788 zum Reich.
               en: Bavaria joined the empire only in 788.
+          - text:
+              de: Das Langobardenreich in Italien
+              en: The Lombard kingdom in Italy
+            correct: true
+            info:
+              de: "Ja, Karl eroberte es und wurde König der Langobarden."
+              en: "Yes, Charlemagne conquered it and became king of the Lombards."
         explanation:
           de: "Die Karte zeigt: Zuerst Italien, später Bayern, Sachsen und die Marken."
           en: "The map shows: first Italy, later Bavaria, Saxony and the marches."
@@ -256,13 +248,13 @@ blocks:
       - type: text
         text:
           de: |
-            Karl kämpfte vor allem gegen vier Gegner. 773 und 774 besiegte er die **Langobarden** in Italien, weil der Papst ihn um Hilfe gebeten hatte. Von 772 bis 804 kämpfte er gegen die Sachsen. Sie waren nicht getauft. Karl zwang viele zur Taufe, auch mit der Todesstrafe, und ließ 782 bei Verden viele Sachsen hinrichten. 788 setzte er den Herzog von Bayern ab. Zwischen 791 und 796 besiegte er die Awaren, ein Reitervolk an der Donau.
+            Karl kämpfte vor allem gegen vier Gegner. 773 und 774 besiegte er die **Langobarden**, ein germanisches Volk in Italien, weil der Papst ihn um Hilfe gebeten hatte. Von 772 bis 804 kämpfte er gegen die Sachsen. Sie waren nicht getauft. Karl zwang viele zur Taufe, auch mit der Todesstrafe, und ließ 782 bei Verden viele Sachsen hinrichten. 788 setzte er den Herzog von Bayern ab. Zwischen 791 und 796 besiegte er die Awaren, ein Reitervolk an der Donau.
 
             Gegen Feinde am Rand schützte Karl das Reich durch **Marken**, Grenzgebiete mit einem Markgrafen. Es gab sie zum Beispiel gegen die Awaren und gegen die Araber in Spanien.
           en: |
-            Charles fought mainly four opponents. In 773 and 774 he defeated the **Lombards** in Italy because the pope had asked him for help. From 772 to 804 he fought the Saxons. They were not baptised. Charles forced many to be baptised, even by threatening death, and in 782 he had many Saxons executed at Verden. In 788 he deposed the duke of Bavaria. Between 791 and 796 he defeated the Avars, a people of horse riders on the Danube.
+            Charlemagne fought mainly four opponents. In 773 and 774 he defeated the **Lombards** in Italy because the pope had asked him for help. From 772 to 804 he fought the Saxons. They were not baptised. Charlemagne forced many to be baptised, even by threatening death, and in 782 he had many Saxons executed at Verden. In 788 he deposed the duke of Bavaria. Between 791 and 796 he defeated the Avars, a people of horse riders on the Danube.
 
-            Against enemies on the edge, Charles protected the empire with **marches**, border areas ruled by a margrave. There were marches, for example, against the Avars and against the Arabs in Spain.
+            Against enemies on the edge, Charlemagne protected the empire with **marches**, border areas ruled by a margrave. There were marches, for example, against the Avars and against the Arabs in Spain.
       - type: definition
         term:
           de: Mark
@@ -306,7 +298,7 @@ blocks:
           - - de: Wer?
               en: Who?
             - de: "Alkuin, ein gelehrter Mönch aus England, früher am Hof Karls"
-              en: "Alcuin, a learned monk from England, earlier at Charles's court"
+              en: "Alcuin, a learned monk from England, earlier at Charlemagne's court"
           - - de: Wann?
               en: When?
             - de: "um 796, mitten in den Kriegen"
@@ -314,11 +306,11 @@ blocks:
           - - de: Für wen?
               en: For whom?
             - de: Für Karl persönlich
-              en: For Charles personally
+              en: For Charlemagne personally
           - - de: Warum?
               en: Why?
             - de: "Alkuin wollte Karl überzeugen, den Glauben ohne Zwang zu verbreiten."
-              en: Alcuin wanted to convince Charles to spread the faith without force.
+              en: Alcuin wanted to convince Charlemagne to spread the faith without force.
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Überrest: ein Brief an eine einzelne Person, nicht für spätere Leser geschrieben"
@@ -333,14 +325,14 @@ blocks:
         type: ordering
         text:
           de: "Bringe Karls Eroberungen in die richtige Reihenfolge, die früheste zuerst."
-          en: "Put Charles's conquests in the right order, the earliest first."
+          en: "Put Charlemagne's conquests in the right order, the earliest first."
         items:
           - de: Karl besiegt die Langobarden in Italien
-            en: Charles defeats the Lombards in Italy
+            en: Charlemagne defeats the Lombards in Italy
           - de: Karl setzt den Herzog von Bayern ab
-            en: Charles deposes the duke of Bavaria
+            en: Charlemagne deposes the duke of Bavaria
           - de: Karl besiegt die Awaren an der Donau
-            en: Charles defeats the Avars on the Danube
+            en: Charlemagne defeats the Avars on the Danube
         explanation:
           de: "773/774 Langobarden, 788 Bayern, 791 bis 796 Awaren."
           en: "773/774 Lombards, 788 Bavaria, 791 to 796 Avars."
@@ -348,7 +340,7 @@ blocks:
         type: true-false
         text:
           de: Karl unterwarf die Sachsen in einem einzigen Feldzug.
-          en: Charles conquered the Saxons in a single campaign.
+          en: Charlemagne conquered the Saxons in a single campaign.
         answer: false
         explanation:
           de: "Die Sachsenkriege zogen sich von 772 bis 804 hin, über mehr als 30 Jahre."
@@ -382,7 +374,7 @@ blocks:
             en: Victory at Tours and Poitiers
         explanation:
           de: Karl hatte verschiedene Gegner und verschiedene Gründe.
-          en: Charles had different opponents and different reasons.
+          en: Charlemagne had different opponents and different reasons.
       - id: karl-quelle
         type: multiple-choice
         text:
@@ -391,42 +383,42 @@ blocks:
         options:
           - text:
               de: Schon zu Karls Zeit hielten manche Zeitgenossen Zwangstaufen für falsch.
-              en: "Even in Charles's time some contemporaries thought forced baptisms were wrong."
+              en: "Even in Charlemagne's time some contemporaries thought forced baptisms were wrong."
             correct: true
             info:
               de: "Ja, der Brief ist ein Beleg dafür."
               en: "Yes, the letter is evidence of this."
           - text:
               de: Alle Franken waren mit Karls Mission einverstanden.
-              en: "All Franks agreed with Charles's mission."
+              en: "All Franks agreed with Charlemagne's mission."
             correct: false
             info:
               de: Der Brief zeigt das Gegenteil.
               en: The letter shows the opposite.
           - text:
               de: "Der Brief stammt von einem Mann, der Karl nahestand."
-              en: The letter comes from a man close to Charles.
+              en: The letter comes from a man close to Charlemagne.
             correct: true
             info:
               de: "Ja, Alkuin kannte Karl gut und gehörte zu seinen Beratern."
-              en: "Yes, Alcuin knew Charles well and was one of his advisers."
+              en: "Yes, Alcuin knew Charlemagne well and was one of his advisers."
         explanation:
           de: "Quellen zeigen, dass es verschiedene Sichten gab."
           en: Sources show that there were different views.
       - id: karl-dazu
         type: number
         text:
-          de: "Vergleiche die beiden Karten. Wie viele Gebiete gehören 800 zum Reich, die 768 noch nicht dazugehörten?"
-          en: Compare the two maps. How many areas belong to the empire in 800 that did not belong to it in 768?
+          de: "Vergleiche die beiden Karten. Wie viele Gebiete der Karte von 800 gehören zu Karls Reich (nicht zum Papst), waren 768 aber noch nicht Teil des Frankenreichs F?"
+          en: "Compare the two maps. How many areas on the map of 800 belong to Charlemagne's empire (not to the pope) but were not yet part of the Frankish kingdom F in 768?"
         material:
           - type: labelled-figure
             image: images/karl-karte-reich-768.svg
             alt:
               de: "Karte des Reiches Karls im Jahr 768. F: Frankenreich in Frankreich und Westdeutschland, S: Sachsen im Norden, B: Bayern im Süden, L: Langobardenreich in Oberitalien, P: Gebiet des Papstes um Rom."
-              en: "Map of Charles's empire in 768. F: Frankish kingdom in France and western Germany, S: Saxony in the north, B: Bavaria in the south, L: Lombard kingdom in northern Italy, P: territory of the pope around Rome."
+              en: "Map of Charlemagne's empire in 768. F: Frankish kingdom in France and western Germany, S: Saxony in the north, B: Bavaria in the south, L: Lombard kingdom in northern Italy, P: territory of the pope around Rome."
             caption:
               de: Das Reich Karls im Jahr 768 (Schema).
-              en: "Charles's empire in 768 (schema)."
+              en: "Charlemagne's empire in 768 (schema)."
             legend: true
             labels:
               - marker: F
@@ -468,10 +460,10 @@ blocks:
             image: images/karl-karte-reich-800.svg
             alt:
               de: "Karte des Reiches Karls im Jahr 800. F: Frankenreich, S: Sachsen, B: Bayern, I: Italien, A: Awarenmark, M: Spanische Mark, P: Gebiet des Papstes."
-              en: "Map of Charles's empire in 800. F: Frankish kingdom, S: Saxony, B: Bavaria, I: Italy, A: Avar March, M: Spanish March, P: territory of the pope."
+              en: "Map of Charlemagne's empire in 800. F: Frankish kingdom, S: Saxony, B: Bavaria, I: Italy, A: Avar March, M: Spanish March, P: territory of the pope."
             caption:
               de: Das Reich Karls im Jahr 800 (Schema).
-              en: "Charles's empire in 800 (schema)."
+              en: "Charlemagne's empire in 800 (schema)."
             legend: true
             labels:
               - marker: F

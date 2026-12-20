@@ -19,7 +19,7 @@
   y: 217.5
 - id: "goten375"
   name: { "de": "Goten", "en": "Goths" }
-  kuerzel: "T"
+  kuerzel: "Go"
   muster: 2
   pfad: "M686.0 330.6L882.0 313.2L960.4 365.4L921.2 429.2L803.6 420.5L686.0 391.5Z"
   x: 803.6
@@ -29,25 +29,25 @@
   kuerzel: "H"
   muster: 5
   pfad: "M929.0 203.0L999.6 203.0L999.6 388.6L929.0 365.4Z"
-  x: 966.3
+  x: 944.7
   y: 290.0
 - id: "westrom450"
   name: { "de": "Weströmisches Reich", "en": "Western Roman Empire" }
-  kuerzel: "W"
+  kuerzel: "Wr"
   muster: 1
   pfad: "M239.1 295.8L294.0 290.0L323.4 333.5L323.4 377.0L337.1 406.0L360.6 400.2L356.7 469.8L294.0 484.3L286.2 420.5L264.6 362.5L225.4 333.5ZM360.6 446.6L395.9 391.5L454.7 382.8L488.0 388.6L539.0 400.2L595.8 411.8L595.8 507.5L584.1 580.0L539.0 626.4L517.4 681.5L454.7 684.4L415.5 493.0L388.1 458.2ZM450.8 614.8L529.2 614.8L529.2 687.3L450.8 687.3Z"
   x: 431.2
   y: 464.0
 - id: "ostrom"
   name: { "de": "Oströmisches Reich (Byzanz)", "en": "Eastern Roman Empire (Byzantium)" }
-  kuerzel: "O"
+  kuerzel: "Or"
   muster: 6
   pfad: "M595.8 420.5L617.4 426.3L656.6 443.7L797.7 426.3L797.7 493.0L999.6 493.0L999.6 725.0L595.8 725.0L595.8 507.5Z"
   x: 803.6
   y: 585.8
 - id: "westgoten"
   name: { "de": "Westgoten", "en": "Visigoths" }
-  kuerzel: "W"
+  kuerzel: "Wg"
   muster: 2
   pfad: "M0.0 469.8L172.5 368.3L245.0 388.6L301.8 455.3L305.8 493.0L282.2 510.4L278.3 638.0L186.2 690.2L109.8 696.0L0.0 696.0Z"
   x: 152.9
@@ -89,7 +89,7 @@
   y: 374.1
 - id: "ostgoten"
   name: { "de": "Ostgoten", "en": "Ostrogoths" }
-  kuerzel: "O"
+  kuerzel: "Og"
   muster: 3
   pfad: "M327.3 484.3L327.3 461.1L348.9 391.5L431.2 365.4L519.4 382.8L597.8 411.8L597.8 513.3L588.0 580.0L539.0 626.4L513.5 597.4L490.0 574.2L448.8 524.9L417.5 493.0L395.9 475.6L362.6 469.8ZM450.8 614.8L529.2 614.8L529.2 687.3L450.8 687.3Z"
   x: 460.6
@@ -166,7 +166,7 @@
   y: 516.2
 - id: "byzanz800"
   name: { "de": "Byzanz", "en": "Byzantium" }
-  kuerzel: "Z"
+  kuerzel: "By"
   muster: 6
   pfad: "M595.8 507.5L656.6 443.7L797.7 426.3L797.7 493.0L999.6 493.0L999.6 725.0L595.8 725.0L588.0 580.0Z"
   x: 725.2
@@ -194,14 +194,14 @@
   y: 336.4
 - id: "awarenmark"
   name: { "de": "Awarenmark", "en": "Avar March" }
-  kuerzel: "M"
+  kuerzel: "Aw"
   muster: 1
   pfad: "M488.0 382.8L486.1 330.6L548.8 330.6L556.6 388.6L521.4 406.0Z"
   x: 521.4
   y: 371.2
 - id: "spanische-mark"
   name: { "de": "Spanische Mark", "en": "Spanish March" }
-  kuerzel: "M"
+  kuerzel: "Sm"
   muster: 1
   pfad: "M180.3 484.3L250.9 504.6L280.3 510.4L278.3 545.2L233.2 553.9L207.8 533.6Z"
   x: 243.0
@@ -214,8 +214,8 @@
   x: 245.0
   y: 377.0
 - id: "mittelreich"
-  name: { "de": "Mittelreich (Lothar)", "en": "Middle kingdom (Lothair)" }
-  kuerzel: "M"
+  name: { "de": "Mittelreich (Lothars Reich)", "en": "Middle kingdom (Lothair's realm)" }
+  kuerzel: "Mi"
   muster: 2
   pfad: "M294.0 275.5L282.2 252.3L297.9 223.3L327.3 191.4L356.7 191.4L350.8 226.2L352.8 261.0L374.4 290.0L376.3 319.0L366.5 342.2L364.6 359.6L382.2 365.4L395.9 391.5L419.4 388.6L454.7 382.8L488.0 388.6L484.1 420.5L462.6 437.9L454.7 464.0L439.0 487.2L433.2 510.4L411.6 498.8L382.2 475.6L360.6 475.6L309.7 469.8L305.8 435.0L313.6 391.5L317.5 342.2L309.7 310.3Z"
   x: 343.0
@@ -228,7 +228,8 @@
   x: 441.0
   y: 281.3
 - id: "hrr962"
-  name: { "de": "Heiliges Römisches Reich (seit 962)", "en": "Holy Roman Empire (from 962)" }
+  name:
+    { "de": "Reich Ottos I. (später Heiliges Römisches Reich)", "en": "Otto I's empire (later the Holy Roman Empire)" }
   kuerzel: "H"
   muster: 3
   pfad: "M292.0 275.5L282.2 252.3L297.9 223.3L327.3 191.4L376.3 182.7L411.6 159.5L450.8 168.2L493.9 188.5L501.8 246.5L501.8 304.5L490.0 339.3L488.0 388.6L454.7 382.8L419.4 388.6L397.9 391.5L364.6 359.6L366.5 342.2L317.5 342.2L309.7 310.3ZM350.8 458.2L352.8 406.0L395.9 391.5L454.7 382.8L488.0 388.6L484.1 420.5L462.6 437.9L454.7 461.1L439.0 487.2L433.2 510.4L415.5 487.2L399.8 466.9L360.6 466.9Z"

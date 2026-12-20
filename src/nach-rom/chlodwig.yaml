@@ -45,8 +45,8 @@ blocks:
                 - tournai
                 - soissons
               satz:
-                de: "481: Chlodwig wird König der Salischen Franken. Im Süden liegt noch ein römisches Restreich unter Syagrius."
-                en: "481: Clovis becomes king of the Salian Franks. To the south lies a Roman remnant under Syagrius."
+                de: "481: Chlodwig wird König der Salischen Franken. Im Süden liegt noch ein Rest des Römischen Reiches unter Syagrius."
+                en: "481: Clovis becomes king of the Salian Franks. To the south lies a remnant of the Roman Empire under Syagrius."
               ausschnitt:
                 west: -6
                 ost: 12
@@ -66,8 +66,8 @@ blocks:
                 - reims
                 - zuelpich
               satz:
-                de: "Um 500: Chlodwig hat Syagrius besiegt (486) und Gebiete der Alemannen am Rhein gewonnen. Nach seiner Taufe in Reims sind die Franken seine Bundesgenossen in der Kirche."
-                en: "About 500: Clovis has defeated Syagrius (486) and won areas of the Alemanni on the Rhine. After his baptism at Reims, the Church stands with him."
+                de: "Um 500: Chlodwig hat Syagrius besiegt (486) und Gebiete der Alemannen am Rhein gewonnen. Nach seiner Taufe in Reims unterstützen ihn die Bischöfe."
+                en: "About 500: Clovis has defeated Syagrius (486) and won areas of the Alemanni on the Rhine. After his baptism at Reims, the bishops support him."
               ausschnitt:
                 west: -6
                 ost: 12
@@ -126,6 +126,13 @@ blocks:
           en: What was added between the stage about 500 and the stage 511?
         options:
           - text:
+              de: Das Land der Ostgoten
+              en: The land of the Ostrogoths
+            correct: false
+            info:
+              de: Die Ostgoten herrschten in Italien und blieben unabhängig.
+              en: The Ostrogoths ruled in Italy and stayed independent.
+          - text:
               de: Aquitanien im Südwesten
               en: Aquitaine in the south-west
             correct: true
@@ -139,13 +146,6 @@ blocks:
             info:
               de: "Burgund kam erst später zum Frankenreich, unter Chlodwigs Söhnen."
               en: "Burgundy joined the Frankish kingdom only later, under Clovis's sons."
-          - text:
-              de: Das Land der Ostgoten
-              en: The land of the Ostrogoths
-            correct: false
-            info:
-              de: Die Ostgoten herrschten in Italien und blieben unabhängig.
-              en: The Ostrogoths ruled in Italy and stayed independent.
         explanation:
           de: "Die Karte zeigt, dass das Reich nach Südwesten wuchs."
           en: The map shows that the kingdom grew to the south-west.
@@ -211,8 +211,8 @@ blocks:
               en: "Gregory, bishop of Tours in Gaul"
           - - de: Wann?
               en: When?
-            - de: "um 590, etwa 80 Jahre nach Chlodwigs Taufe"
-              en: "about 590, around 80 years after Clovis's baptism"
+            - de: "um 590, fast 90 Jahre nach Chlodwigs Taufe"
+              en: "about 590, almost 90 years after Clovis's baptism"
           - - de: Für wen?
               en: For whom?
             - de: Für Geistliche und gebildete Leser im Frankenreich
@@ -234,9 +234,9 @@ blocks:
       - type: text
         text:
           de: |
-            Gregor schreibt, Chlodwig habe im Kampf gegen die Alemannen so gebetet. Er habe gesiegt und sich danach taufen lassen. Das ist eine Geschichte mit Absicht: Sie zeigt, dass der christliche Gott stärker ist als die alten Götter. Gregor war Bischof und schrieb fast 90 Jahre später. Sicher ist nur: Chlodwig wurde katholisch, und das war politisch klug. Ob er wirklich so gebetet hat, wissen wir nicht.
+            Gregor schreibt, Chlodwig habe im Kampf gegen die Alemannen, ein anderes germanisches Volk, so gebetet. Das Gebet richtet sich an Jesus Christus, von dem seine Frau Chrodechild ihm erzählt hatte. Er habe gesiegt und sich danach taufen lassen. Das ist eine Geschichte mit Absicht: Sie zeigt, dass der christliche Gott stärker ist als die alten Götter. Gregor war Bischof und schrieb fast 90 Jahre später. Sicher ist nur: Chlodwig wurde katholisch, und das war politisch klug. Ob er wirklich so gebetet hat, wissen wir nicht.
           en: |
-            Gregory writes that Clovis prayed like this in the battle against the Alemanni. He won, he says, and had himself baptised afterwards. This is a story with a purpose: it shows that the Christian God is stronger than the old gods. Gregory was a bishop and wrote almost 90 years later. Only this is sure: Clovis became Catholic, and it was a clever political move. We do not know whether he really prayed like this.
+            Gregory writes that Clovis prayed like this in the battle against the Alemanni, another Germanic people. The prayer is addressed to Jesus Christ, of whom his wife Chrodechild had told him. He won, he says, and had himself baptised afterwards. This is a story with a purpose: it shows that the Christian God is stronger than the old gods. Gregory was a bishop and wrote almost 90 years later. Only this is sure: Clovis became Catholic, and it was a clever political move. We do not know whether he really prayed like this.
   - type: section
     id: uebung
     title:

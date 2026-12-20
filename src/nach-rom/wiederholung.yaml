@@ -146,3 +146,13 @@ blocks:
         wrong:
           de: "Lies noch einmal bei „Limes: Römer und Germanen“ nach."
           en: Read “The Roman frontier (limes)” again.
+recapTitles:
+  geschichte/epochen:
+    de: Epochen der Geschichte
+    en: Historical periods
+  geschichte/limes:
+    de: "Limes: Römer und Germanen"
+    en: The Roman frontier (limes)
+  geschichte/christen-im-roemischen-reich:
+    de: Christen im Römischen Reich
+    en: Christians in the Roman Empire

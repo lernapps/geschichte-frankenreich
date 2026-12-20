@@ -10,8 +10,8 @@ blocks:
   - type: section
     id: einstieg
     title:
-      de: Drei Wurzeln
-      en: Three roots
+      de: Drei Traditionen
+      en: Three traditions
     blocks:
       - type: text
         text:
@@ -51,9 +51,16 @@ blocks:
       - id: gross-wurzeln
         type: single-choice
         text:
-          de: "Das Salische Gesetz hielt fest, wie die Franken Streit regelten. Zu welcher Wurzel gehört es?"
-          en: The Salic Law recorded how the Franks settled disputes. Which root does it belong to?
+          de: "Das Salische Gesetz hielt fest, wie die Franken Streit regelten. Zu welcher Tradition gehört es?"
+          en: The Salic Law recorded how the Franks settled disputes. Which tradition does it belong to?
         options:
+          - text:
+              de: Zur römischen Tradition
+              en: The Roman tradition
+            correct: false
+            info:
+              de: "Es ist auf Latein geschrieben, enthält aber fränkisches Recht."
+              en: "It is written in Latin, but it contains Frankish law."
           - text:
               de: Zur germanischen Tradition
               en: The Germanic tradition
@@ -68,13 +75,6 @@ blocks:
             info:
               de: "Es regelt Buße und Streit, nicht den Glauben."
               en: "It regulates compensation and disputes, not faith."
-          - text:
-              de: Zur römischen Tradition
-              en: The Roman tradition
-            correct: false
-            info:
-              de: "Es ist auf Latein geschrieben, enthält aber fränkisches Recht."
-              en: "It is written in Latin, but it contains Frankish law."
         explanation:
           de: "Das Beispiel zeigt die Mischung: germanisches Recht in lateinischer Schrift."
           en: "The example shows the mixture: Germanic law in Latin writing."
@@ -87,11 +87,11 @@ blocks:
       - type: text
         text:
           de: |
-            Nach Chlodwig teilten seine Nachfolger das Reich oft unter den Söhnen. Streit gab es viel. Mit der Zeit regierten in den Teilreichen nicht mehr die Könige, sondern ihre obersten Beamten, die **Hausmeier**. Einer von ihnen, Karl Martell, besiegte 732 ein Heer aus Spanien bei Tours und Poitiers. Sein Sohn Pippin wollte selbst König sein.
+            Nach Chlodwig teilten seine Nachfolger das Reich oft unter den Söhnen. Streit gab es viel. Mit der Zeit regierten in den Teilreichen nicht mehr die Könige, sondern ihre obersten Beamten, die **Hausmeier**. Einer von ihnen, Karl Martell, besiegte 732 ein Heer der Araber aus Spanien bei Tours und Poitiers. Sein Sohn Pippin wollte selbst König sein.
 
             751 ließ sich Pippin zum König erheben, mit Zustimmung des Papstes. Der Papst brauchte Schutz vor den Langobarden in Italien. Der Heilige **Bonifatius** hatte als Missionar und Bischof die Kirche im Frankenreich gestärkt und eng an Rom gebunden. Pippin schützte den Papst und bekam dessen Segen. Die neue Königsfamilie heißt **Karolinger**, nach Karl Martell und später Karl dem Großen.
           en: |
-            After Clovis, his successors often divided the kingdom among their sons. There was a lot of quarrelling. In time the kings no longer ruled in the divided kingdoms. Their chief officials, the **mayors of the palace**, did. One of them, Charles Martel, defeated an army from Spain at Tours and Poitiers in 732. His son Pippin wanted to be king himself.
+            After Clovis, his successors often divided the kingdom among their sons. There was a lot of quarrelling. In time the kings no longer ruled in the divided kingdoms. Their chief officials, the **mayors of the palace**, did. One of them, Charles Martel, defeated an Arab army from Spain at Tours and Poitiers in 732. His son Pippin wanted to be king himself.
 
             In 751 Pippin had himself raised to be king, with the pope's agreement. The pope needed protection from the Lombards in Italy. Saint **Boniface**, as missionary and bishop, had strengthened the Church in the Frankish kingdom and tied it closely to Rome. Pippin protected the pope and got his blessing. The new royal family is called the **Carolingians**, after Charles Martel and later Charlemagne.
       - type: definition
@@ -216,6 +216,13 @@ blocks:
           en: "Pippin already held the power. Why did he still ask for the pope's agreement?"
         options:
           - text:
+              de: Der Papst verwaltete damals das Frankenreich für die Könige.
+              en: The pope was then running the Frankish kingdom for the kings.
+            correct: false
+            info:
+              de: "Das taten die Hausmeier, nicht der Papst."
+              en: "That was done by the mayors of the palace, not by the pope."
+          - text:
               de: Sie sollte seinen Anspruch auf den Königstitel vor den Franken rechtfertigen.
               en: It was meant to justify his claim to the royal title before the Franks.
             correct: true
@@ -236,13 +243,6 @@ blocks:
             info:
               de: Dieses Recht hatte der Papst nicht. Es war ein Mittel der Rechtfertigung.
               en: The pope had no such right. It was a means of justification.
-          - text:
-              de: Der Papst verwaltete damals das Frankenreich für die Könige.
-              en: The pope was then running the Frankish kingdom for the kings.
-            correct: false
-            info:
-              de: "Das taten die Hausmeier, nicht der Papst."
-              en: "That was done by the mayors of the palace, not by the pope."
         explanation:
           de: "Wer eine Herrschaft neu begründet, braucht Zustimmung, die andere überzeugt."
           en: Whoever founds a new rule needs agreement that convinces others.
@@ -317,13 +317,6 @@ blocks:
           en: Which pieces of evidence support the answer “A lot was kept”? Choose all.
         options:
           - text:
-              de: Latein blieb Sprache der Kirche und der Schrift.
-              en: Latin stayed the language of the Church and of writing.
-            correct: true
-            info:
-              de: "Ja, auch Chlodwigs Hof benutzte römische Schreiber."
-              en: "Yes, Clovis's court also used Roman scribes."
-          - text:
               de: Bischöfe saßen weiter in den römischen Städten.
               en: Bishops kept sitting in the Roman towns.
             correct: true
@@ -337,6 +330,13 @@ blocks:
             info:
               de: "Nein, der Kaiser im Westen war weg."
               en: "No, the emperor in the west was gone."
+          - text:
+              de: Latein blieb Sprache der Kirche und der Schrift.
+              en: Latin stayed the language of the Church and of writing.
+            correct: true
+            info:
+              de: "Ja, auch Chlodwigs Hof benutzte römische Schreiber."
+              en: "Yes, Clovis's court also used Roman scribes."
         explanation:
           de: Die Belege zeigen Kontinuität neben dem Bruch.
           en: The evidence shows continuity next to the break.
@@ -346,13 +346,6 @@ blocks:
           de: Welche Antwort passt am besten zur Leitfrage?
           en: Which answer fits the key question best?
         options:
-          - text:
-              de: "Das Römische Reich blieb in Teilen erhalten: Die Franken führten es fort und mischten Neues dazu."
-              en: "The Roman Empire lived on in parts: the Franks carried it on and mixed in new things."
-            correct: true
-            info:
-              de: Das ist eine begründete Antwort mit Belegen.
-              en: That is a reasoned answer with evidence.
           - text:
               de: "Das Römische Reich verschwand 476 ganz, die Franken fingen bei null an."
               en: "The Roman Empire vanished completely in 476, and the Franks started from nothing."
@@ -367,6 +360,13 @@ blocks:
             info:
               de: Die Franken blieben Franken und mischten Römisches mit Eigenem.
               en: The Franks stayed Franks and mixed Roman things with their own.
+          - text:
+              de: "Das Römische Reich blieb in Teilen erhalten: Die Franken führten es fort und mischten Neues dazu."
+              en: "The Roman Empire lived on in parts: the Franks carried it on and mixed in new things."
+            correct: true
+            info:
+              de: Das ist eine begründete Antwort mit Belegen.
+              en: That is a reasoned answer with evidence.
         explanation:
           de: Ein Urteil nennt seine Gründe.
           en: A verdict gives its reasons.
