@@ -28,12 +28,12 @@ Begriffe: Völkerwanderung, Frankenreich, Merowinger, Karolinger, Hausmeier, Mar
 - Zuordnen: `matching` (Volk – Gebiet, Stimme – Sicht). Beispiel `kaiser-sicht`.
 - Quelle: `single-choice` zur Absicht und Zeit einer Quelle. Beispiel `chlodwig-quelle`.
 - Belege und Urteil: `multiple-choice` mit Belegen, `single-choice` für die Urteilsart. Beispiel `gross-urteil-belege`.
-- Kartenvergleich: `multiple-choice` mit zwei Karten als `figure` im `material`. Beispiel `karl-dazu`.
-Falsche Optionen sind typische Fehlvorstellungen, gleich lang; eine Übung muss ohne die Seite nicht lösbar sein.
+- Kartenvergleich: `number` mit zwei Karten als `labelled-figure` im `material` (Legende an). Beispiel `karl-dazu`.
+Falsche Optionen sind typische Fehlvorstellungen, gleich lang, kein Signalwort („immer“, „nie“); die richtige Option steht nicht immer an erster Stelle (der Generator rotiert sie). Eine Übung darf ohne die Seite nicht lösbar sein.
 
 ## Figures
 
-Karte: `KarteAnzeige` mit `src/data/europa-grundkarte.yaml` (Natural Earth 1:50m, 11° W–40° O, 35–60° N), `europa-gebiete.yaml` (grobe Schemata, Grenzen ungefähr), `europa-orte.yaml`; Stände je Zeitpunkt, `muster` 1–6 je Herrschaft. Zeitstrahl: `ZeitstrahlAnzeige` am Kapitelanfang. Bilder: eigene SVG in `src/images/` (`karl-karte-reich-768.svg`, `karl-karte-reich-800.svg`, `karls-monogramm.svg`), `source: eigene Zeichnung`, `licence: CC0-1.0`, kein Text im SVG, `alt` und Bildunterschrift in beiden Sprachen. Komponenten sind Kopien aus lernapps/app-templates (`konzepte/geschichte`), Herkunft im Dateikopf.
+Karte: `KarteAnzeige` mit `src/data/europa-grundkarte.yaml` (Natural Earth 1:50m, 11° W–40° O, 35–60° N), `europa-gebiete.yaml` (grobe Schemata, Grenzen ungefähr), `europa-orte.yaml`; Stände je Zeitpunkt, `muster` 1–6 je Herrschaft. Zeitstrahl: `ZeitstrahlAnzeige` am Kapitelanfang. Küsten: Natural Earth (gemeinfrei) über world-atlas 2.0.2 (ISC), als Quelle in `src/app.yaml` genannt. Bilder: eigene SVG in `src/images/` (`karl-karte-reich-768.svg`, `karl-karte-reich-800.svg`, `karls-monogramm.svg`), `source: eigene Zeichnung`, `licence: CC0-1.0`, kein Text im SVG, `alt` und Bildunterschrift in beiden Sprachen. Komponenten sind Kopien aus lernapps/app-templates (`konzepte/geschichte`), Herkunft im Dateikopf.
 
 ## Sources
 
