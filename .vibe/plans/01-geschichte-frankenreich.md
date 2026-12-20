@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -79,9 +79,10 @@ Lernende erklären, wie nach dem Ende Roms im Westen neue Reiche entstanden, wie
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Freigabe Orchestrator für Recherche und Plan von #507 (Nachricht der Orchestrator-Session, 17.12.): karl-der-grosse auf zwei Seiten ist in Ordnung.
 
 ### Answers
 
@@ -118,30 +119,40 @@ Lernende erklären, wie nach dem Ende Roms im Westen neue Reiche entstanden, wie
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-- Karte: `KarteAnzeige` mit Grundkarte Europa, Gebiete je Stand, Orte (Pfalzen); Üben mit `labelled-figure` und `multiple-choice`.
+- Karte: `KarteAnzeige` mit Grundkarte Europa, Gebiete je Stand, Orte (Pfalzen); Üben mit `multiple-choice` und zwei Karten als `figure` im Material.
 - Zeitstrahl: `ZeitstrahlAnzeige` am Anfang jedes Kapitels; Üben `ordering` ohne Zahlen, `number`.
 - Quelle: `quote` mit Herkunft, Kärtchen als `table`; Darstellung als `text`; eigene Übersetzung gekennzeichnet.
 - Perspektiven: Kaiserkrönung mit Stimmen (fränkisch, päpstlich); Zuordnen mit `matching`.
 - Leitfrage und Urteil: je Kapitel am Anfang und Ende.
 - Bilder: eigene SVG-Nachzeichnungen, `source: eigene Zeichnung`, `licence: CC0-1.0`, kein Text im SVG.
 - Daten: `src/data/europa-grundkarte.yaml`, `europa-gebiete.yaml`, `europa-orte.yaml`.
+- Lernhandlung der Figuren: Die Karte (KarteAnzeige) zeigt Stände; Lernende schalten um und benennen, was neu ist; der Satz unter der Karte und die Legende nennen dasselbe. Der Zeitstrahl (ZeitstrahlAnzeige) zeigt, wo das Kapitel liegt. Die Karten-Figuren (SVG) sind das Material des Vergleichs, das Monogramm ist eine Urkunde als Überrest. Voraussetzungen ohne Übung: epochen, limes, christen-im-roemischen-reich auf der Wiederholungsseite.
+- Je Seite (Einstieg, Wechsel, Belohnung, Geschichte):
+  - wiederholung: Leitfrage und Zeitstrahl; Lesen, Selbsttest; Lernende wissen, was sie mitbringen; keine Geschichte.
+  - voelkerwanderung: Karte umschalten vor der Erklärung; Karte, Lesen, Quelle, Üben; sie begründen, warum 476 kein Stichtag ist; Karte verändert sich.
+  - chlodwig: Karte mit Frage „Was kam dazu?“; Quelle mit Kärtchen; Urteil über Gregors Absicht; Weg zur Taufe.
+  - grossreich: Tabelle der drei Wurzeln; Lesen, Quelle; Urteil zur Kapitel-Leitfrage; von Chlodwig zu Pippin.
+  - karl-reich: Zeitstrahl, Karte mit Frage; Quelle Alkuin, Kartenvergleich; Vergleich zweier Stände; Karl führt Krieg.
+  - regieren: Frage „Wo regiert der König?“ mit Karte; Quelle gegen Darstellung; Ämter ordnen; von Pfalz zu Pfalz.
+  - kaiserkroenung: Karte und Frage „Wer ist Kaiser?“; zwei Stimmen und Quellen; Sichten unterscheiden; Weihnachten in Rom.
+  - heiliges-roemisches-reich: Karte 843 mit Frage; Quelle, Urteil; Urteil zu Karl, Gegenwartsbezug Karlspreis; von Karl zu Otto.
 
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
@@ -165,12 +176,18 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Muster: Seite voelkerwanderung aus dem Entwurf in src/ aufbauen (Karte, Quelle, Übungen), bauen und ansehen
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seiten wiederholung, chlodwig, grossreich (Kapitel nach-rom) aufbauen und bauen
+- [ ] Seiten karl-reich, regieren (karl-der-grosse) aufbauen und bauen
+- [ ] Seiten kaiserkroenung, heiliges-roemisches-reich mit Urteil und Gegenwartsbezug aufbauen
+- [ ] Bilder (SVG), Glossar, Sprachen de und en prüfen; Kärtchen und Quellen kennzeichnen
+- [ ] Zwei Prüfer (Lernende, Fach) starten, Funde einarbeiten
+<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
