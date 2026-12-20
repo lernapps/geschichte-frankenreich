@@ -65,7 +65,9 @@ Damit die Grafen ihre Macht nicht missbrauchten, schickte Karl **Königsboten** 
 
 ### Quelle oder Darstellung?
 
-Wie war Karl selbst? Zwei Sorten Zeugnisse helfen: Einhards Lebensbeschreibung und Urkunden mit Karls Zeichen. Dazu kommt eine Darstellung: Albrecht Dürer malte um 1513 ein Bild Karls mit Krone und Reichsapfel. Das ist 700 Jahre später gemalt und zeigt, wie man sich Karl dann vorstellte.
+Wie war Karl selbst? Zwei Sorten Zeugnisse helfen: Einhards Lebensbeschreibung und Urkunden mit Karls Zeichen. Dazu kommt eine Darstellung: Albrecht Dürer malte 1512/13 ein Bild Karls mit Krone und Reichsapfel. Es entstand fast 700 Jahre nach Karls Tod und zeigt, wie man sich Karl dann vorstellte. Wie Karl wirklich aussah, zeigt es nicht.
+
+Bild: Ganzfigurenporträt eines bärtigen Herrschers mit Krone, prunkvollem Goldmantel, Schwert und Reichsapfel vor dunklem Hintergrund. Bildunterschrift: Darstellung: Karl der Große, gemalt von Albrecht Dürer 1512/13, fast 700 Jahre nach seinem Tod.
 
 > Er war kräftig und hoch gewachsen, die Augen groß und lebhaft. Seine Stimme war hell, passte aber nicht ganz zu seiner Gestalt. Er bemühte sich auch, das Schreiben zu lernen, und hatte Täfelchen unter dem Kopfkissen. Doch er fing zu spät an, und es gelang ihm wenig.
 >
@@ -80,16 +82,27 @@ Quellenkärtchen zu Einhard:
 - Warum? | Einhard wollte Karl ehren und sich dabei an römischen Kaiserbiografien orientieren.
 - Überrest oder Tradition? | Tradition: absichtlich geschrieben, aber von einem, der dabei war
 
-Bild: Schematische Nachzeichnung des Karlsmonogramms: ein Kreuz aus Strichen mit einem Rhombus in der Mitte und Zeichen an den Seiten. Bildunterschrift: Das Karlsmonogramm, vereinfacht nachgezeichnet. Den Strich in der Mitte zog Karl selbst.
+Bild: Beschriftetes Pergament mit brauner Tinte, unten in der Mitte ein verschlungenes Monogramm und ein Kreuz. Bildunterschrift: Quelle: Urkunde Karls des Großen von 797 mit dem Monogramm des Herrschers. Den Strich in der Mitte zog Karl selbst.
 
-Quellenkärtchen zum Karlsmonogramm:
+Quellenkärtchen zur Urkunde von 797:
 - Frage | Antwort
-- Was? | Ein Zeichen, mit dem Karl Urkunden beglaubigte (hier vereinfacht nachgezeichnet)
+- Was? | Eine Urkunde Karls mit seinem Monogramm, mit dem er sie beglaubigte
 - Wer? | Karl selbst zog den Strich in der Mitte, der Schreiber schrieb den Rest
-- Wann? | um 800
+- Wann? | 31. März 797
 - Für wen? | Für die, die die Urkunde lasen und danach handelten
 - Warum? | Die Urkunde sollte beweisen: Der König hat es angeordnet.
 - Überrest oder Tradition? | Überrest: ein Rechtsdokument für den Alltag des Reiches
+
+Bild: Silbermünze mit dem Kopf eines Mannes mit Lorbeerkranz im Profil, ringsum lateinische Buchstaben. Bildunterschrift: Quelle: Silberdenar Karls des Großen. Die Umschrift KAROLVS IMP AVG nennt ihn Kaiser (imperator augustus).
+
+Quellenkärtchen zum Denar:
+- Frage | Antwort
+- Was? | Eine Silbermünze mit Karls Kopf und dem Kaisertitel
+- Wer? | Die Münzstätte Mainz im Auftrag des Kaisers
+- Wann? | 812 bis 814, nach der Kaiserkrönung
+- Für wen? | Für alle, die damit zahlten
+- Warum? | Die Münze zeigt den Herrscher und seinen Titel und sollte in Umlauf bringen, wer regiert.
+- Überrest oder Tradition? | Überrest: eine Münze für den Alltag, nicht für spätere Leser
 
 ### Üben
 
@@ -181,7 +194,7 @@ Quellenkärtchen zum Karlsmonogramm:
 
 ### Aufgabe regieren-darstellung
 
-- Aufgabe: Dürers Bild von Karl von etwa 1513 ist …
+- Aufgabe: Dürers Bild von Karl von 1512/13 ist …
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ eine Quelle für Karls Aussehen, weil es ihn zeigt. – Dürer hat Karl nie gesehen.

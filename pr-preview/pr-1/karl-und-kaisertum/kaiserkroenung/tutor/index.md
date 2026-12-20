@@ -59,6 +59,8 @@ Am 25. Dezember 800 setzte der Papst Karl in der Peterskirche in Rom eine Krone 
 
 **Römischer Geistlicher** (erfunden, gestützt auf das Papstbuch): „Unser Papst hat Karl mit eigenen Händen gekrönt. So steht es im Buch über sein Leben.“
 
+Bild: Ein Papst setzt einem knienden Herrscher in blauem Mantel eine Krone auf, ringsum Bischöfe in roten Gewändern in einer Kirche. Bildunterschrift: Darstellung: Die Krönung Karls im Jahr 800, gemalt um 1455 bis 1460 in Frankreich, über 600 Jahre später. Kleidung und Kirche sind die der Malerzeit.
+
 > Der Papst setzte ihm eine Krone auf, und das ganze römische Volk rief: Karl, dem Augustus (so hieß der erste römische Kaiser, später ein Kaisertitel), von Gott gekrönten, großen, friedenbringenden Kaiser der Römer, Leben und Sieg! Er wurde nun Kaiser und Augustus genannt.
 >
 > – Reichsannalen, Eintrag zum Jahr 801 (die Annalen zählten das neue Jahr ab Weihnachten, nach heutiger Zählung 800), kurz nach 800

@@ -59,6 +59,8 @@ We do not know exactly when the baptism was: scholars name years between 497 and
 
 - **Merovingians**: The royal family of the Franks from Clovis to 751. It is named after the ancestor Merovech.
 
+Picture: Medieval manuscript painting: a crowned man stands naked in a baptismal font while a bishop with mitre and crozier blesses him; men in long robes stand at the left and a dove hovers above. Caption: Account: the baptism of Clovis, painted in the 14th century, about 800 years after the event.
+
 > Jesus Christ, of whom Chrodechild says that you are the son of the living God: if you give me victory over these enemies, I will believe in you and be baptised in your name. For I have called on my gods, and they have not helped me.
 >
 > – Gregory of Tours, Ten Books of Histories, book 2, chapter 30, about 590

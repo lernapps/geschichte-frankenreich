@@ -65,7 +65,9 @@ To stop the counts from abusing their power, Charlemagne sent out **royal envoys
 
 ### Source or account?
 
-What was Charlemagne like? Two kinds of evidence help: Einhard's life of Charlemagne and charters with Charlemagne's mark. There is also an account: Albrecht Dürer painted a picture of Charlemagne with a crown and orb about 1513. That is painted 700 years later and shows how people then imagined Charlemagne.
+What was Charlemagne like? Two kinds of evidence help: Einhard's life of Charlemagne and charters with Charlemagne's mark. There is also an account: Albrecht Dürer painted a picture of Charlemagne with a crown and orb in 1512/13. It was made almost 700 years after Charlemagne's death and shows how people then imagined him. It does not show what he really looked like.
+
+Picture: Portrait of a bearded ruler with crown, richly decorated golden cloak, sword and orb against a dark background. Caption: Account: Charlemagne, painted by Albrecht Dürer in 1512/13, almost 700 years after his death.
 
 > He was strong and tall, with large and lively eyes. His voice was clear but did not quite suit his build. He also tried to learn to write and kept tablets under his pillow. But he started too late, and he had little success.
 >
@@ -80,16 +82,27 @@ Source card for Einhard:
 - Why? | Einhard wanted to honour Charlemagne and followed the model of Roman emperors' biographies.
 - Unintentional or intentional? | Intentional: written on purpose, but by someone who was there
 
-Picture: Schematic redrawing of Charlemagne's monogram: a cross of strokes with a diamond in the middle and marks at the sides. Caption: Charlemagne's monogram, redrawn in a simplified way. Charlemagne drew the stroke in the middle himself.
+Picture: Parchment written in brown ink, with an interlaced monogram and a cross at the bottom centre. Caption: Source: charter of Charlemagne from 797 with the ruler's monogram. Charlemagne drew the stroke in the middle himself.
 
-Source card for the Charlemagne monogram:
+Source card for the charter of 797:
 - Question | Answer
-- What? | A mark with which Charlemagne authenticated charters (here redrawn in a simplified way)
+- What? | A charter of Charlemagne with his monogram, with which he authenticated it
 - Who? | Charlemagne himself drew the stroke in the middle, the scribe wrote the rest
-- When? | about 800
+- When? | 31 March 797
 - For whom? | For those who read the charter and acted on it
 - Why? | The charter was meant to prove: the king ordered this.
 - Unintentional or intentional? | Unintentional: a legal document for the everyday running of the empire
+
+Picture: Silver coin showing the head of a man with a laurel wreath in profile, surrounded by Latin letters. Caption: Source: silver denarius of Charlemagne. The legend KAROLVS IMP AVG calls him emperor (imperator augustus).
+
+Source card for the denarius:
+- Question | Answer
+- What? | A silver coin with Charlemagne's head and the imperial title
+- Who? | The mint at Mainz on behalf of the emperor
+- When? | 812 to 814, after the imperial coronation
+- For whom? | For everybody who paid with it
+- Why? | The coin shows the ruler and his title and made known who ruled.
+- Unintentional or intentional? | Unintentional: a coin for everyday use, not for later readers
 
 ### Practise
 
@@ -181,7 +194,7 @@ Source card for the Charlemagne monogram:
 
 ### Exercise regieren-darstellung
 
-- Task: Dürer's picture of Charlemagne from about 1513 is …
+- Task: Dürer's picture of Charlemagne from 1512/13 is …
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ a source for Charlemagne's looks, because it shows him. – Dürer never saw Charlemagne.

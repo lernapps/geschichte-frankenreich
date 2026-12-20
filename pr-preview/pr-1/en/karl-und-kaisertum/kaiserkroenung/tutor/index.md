@@ -59,6 +59,8 @@ On 25 December 800 the pope put a crown on Charlemagne in St Peter's church in R
 
 **Roman clergyman** (invented, based on the Book of the Popes): “Our pope crowned Charlemagne with his own hands. That is how it is written in the book about his life.”
 
+Picture: A pope places a crown on a kneeling ruler in a blue cloak, surrounded by bishops in red robes inside a church. Caption: Account: the coronation of Charlemagne in 800, painted in France around 1455 to 1460, more than 600 years later. The clothes and the church are those of the painter's time.
+
 > The pope put a crown on him, and the whole Roman people cried: To Charlemagne, Augustus (the name of the first Roman emperor, later a title of emperors), crowned by God, great and peace-bringing emperor of the Romans, life and victory! He was now called emperor and Augustus.
 >
 > – Royal Frankish Annals, Entry for the year 801 (the annals started the new year at Christmas; 800 by our count), shortly after 800

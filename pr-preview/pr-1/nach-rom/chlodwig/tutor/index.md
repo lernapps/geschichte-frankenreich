@@ -59,6 +59,8 @@ Wann genau die Taufe war, wissen wir nicht: Die Forschung nennt Jahre zwischen 4
 
 - **Merowinger**: Die Königsfamilie der Franken von Chlodwig bis 751. Sie ist nach dem Ahnherrn Merowech benannt.
 
+Bild: Mittelalterliche Buchmalerei: Ein nackter gekrönter Mann steht im Taufbecken, ein Bischof mit Mitra und Stab segnet ihn, links stehen Männer in langen Gewändern, oben schwebt eine Taube. Bildunterschrift: Darstellung: Die Taufe Chlodwigs, gemalt im 14. Jahrhundert, rund 800 Jahre nach dem Ereignis.
+
 > Jesus Christus, von dem Chrodechild sagt, du seist der Sohn des lebendigen Gottes: Wenn du mir den Sieg über diese Feinde gibst, will ich an dich glauben und mich in deinem Namen taufen lassen. Denn ich habe meine Götter gerufen, und sie haben mir nicht geholfen.
 >
 > – Gregor von Tours, Zehn Bücher Geschichten, Buch 2, Kapitel 30, um 590
