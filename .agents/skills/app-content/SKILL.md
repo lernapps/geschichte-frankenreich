@@ -33,7 +33,7 @@ Falsche Optionen sind typische Fehlvorstellungen, gleich lang, kein Signalwort (
 
 ## Figures
 
-Karte: `KarteAnzeige` mit `src/data/europa-grundkarte.yaml` (Natural Earth 1:50m, 11° W–40° O, 35–60° N), `europa-gebiete.yaml` (grobe Schemata, Grenzen ungefähr), `europa-orte.yaml`; Stände je Zeitpunkt, `muster` 1–6 je Herrschaft. Zeitstrahl: `ZeitstrahlAnzeige` am Kapitelanfang. Küsten: Natural Earth (gemeinfrei) über world-atlas 2.0.2 (ISC), als Quelle in `src/app.yaml` genannt. Bilder: eigene SVG in `src/images/` (`karl-karte-reich-768.svg`, `karl-karte-reich-800.svg`, `karls-monogramm.svg`), `source: eigene Zeichnung`, `licence: CC0-1.0`, kein Text im SVG, `alt` und Bildunterschrift in beiden Sprachen. Komponenten sind Kopien aus lernapps/app-templates (`konzepte/geschichte`), Herkunft im Dateikopf.
+Karte: `KarteAnzeige` mit `src/data/europa-grundkarte.yaml` (Natural Earth 1:50m, 11° W–40° O, 35–60° N), `europa-gebiete.yaml` (grobe Schemata, Grenzen ungefähr), `europa-orte.yaml`; Stände je Zeitpunkt, `muster` 1–6 je Herrschaft. Zeitstrahl: `ZeitstrahlAnzeige` am Kapitelanfang. Küsten: Natural Earth (gemeinfrei) über world-atlas 2.0.2 (ISC), als Quelle in `src/app.yaml` genannt. Bilder: Karten als eigene SVG in `src/images/` (`karl-karte-reich-768.svg`, `karl-karte-reich-800.svg`, `source: eigene Zeichnung`, `licence: CC0-1.0`, kein Text im SVG). Historische Bilder nur im Original (Urkunde, Münze, Gemälde, Buchmalerei, geliefert in lernapps/geschichte-frankenreich Branch `vorgaben` unter `bilder/`), mit Quellen-URL, Urheber und Lizenz am `figure`; keine gezeichnete historische Person. `alt` und Bildunterschrift in beiden Sprachen. Komponenten sind Kopien aus lernapps/app-templates (`konzepte/geschichte`), Herkunft im Dateikopf.
 
 ## Sources
 

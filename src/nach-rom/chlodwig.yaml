@@ -172,6 +172,17 @@ blocks:
         explanation:
           de: Die Königsfamilie der Franken von Chlodwig bis 751. Sie ist nach dem Ahnherrn Merowech benannt.
           en: The royal family of the Franks from Clovis to 751. It is named after the ancestor Merovech.
+      - type: figure
+        image: images/chlodwig-taufe-chronik.jpg
+        alt:
+          de: "Mittelalterliche Buchmalerei: Ein nackter gekrönter Mann steht im Taufbecken, ein Bischof mit Mitra und Stab segnet ihn, links stehen Männer in langen Gewändern, oben schwebt eine Taube."
+          en: "Medieval manuscript painting: a crowned man stands naked in a baptismal font while a bishop with mitre and crozier blesses him; men in long robes stand at the left and a dove hovers above."
+        caption:
+          de: "Darstellung: Die Taufe Chlodwigs, gemalt im 14. Jahrhundert, rund 800 Jahre nach dem Ereignis."
+          en: "Account: the baptism of Clovis, painted in the 14th century, about 800 years after the event."
+        source: https://commons.wikimedia.org/wiki/File:Baptism_of_Clovis,_from_Chroniques_de_France_ou_de_St_Denis,_14th_century_(22727635581).jpg
+        author: unbekannter Buchmaler (Chroniques de France ou de Saint-Denis, British Library)
+        licence: gemeinfrei
       - type: quote
         text:
           de: "Jesus Christus, von dem Chrodechild sagt, du seist der Sohn des lebendigen Gottes: Wenn du mir den Sieg über diese Feinde gibst, will ich an dich glauben und mich in deinem Namen taufen lassen. Denn ich habe meine Götter gerufen, und sie haben mir nicht geholfen."

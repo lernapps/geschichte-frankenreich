@@ -135,6 +135,17 @@ blocks:
             **Frankish court clergyman** (invented, based on the Royal Frankish Annals): “The Roman people cried: To Charlemagne, crowned by God, life and victory! That is how it is written in our annals.”
 
             **Roman clergyman** (invented, based on the Book of the Popes): “Our pope crowned Charlemagne with his own hands. That is how it is written in the book about his life.”
+      - type: figure
+        image: images/karl-kaiserkroenung-800.jpg
+        alt:
+          de: Ein Papst setzt einem knienden Herrscher in blauem Mantel eine Krone auf, ringsum Bischöfe in roten Gewändern in einer Kirche.
+          en: A pope places a crown on a kneeling ruler in a blue cloak, surrounded by bishops in red robes inside a church.
+        caption:
+          de: "Darstellung: Die Krönung Karls im Jahr 800, gemalt um 1455 bis 1460 in Frankreich, über 600 Jahre später. Kleidung und Kirche sind die der Malerzeit."
+          en: "Account: the coronation of Charlemagne in 800, painted in France around 1455 to 1460, more than 600 years later. The clothes and the church are those of the painter's time."
+        source: https://commons.wikimedia.org/wiki/File:Sacre_de_Charlemagne.jpg
+        author: Jean Fouquet (Werkstatt oder Umkreis)
+        licence: gemeinfrei
       - type: quote
         text:
           de: "Der Papst setzte ihm eine Krone auf, und das ganze römische Volk rief: Karl, dem Augustus (so hieß der erste römische Kaiser, später ein Kaisertitel), von Gott gekrönten, großen, friedenbringenden Kaiser der Römer, Leben und Sieg! Er wurde nun Kaiser und Augustus genannt."
