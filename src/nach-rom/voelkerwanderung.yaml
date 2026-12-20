@@ -77,6 +77,7 @@ blocks:
                 - vandalen
                 - burgunder
                 - salier481
+                - nordgallien
                 - angelsachsen
                 - ostgoten
               orte:
@@ -110,15 +111,36 @@ blocks:
         nojs:
           de: "Karte Europas in drei Ständen. Um 375: Römisches Reich von Britannien bis Kleinasien; im Norden Germanen und Goten, im Osten Hunnen. Um 450: Weströmisches Reich kleiner, Reiche der Westgoten, Vandalen, Burgunder, Franken und Angelsachsen, Hunnenreich in Pannonien, Oströmisches Reich. Um 500: kein Kaiser im Westen; Ostgoten in Italien, Westgoten in Spanien, Vandalen in Nordafrika, Burgunder, Franken, Angelsachsen, Oströmisches Reich."
           en: "Map of Europe in three stages. About 375: Roman Empire from Britain to Asia Minor; Germanic peoples and Goths in the north, Huns in the east. About 450: smaller Western Roman Empire, kingdoms of the Visigoths, Vandals, Burgundians, Franks and Anglo-Saxons, Hunnic empire in Pannonia, Eastern Roman Empire. About 500: no emperor in the west; Ostrogoths in Italy, Visigoths in Spain, Vandals in North Africa, Burgundians, Franks, Anglo-Saxons, Eastern Roman Empire."
-      - id: voelker-ein-reich
-        type: true-false
+      - id: voelker-karte
+        type: single-choice
         text:
-          de: "Um 500 gab es im Westen noch einen römischen Kaiser, der über ganz Italien, Gallien und Spanien herrschte."
-          en: "About 500 there was still a Roman emperor in the west who ruled all of Italy, Gaul and Spain."
-        answer: false
+          de: Was zeigt die Karte beim Vergleich von „Um 375“ und „Um 500“ im Westen?
+          en: What does the map show in the west when you compare “About 375” with “About 500”?
+        options:
+          - text:
+              de: Mehrere germanische Könige herrschen statt eines Kaisers.
+              en: Several Germanic kings rule instead of one emperor.
+            correct: true
+            info:
+              de: "Ja: Aus einem Reich wurden viele."
+              en: "Yes: one empire in the west became many kingdoms."
+          - text:
+              de: Das Römische Reich hat im Westen seine Größe behalten.
+              en: The Roman Empire has kept its size in the west.
+            correct: false
+            info:
+              de: Die Karte zeigt das Gegenteil.
+              en: "The map shows the opposite: there is no Roman Empire left in the west."
+          - text:
+              de: Die Germanen haben das Reich bis Konstantinopel erobert.
+              en: The Germanic peoples have conquered the empire as far as Constantinople.
+            correct: false
+            info:
+              de: Der Osten bleibt oströmisch.
+              en: "The east stays Roman (Eastern Roman), shown in a colour of its own."
         explanation:
-          de: "Falsch: Um 500 herrschten im Westen germanische Könige in eigenen Reichen. Nur im Osten gab es weiter einen Kaiser."
-          en: "False: about 500 Germanic kings ruled in kingdoms of their own in the west. Only the east still had an emperor."
+          de: "Die Karte zeigt den Wandel: viele Reiche im Westen, der Osten bleibt."
+          en: "The map shows the change: many kingdoms in the west, the east stays."
   - type: section
     id: erklaerung
     title:
@@ -185,28 +207,28 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: de
-              en: en
+            - de: "Ein Satz aus einer Chronik: Mit dem letzten Kaiser des Westens ging das Westreich unter."
+              en: "A sentence from a chronicle: with the last emperor of the west, the Western Empire came to an end."
           - - de: Wer?
               en: Who?
-            - de: de
-              en: en
+            - de: "Marcellinus Comes, ein Beamter und Geschichtsschreiber in Konstantinopel"
+              en: "Marcellinus Comes, an official and historian in Constantinople"
           - - de: Wann?
               en: When?
-            - de: de
-              en: en
+            - de: "um 518, also etwa 40 Jahre nach den Ereignissen"
+              en: "about 518, around 40 years after the events"
           - - de: Für wen?
               en: For whom?
-            - de: de
-              en: en
+            - de: Für Leser im Oströmischen Reich
+              en: For readers in the Eastern Roman Empire
           - - de: Warum?
               en: Why?
-            - de: de
-              en: en
+            - de: Er wollte die Geschichte des Reiches von Konstantinopel aus ordnen. Für ihn war das Kaisertum im Osten das eigentliche Römische Reich.
+              en: "He wanted to put the history of the empire in order from Constantinople. For him, the emperorship in the east was the real Roman Empire."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
-            - de: de
-              en: en
+            - de: "Tradition: absichtlich geschrieben, später und aus der Sicht des Ostens"
+              en: "Intentional: written on purpose, later and from the point of view of the east"
       - type: text
         text:
           de: |
@@ -226,33 +248,33 @@ blocks:
           en: Why can the beginning of the Middle Ages not be pinned to one year?
         options:
           - text:
-              de: "Das Leben vieler Menschen änderte sich nur langsam, und im Osten bestand das Römische Reich weiter."
-              en: "Life changed only slowly for many people, and in the east the Roman Empire went on."
+              de: Weil das Leben vieler Menschen gleich blieb und der Osten bestehen blieb.
+              en: Because life stayed the same for many people and the east lived on.
             correct: true
             info:
-              de: "Genau: Nach 476 gab es Römer, Latein und römische Beamte weiter, und der Kaiser in Konstantinopel herrschte noch."
-              en: "Exactly: after 476 there were still Romans, Latin and Roman officials, and the emperor in Constantinople still ruled."
+              de: "Genau: Nach 476 gab es Römer, Latein und römische Beamte weiter, und in Konstantinopel herrschte noch ein Kaiser."
+              en: "Exactly: after 476 there were still Romans, Latin and Roman officials, and an emperor still ruled in Constantinople."
           - text:
-              de: Weil niemand das Jahr 476 aufgeschrieben hat.
-              en: Because nobody wrote down the year 476.
+              de: Weil die Germanen das ganze Reich schon 410 erobert hatten.
+              en: Because the Germanic peoples had already conquered the whole empire in 410.
             correct: false
             info:
-              de: "Doch, es gibt Quellen zu 476. Aber sie zeigen, wie verschieden man das Ereignis deutete."
-              en: Yes they did; there are sources for 476. But they show how differently people read the event.
+              de: "410 plünderten Westgoten Rom, sie eroberten aber nicht das ganze Reich."
+              en: "In 410 Visigoths plundered Rome, but they did not conquer the whole empire."
           - text:
-              de: Weil es damals einen Kalender mit nur drei Monaten gab.
-              en: Because there was a calendar with only three months then.
+              de: Weil Odoaker 476 den Kaiser im Osten gestürzt hat.
+              en: Because Odoaker overthrew the emperor in the east in 476.
             correct: false
             info:
-              de: "Die Römer hatten einen Kalender mit zwölf Monaten, er ist die Grundlage unseres Kalenders."
-              en: The Romans had a calendar of twelve months. It is the basis of our calendar.
+              de: Odoaker setzte den Kaiser im Westen ab.
+              en: Odoaker removed the emperor in the west and recognised the one in the east.
           - text:
-              de: Weil die Germanen am selben Tag in ganz Europa angriffen.
-              en: Because the Germanic peoples attacked all over Europe on the same day.
+              de: Weil die Römer 476 alle Gebiete freiwillig abgegeben haben.
+              en: Because the Romans gave up all their lands willingly in 476.
             correct: false
             info:
-              de: Die Wanderungen dauerten Jahrhunderte und verliefen sehr verschieden.
-              en: The migrations lasted centuries and went very differently.
+              de: Die Macht ging über Jahrzehnte an Heerführer und Könige.
+              en: There was no willing handover. Power passed over decades to generals and kings.
         explanation:
           de: "Geschichte wird in Epochen eingeteilt, um zu ordnen. Die Grenzen sind Vorschläge von Historikern, die wirklichen Veränderungen dauerten lange."
           en: History is divided into periods to bring order. The borders are suggestions by historians; the real changes took a long time.
@@ -303,12 +325,18 @@ blocks:
             right:
               de: Britannien
               en: Britain
+          - left:
+              de: Franken
+              en: Franks
+            right:
+              de: Nordgallien
+              en: Northern Gaul
         distractors:
-          - de: Island
-            en: Iceland
+          - de: Pannonien
+            en: Pannonia
         explanation:
-          de: "Die Karte zeigt es: Westgoten im Westen, Vandalen jenseits des Meeres in Nordafrika, Ostgoten in Italien und Angelsachsen auf der Insel."
-          en: "The map shows it: Visigoths in the west, Vandals across the sea in North Africa, Ostrogoths in Italy and Anglo-Saxons on the island."
+          de: "Die Karte zeigt es: Westgoten im Westen, Vandalen jenseits des Meeres in Nordafrika, Ostgoten in Italien, Angelsachsen auf der Insel und Franken in Nordgallien."
+          en: "The map shows it: Visigoths in the west, Vandals across the sea in North Africa, Ostrogoths in Italy, Anglo-Saxons on the island and Franks in northern Gaul."
       - id: voelker-jahre
         type: number
         text:
@@ -329,8 +357,8 @@ blocks:
               de: Du hast gerechnet 476 plus 375. Du sollst abziehen.
               en: You added 476 and 375. You have to subtract.
         explanation:
-          de: 476 minus 375 sind 101 Jahre. Die Völkerwanderung bis zum Ende des Westreichs dauerte also etwa ein Jahrhundert.
-          en: 476 minus 375 is 101 years. So the Migration Period up to the end of the Western Empire lasted about a century.
+          de: 476 minus 375 sind 101 Jahre. Das ist die Zeit von den Hunnen bis zum Ende des Westreichs. Die Wanderungen gingen danach noch lange weiter.
+          en: 476 minus 375 is 101 years. That is the time from the Huns to the end of the Western Empire. The migrations went on for a long time afterwards.
       - id: voelker-gruende
         type: multiple-choice
         text:
@@ -352,19 +380,56 @@ blocks:
               de: "Ja, das Heer konnte nicht überall sein."
               en: "Yes, the army could not be everywhere."
           - text:
-              de: "Der Kaiser im Westen war oft schwach, Heerführer hatten die Macht."
-              en: "The emperor in the west was often weak, and generals held the power."
+              de: Heerführer hatten mehr Macht als der Kaiser im Westen.
+              en: Generals held more power than the emperor in the west.
             correct: true
             info:
               de: "Ja, wie bei Odoaker."
               en: "Yes, as with Odoaker."
           - text:
-              de: Die Franken hatten schon das ganze Reich erobert.
-              en: The Franks had already conquered the whole empire.
+              de: Die Hunnen eroberten Rom und setzten den Kaiser ab.
+              en: The Huns conquered Rome and removed the emperor.
             correct: false
             info:
-              de: "Nein, die Franken wuchsen erst danach zu einem Großreich."
-              en: "No, the Franks grew into a large kingdom only later."
+              de: "Nein, die Hunnen waren Auslöser der Wanderungen. Den Kaiser setzte Odoaker ab."
+              en: "No, the Huns set off the migrations. Odoaker removed the emperor."
         explanation:
           de: Mehrere Gründe wirkten zusammen. Eine einzelne Ursache gab es nicht.
           en: Several causes worked together. There was no single cause.
+      - id: voelker-marcellinus
+        type: single-choice
+        text:
+          de: "Marcellinus schreibt in Konstantinopel, das Westreich sei mit Romulus Augustulus untergegangen. Was folgt daraus für die Quelle?"
+          en: Marcellinus writes in Constantinople that the Western Empire came to an end with Romulus Augustulus. What follows for the source?
+        options:
+          - text:
+              de: Er sieht das Reich im Osten als das eigentliche Römische Reich.
+              en: He sees the empire in the east as the real Roman Empire.
+            correct: true
+            info:
+              de: "Ja, er schrieb für Leser im Oströmischen Reich."
+              en: "Yes, the card says so: he wrote for readers in the Eastern Roman Empire."
+          - text:
+              de: Er war 476 in Rom und hat das Ende selbst erlebt.
+              en: He was in Rome in 476 and saw the end himself.
+            correct: false
+            info:
+              de: "Er schrieb rund 40 Jahre später, aus Konstantinopel."
+              en: "He wrote around 40 years later, from Constantinople."
+          - text:
+              de: "Er schrieb den Satz sofort, als der Kaiser abgesetzt wurde."
+              en: He wrote the sentence right away when the emperor was removed.
+            correct: false
+            info:
+              de: "Die Chronik entstand um 518, nicht 476."
+              en: "The chronicle was written about 518, not 476."
+          - text:
+              de: Er wollte Odoaker als neuen Kaiser feiern.
+              en: He wanted to celebrate Odoaker as the new emperor.
+            correct: false
+            info:
+              de: Davon steht nichts im Satz.
+              en: Nothing about this is in the sentence. For Marcellinus the Western Empire came to an end.
+        explanation:
+          de: "Eine Quelle zeigt den Standpunkt dessen, der schreibt."
+          en: A source shows the standpoint of the person who writes.

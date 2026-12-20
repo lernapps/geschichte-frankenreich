@@ -14,6 +14,10 @@ chapters:
   - karl-und-kaisertum
 sources:
   - title:
+      de: "Küsten der Karten: Natural Earth (gemeinfrei) über world-atlas (ISC)"
+      en: "Coastlines of the maps: Natural Earth (public domain) via world-atlas (ISC)"
+    url: "https://www.naturalearthdata.com/"
+  - title:
       de: "Lernlandkarte Geschichte: Mittelalter"
       en: "Learning map History: Middle Ages"
     url: "https://lernapps.net/apps/map/geschichte/"

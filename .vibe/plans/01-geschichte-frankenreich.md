@@ -30,6 +30,7 @@ Lernende erklären, wie nach dem Ende Roms im Westen neue Reiche entstanden, wie
 - Komponenten nur G-01 `ZeitstrahlAnzeige` und G-02 `KarteAnzeige` (Kopie aus app-templates, `konzepte/geschichte`); keine eigene Komponente.
 - Fünf Bausteine auf zwei Kapitel, acht Seiten (eine Wiederholung); `karl-der-grosse` bekommt zwei Seiten (Reich, Regieren). (guess)
 - Quellen alter Texte in eigener Übersetzung, gekennzeichnet; Bilder als eigene SVG-Nachzeichnung, weil Wikimedia Commons von hier gesperrt sein kann.
+- Kein `scope`: die App hat keine `open-task` und folgt keinem eigenen Material des Erstellers.
 - Keine Klassenstufe in Titeln und Texten; `ordering` ohne Zahl in den Optionen.
 
 
@@ -170,14 +171,14 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Muster: Seite voelkerwanderung aus dem Entwurf in src/ aufbauen (Karte, Quelle, Übungen), bauen und ansehen
+- [x] Muster: Seite voelkerwanderung aus dem Entwurf in src/ aufbauen (Karte, Quelle, Übungen), bauen und ansehen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

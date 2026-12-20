@@ -183,7 +183,6 @@ blocks:
                 - paderborn
                 - verden
                 - roncesvalles
-                - barcelona
                 - rom
               satz:
                 de: "800: Bayern ist fränkisch (788). Sachsen ist nach langen Kriegen unterworfen. Im Osten liegt die Awarenmark, im Südwesten die Spanische Mark."
@@ -232,22 +231,22 @@ blocks:
               de: "Ja, Karl eroberte es und wurde König der Langobarden."
               en: "Yes, Charles conquered it and became king of the Lombards."
           - text:
-              de: Sachsen
-              en: Saxony
+              de: Das Land der Awaren an der Donau
+              en: The land of the Avars on the Danube
             correct: false
             info:
-              de: "Sachsen kam erst nach vielen Kriegen dazu, bis 800."
-              en: "Saxony came only after many wars, by 800."
+              de: Die Awaren besiegte Karl erst zwischen 791 und 796.
+              en: Charles defeated the Avars only between 791 and 796.
           - text:
-              de: Byzanz
-              en: Byzantium
+              de: Das Herzogtum Bayern
+              en: The duchy of Bavaria
             correct: false
             info:
-              de: Byzanz blieb ein eigenes Reich.
-              en: Byzantium stayed an empire of its own.
+              de: Bayern kam erst 788 zum Reich.
+              en: Bavaria joined the empire only in 788.
         explanation:
-          de: "Die Karte zeigt: Zuerst Italien, später Sachsen, Bayern und die Marken."
-          en: "The map shows: first Italy, later Saxony, Bavaria and the marches."
+          de: "Die Karte zeigt: Zuerst Italien, später Bayern, Sachsen und die Marken."
+          en: "The map shows: first Italy, later Bavaria, Saxony and the marches."
   - type: section
     id: erklaerung
     title:
@@ -278,7 +277,7 @@ blocks:
         origin:
           author:
             de: Alkuin
-            en: Alkuin
+            en: Alcuin
           work:
             de: Brief an Karl den Großen
             en: Letter to Charlemagne
@@ -302,28 +301,28 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: de
-              en: en
+            - de: Ein Brief mit einem Rat zur Mission bei Sachsen und Awaren
+              en: A letter with advice on mission among Saxons and Avars
           - - de: Wer?
               en: Who?
-            - de: de
-              en: en
+            - de: "Alkuin, ein gelehrter Mönch aus England, früher am Hof Karls"
+              en: "Alcuin, a learned monk from England, earlier at Charles's court"
           - - de: Wann?
               en: When?
-            - de: de
-              en: en
+            - de: "um 796, mitten in den Kriegen"
+              en: "about 796, in the middle of the wars"
           - - de: Für wen?
               en: For whom?
-            - de: de
-              en: en
+            - de: Für Karl persönlich
+              en: For Charles personally
           - - de: Warum?
               en: Why?
-            - de: de
-              en: en
+            - de: "Alkuin wollte Karl überzeugen, den Glauben ohne Zwang zu verbreiten."
+              en: Alcuin wanted to convince Charles to spread the faith without force.
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
-            - de: de
-              en: en
+            - de: "Überrest: ein Brief an eine einzelne Person, nicht für spätere Leser geschrieben"
+              en: "Unintentional: a letter to one person, not written for later readers"
   - type: section
     id: uebung
     title:
@@ -345,19 +344,15 @@ blocks:
         explanation:
           de: "773/774 Langobarden, 788 Bayern, 791 bis 796 Awaren."
           en: "773/774 Lombards, 788 Bavaria, 791 to 796 Avars."
-      - id: karl-sachsenkriege
-        type: number
+      - id: karl-sachsen
+        type: true-false
         text:
-          de: Die Sachsenkriege dauerten von 772 bis 804. Wie viele Jahre waren das ungefähr?
-          en: The Saxon wars lasted from 772 to 804. About how many years was that?
-        answer: 32
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
+          de: Karl unterwarf die Sachsen in einem einzigen Feldzug.
+          en: Charles conquered the Saxons in a single campaign.
+        answer: false
         explanation:
-          de: "804 minus 772 sind 32 Jahre. Karl brauchte mehr als drei Jahrzehnte, um Sachsen zu unterwerfen."
-          en: 804 minus 772 is 32 years. Charles needed more than three decades to conquer Saxony.
+          de: "Die Sachsenkriege zogen sich von 772 bis 804 hin, über mehr als 30 Jahre."
+          en: "The Saxon wars dragged on from 772 to 804, for more than 30 years."
       - id: karl-gegner
         type: matching
         text:
@@ -383,8 +378,8 @@ blocks:
               de: Sieg über die reitenden Awaren
               en: Victory over the Avar horse riders
         distractors:
-          - de: Rom wird Hauptstadt
-            en: Rome becomes the capital
+          - de: Sieg bei Tours und Poitiers
+            en: Victory at Tours and Poitiers
         explanation:
           de: Karl hatte verschiedene Gegner und verschiedene Gründe.
           en: Charles had different opponents and different reasons.
@@ -413,72 +408,121 @@ blocks:
               en: The letter comes from a man close to Charles.
             correct: true
             info:
-              de: "Ja, Alkuin lebte am Hof."
-              en: "Yes, Alcuin lived at the court."
+              de: "Ja, Alkuin kannte Karl gut und gehörte zu seinen Beratern."
+              en: "Yes, Alcuin knew Charles well and was one of his advisers."
         explanation:
           de: "Quellen zeigen, dass es verschiedene Sichten gab."
           en: Sources show that there were different views.
       - id: karl-dazu
-        type: multiple-choice
+        type: number
         text:
-          de: "Vergleiche die beiden Karten. Welche Gebiete gehören 800, aber nicht 768 zum Reich? Wähle alle."
-          en: Compare the two maps. Which areas belong to the empire in 800 but not in 768? Choose all.
+          de: "Vergleiche die beiden Karten. Wie viele Gebiete gehören 800 zum Reich, die 768 noch nicht dazugehörten?"
+          en: Compare the two maps. How many areas belong to the empire in 800 that did not belong to it in 768?
         material:
-          - type: figure
+          - type: labelled-figure
             image: images/karl-karte-reich-768.svg
             alt:
-              de: "Karte Europas, auf der das Reich Karls 768 als Fläche in Frankreich, Westdeutschland und den Benelux-Ländern liegt."
-              en: "Map of Europe where Charles's empire in 768 lies as an area covering France, western Germany and the Benelux countries."
+              de: "Karte des Reiches Karls im Jahr 768. F: Frankenreich in Frankreich und Westdeutschland, S: Sachsen im Norden, B: Bayern im Süden, L: Langobardenreich in Oberitalien, P: Gebiet des Papstes um Rom."
+              en: "Map of Charles's empire in 768. F: Frankish kingdom in France and western Germany, S: Saxony in the north, B: Bavaria in the south, L: Lombard kingdom in northern Italy, P: territory of the pope around Rome."
             caption:
-              de: "Das Reich Karls im Jahr 768, als Schema gezeichnet."
-              en: "Charles's empire in 768, drawn as a schema."
+              de: Das Reich Karls im Jahr 768 (Schema).
+              en: "Charles's empire in 768 (schema)."
+            legend: true
+            labels:
+              - marker: F
+                x: 27
+                y: 56
+                text:
+                  de: Frankenreich
+                  en: Frankish kingdom
+              - marker: S
+                x: 55
+                y: 22
+                text:
+                  de: Sachsen
+                  en: Saxony
+              - marker: B
+                x: 65
+                y: 47
+                text:
+                  de: Bayern
+                  en: Bavaria
+              - marker: L
+                x: 60
+                y: 66
+                text:
+                  de: Langobardenreich
+                  en: Lombard kingdom
+              - marker: P
+                x: 66
+                y: 86
+                text:
+                  de: Gebiet des Papstes
+                  en: Territory of the pope
             source:
               de: eigene Zeichnung
               en: own drawing
             author: Oliver Jägle
             licence: CC0-1.0
-          - type: figure
+          - type: labelled-figure
             image: images/karl-karte-reich-800.svg
             alt:
-              de: "Karte Europas, auf der das Reich Karls 800 als größere Fläche liegt: dazu Oberitalien, Bayern, Sachsen, Awarenmark und Spanische Mark."
-              en: "Map of Europe where Charles's empire in 800 is a larger area: northern Italy, Bavaria, Saxony, the Avar March and the Spanish March added."
+              de: "Karte des Reiches Karls im Jahr 800. F: Frankenreich, S: Sachsen, B: Bayern, I: Italien, A: Awarenmark, M: Spanische Mark, P: Gebiet des Papstes."
+              en: "Map of Charles's empire in 800. F: Frankish kingdom, S: Saxony, B: Bavaria, I: Italy, A: Avar March, M: Spanish March, P: territory of the pope."
             caption:
-              de: "Das Reich Karls im Jahr 800, als Schema gezeichnet."
-              en: "Charles's empire in 800, drawn as a schema."
+              de: Das Reich Karls im Jahr 800 (Schema).
+              en: "Charles's empire in 800 (schema)."
+            legend: true
+            labels:
+              - marker: F
+                x: 27
+                y: 56
+                text:
+                  de: Frankenreich
+                  en: Frankish kingdom
+              - marker: S
+                x: 55
+                y: 22
+                text:
+                  de: Sachsen
+                  en: Saxony
+              - marker: B
+                x: 65
+                y: 47
+                text:
+                  de: Bayern
+                  en: Bavaria
+              - marker: I
+                x: 60
+                y: 66
+                text:
+                  de: Italien
+                  en: Italy
+              - marker: A
+                x: 77
+                y: 55
+                text:
+                  de: Awarenmark
+                  en: Avar March
+              - marker: M
+                x: 26
+                y: 88
+                text:
+                  de: Spanische Mark
+                  en: Spanish March
+              - marker: P
+                x: 66
+                y: 86
+                text:
+                  de: Gebiet des Papstes
+                  en: Territory of the pope
             source:
               de: eigene Zeichnung
               en: own drawing
             author: Oliver Jägle
             licence: CC0-1.0
-        options:
-          - text:
-              de: Bayern
-              en: Bavaria
-            correct: true
-            info:
-              de: "Ja, seit 788."
-              en: "Yes, since 788."
-          - text:
-              de: Sachsen
-              en: Saxony
-            correct: true
-            info:
-              de: "Ja, nach den langen Kriegen."
-              en: "Yes, after the long wars."
-          - text:
-              de: Oberitalien
-              en: Northern Italy
-            correct: true
-            info:
-              de: "Ja, seit 774."
-              en: "Yes, since 774."
-          - text:
-              de: Aquitanien
-              en: Aquitaine
-            correct: false
-            info:
-              de: Das gehörte schon 768 zum Frankenreich.
-              en: That already belonged to the Frankish kingdom in 768.
+        answer: 5
+        tolerance: 0
         explanation:
-          de: "Der Vergleich zweier Stände zeigt, was neu ist."
-          en: Comparing two stages shows what is new.
+          de: "Neu sind Sachsen, Bayern, Italien, die Awarenmark und die Spanische Mark. Das sind fünf Gebiete. Der Vergleich zweier Stände zeigt, was neu ist."
+          en: "New are Saxony, Bavaria, Italy, the Avar March and the Spanish March. That is five areas. Comparing two stages shows what is new."

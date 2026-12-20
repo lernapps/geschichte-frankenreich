@@ -133,19 +133,19 @@ blocks:
               de: "Ja, nach dem Sieg über die Westgoten bei Vouillé."
               en: "Yes, after the victory over the Visigoths at Vouillé."
           - text:
-              de: Italien
-              en: Italy
+              de: Burgund im Südosten
+              en: Burgundy in the south-east
             correct: false
             info:
-              de: "Italien gehörte um 500 den Ostgoten, nicht den Franken."
-              en: "Italy belonged to the Ostrogoths about 500, not to the Franks."
+              de: "Burgund kam erst später zum Frankenreich, unter Chlodwigs Söhnen."
+              en: "Burgundy joined the Frankish kingdom only later, under Clovis's sons."
           - text:
-              de: Britannien
-              en: Britain
+              de: Das Land der Ostgoten
+              en: The land of the Ostrogoths
             correct: false
             info:
-              de: Britannien gehörte nie zu Chlodwigs Reich.
-              en: "Britain never belonged to Clovis's kingdom."
+              de: Die Ostgoten herrschten in Italien und blieben unabhängig.
+              en: The Ostrogoths ruled in Italy and stayed independent.
         explanation:
           de: "Die Karte zeigt, dass das Reich nach Südwesten wuchs."
           en: The map shows that the kingdom grew to the south-west.
@@ -179,7 +179,7 @@ blocks:
         origin:
           author:
             de: Gregor von Tours
-            en: Gregor von Tours
+            en: Gregory of Tours
           work:
             de: "Zehn Bücher Geschichten, Buch 2, Kapitel 30"
             en: "Ten Books of Histories, book 2, chapter 30"
@@ -203,28 +203,28 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: de
-              en: en
+            - de: "Zwei Stellen aus einer Geschichte der Franken: Chlodwigs Gebet vor der Schlacht und seine Taufe"
+              en: "Two passages from a history of the Franks: Clovis's prayer before battle and his baptism"
           - - de: Wer?
               en: Who?
-            - de: de
-              en: en
+            - de: "Gregor, Bischof von Tours in Gallien"
+              en: "Gregory, bishop of Tours in Gaul"
           - - de: Wann?
               en: When?
-            - de: de
-              en: en
+            - de: "um 590, etwa 80 Jahre nach Chlodwigs Taufe"
+              en: "about 590, around 80 years after Clovis's baptism"
           - - de: Für wen?
               en: For whom?
-            - de: de
-              en: en
+            - de: Für Geistliche und gebildete Leser im Frankenreich
+              en: For clergy and educated readers in the Frankish kingdom
           - - de: Warum?
               en: Why?
-            - de: de
-              en: en
+            - de: "Gregor wollte zeigen, dass Gott dem rechtgläubigen Chlodwig half. Er war selbst Bischof."
+              en: Gregory wanted to show that God helped the orthodox Clovis. He was a bishop himself.
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
-            - de: de
-              en: en
+            - de: "Tradition: absichtlich geschrieben, lange nach den Ereignissen"
+              en: "Intentional: written on purpose, long after the events"
   - type: section
     id: quelle
     title:
@@ -234,9 +234,9 @@ blocks:
       - type: text
         text:
           de: |
-            Gregor schreibt, Chlodwig habe im Kampf gegen die Alemannen so gebetet. Er habe gesiegt und sich danach taufen lassen. Das ist eine Geschichte mit Absicht: Sie zeigt, dass der christliche Gott stärker ist als die alten Götter. Gregor war Bischof und lebte 80 Jahre später. Sicher ist nur: Chlodwig wurde katholisch, und das war politisch klug. Ob er wirklich so gebetet hat, wissen wir nicht.
+            Gregor schreibt, Chlodwig habe im Kampf gegen die Alemannen so gebetet. Er habe gesiegt und sich danach taufen lassen. Das ist eine Geschichte mit Absicht: Sie zeigt, dass der christliche Gott stärker ist als die alten Götter. Gregor war Bischof und schrieb fast 90 Jahre später. Sicher ist nur: Chlodwig wurde katholisch, und das war politisch klug. Ob er wirklich so gebetet hat, wissen wir nicht.
           en: |
-            Gregory writes that Clovis prayed like this in the battle against the Alemanni. He won, he says, and had himself baptised afterwards. This is a story with a purpose: it shows that the Christian God is stronger than the old gods. Gregory was a bishop and lived 80 years later. Only this is sure: Clovis became Catholic, and it was a clever political move. We do not know whether he really prayed like this.
+            Gregory writes that Clovis prayed like this in the battle against the Alemanni. He won, he says, and had himself baptised afterwards. This is a story with a purpose: it shows that the Christian God is stronger than the old gods. Gregory was a bishop and wrote almost 90 years later. Only this is sure: Clovis became Catholic, and it was a clever political move. We do not know whether he really prayed like this.
   - type: section
     id: uebung
     title:
@@ -281,12 +281,12 @@ blocks:
               de: "Ja, sie drängte ihn laut Gregor zur Taufe."
               en: "Yes, according to Gregory she urged him to be baptised."
           - text:
-              de: Der Papst zwang ihn mit einem Heer.
-              en: The pope forced him with an army.
+              de: "Die Westgoten, seine Gegner, waren schon katholisch."
+              en: "The Visigoths, his opponents, were already Catholic."
             correct: false
             info:
-              de: "Nein, der Papst hatte kein Heer in Gallien. Chlodwig entschied selbst."
-              en: "No, the pope had no army in Gaul. Clovis decided himself."
+              de: "Nein, die Westgoten waren Arianer. Das trennte sie von den Katholiken in Gallien."
+              en: "No, the Visigoths were Arians. That set them apart from the Catholics in Gaul."
           - text:
               de: "Andere Germanenkönige waren Arianer, er hob sich von ihnen ab."
               en: "Other Germanic kings were Arians, so he stood apart from them."
@@ -304,47 +304,65 @@ blocks:
           en: "What does Gregory's text tell us for sure about the time of Clovis?"
         options:
           - text:
-              de: Wie man sich 80 Jahre später in der Kirche die Taufe erzählte und was sie bedeuten sollte.
-              en: How the baptism was told in the Church 80 years later and what it was meant to mean.
+              de: Wie man die Taufe später in der Kirche erzählte und deutete.
+              en: How the baptism was later told and interpreted in the Church.
             correct: true
             info:
-              de: Das lässt sich aus dem Text sicher sagen. Er zeigt die Sicht eines Bischofs.
-              en: That can be said for sure from the text. It shows the view of a bishop.
+              de: Das lässt sich sicher sagen. Der Text zeigt die Sicht eines Bischofs.
+              en: That can be said for sure. The text shows the view of a bishop.
           - text:
               de: "Genau die Worte, die Chlodwig vor der Schlacht sprach."
               en: The exact words Clovis said before the battle.
             correct: false
             info:
-              de: Das wissen wir nicht. Gregor war nicht dabei und schrieb 80 Jahre später.
-              en: We do not know that. Gregory was not there and wrote 80 years later.
+              de: Das wissen wir nicht. Gregor war nicht dabei und schrieb fast 90 Jahre später.
+              en: We do not know that. Gregory was not there and wrote almost 90 years later.
           - text:
-              de: Dass Chlodwig 481 geboren wurde.
-              en: That Clovis was born in 481.
+              de: "Den genauen Tag, an dem Chlodwig getauft wurde."
+              en: The exact day on which Clovis was baptised.
             correct: false
             info:
-              de: Davon steht nichts im Text.
-              en: Nothing about this is in the text.
+              de: Gregor nennt kein Jahr. Die Forschung nennt Jahre zwischen 497 und 508.
+              en: Gregory names no year. Scholars name years between 497 and 508.
         explanation:
           de: "Eine Tradition sagt viel über die Absicht ihres Verfassers, aber nicht automatisch, wie es wirklich war."
           en: "A source written on purpose says a lot about its author's aim, but not automatically how things really were."
-      - id: chlodwig-jahre
-        type: number
+      - id: chlodwig-gregor
+        type: true-false
         text:
-          de: Chlodwig wurde 481 König und starb 511. Wie viele Jahre regierte er?
-          en: Clovis became king in 481 and died in 511. How many years did he reign?
-        answer: 30
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
-        mistakes:
-          - answer: 992
-            message:
-              de: Du hast addiert. Du sollst 481 von 511 abziehen.
-              en: You added. You have to subtract 481 from 511.
+          de: Gregor von Tours war bei der Taufe Chlodwigs in Reims dabei und erzählt sie als Augenzeuge.
+          en: "Gregory of Tours was at Clovis's baptism in Reims and tells it as an eyewitness."
+        answer: false
         explanation:
-          de: 511 minus 481 sind 30 Jahre.
-          en: 511 minus 481 is 30 years.
+          de: Gregor wurde erst Jahrzehnte nach Chlodwigs Tod geboren und schrieb um 590.
+          en: "Gregory was born only decades after Clovis's death and wrote about 590."
+      - id: chlodwig-sicher
+        type: matching
+        text:
+          de: "Was ist bei der Taufe Chlodwigs sicher, was Gregors Deutung, was nicht überliefert? Ordne zu."
+          en: "What is certain about Clovis's baptism, what is Gregory's interpretation, and what is not recorded? Match."
+        pairs:
+          - left:
+              de: Chlodwig wurde katholisch.
+              en: Clovis became Catholic.
+            right:
+              de: sicher
+              en: certain
+          - left:
+              de: Der christliche Gott gab Chlodwig den Sieg.
+              en: The Christian God gave Clovis the victory.
+            right:
+              de: Gregors Deutung
+              en: "Gregory's interpretation"
+          - left:
+              de: Die Worte seines Gebets vor der Schlacht
+              en: The words of his prayer before the battle
+            right:
+              de: nicht überliefert
+              en: not recorded
+        explanation:
+          de: "Sicher ist, dass Chlodwig katholisch wurde. Dass Gott den Sieg gab, ist die Deutung eines Bischofs. Den Wortlaut kennen wir nicht."
+          en: "It is certain that Clovis became Catholic. That God gave the victory is a bishop's interpretation. We do not know the wording."
       - id: chlodwig-kaertchen
         type: matching
         text:

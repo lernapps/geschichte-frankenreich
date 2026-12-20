@@ -115,13 +115,13 @@ blocks:
         origin:
           author:
             de: Reichsannalen (überarbeitete Fassung)
-            en: Reichsannalen (überarbeitete Fassung)
+            en: Royal Frankish Annals (revised version)
           work:
             de: Eintrag zum Jahr 749
             en: Entry for the year 749
           year:
-            de: um 800
-            en: about 800
+            de: nach 800
+            en: after 800
         source:
           de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
           en: "own translation from the Latin, by sense and shortened"
@@ -139,28 +139,28 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: de
-              en: en
+            - de: "Ein Eintrag über die Anfrage beim Papst, ob Pippin König werden darf"
+              en: An entry on the request to the pope whether Pippin may become king
           - - de: Wer?
               en: Who?
-            - de: de
-              en: en
+            - de: Ein unbekannter Geistlicher am Hof der Karolinger
+              en: An unknown clergyman at the court of the Carolingians
           - - de: Wann?
               en: When?
-            - de: de
-              en: en
+            - de: "nach 800, über 50 Jahre nach den Ereignissen (überarbeitete Fassung)"
+              en: "after 800, more than 50 years after the events (revised version)"
           - - de: Für wen?
               en: For whom?
-            - de: de
-              en: en
+            - de: Für den Hof und die Geistlichen des Reiches
+              en: For the court and the clergy of the kingdom
           - - de: Warum?
               en: Why?
-            - de: de
-              en: en
+            - de: "Der Text soll zeigen, dass Pippin mit Segen des Papstes König wurde. Er rechtfertigt die Karolinger."
+              en: "The text is meant to show that Pippin became king with the pope's blessing. It justifies the Carolingians."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
-            - de: de
-              en: en
+            - de: "Tradition: absichtlich geschrieben, später und aus der Sicht der Sieger"
+              en: "Intentional: written on purpose, later and from the point of view of the winners"
   - type: section
     id: uebung
     title:
@@ -209,19 +209,43 @@ blocks:
         explanation:
           de: "Erst Chlodwig (481), dann die Zeit der Hausmeier, dann Pippin (751)."
           en: "First Clovis (481), then the time of the mayors, then Pippin (751)."
-      - id: gross-jahre
-        type: number
+      - id: gross-pippin
+        type: single-choice
         text:
-          de: Chlodwig wurde 481 König. Pippin wurde 751 König. Wie viele Jahre liegen dazwischen?
-          en: Clovis became king in 481. Pippin became king in 751. How many years lie between?
-        answer: 270
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
+          de: Pippin hatte die Macht schon. Warum holte er trotzdem die Zustimmung des Papstes?
+          en: "Pippin already held the power. Why did he still ask for the pope's agreement?"
+        options:
+          - text:
+              de: Sie sollte seinen Anspruch auf den Königstitel vor den Franken rechtfertigen.
+              en: It was meant to justify his claim to the royal title before the Franks.
+            correct: true
+            info:
+              de: "Ja, die Zustimmung des Papstes machte aus Macht ein anerkanntes Königtum."
+              en: "Yes, the pope's agreement turned power into an accepted kingship."
+          - text:
+              de: Der Papst sollte ihm ein Heer gegen die Merowinger stellen.
+              en: The pope was to give him an army against the Merovingians.
+            correct: false
+            info:
+              de: Der Papst hatte kein Heer. Er brauchte selbst Schutz vor den Langobarden.
+              en: The pope had no army. He himself needed protection from the Lombards.
+          - text:
+              de: Nur der Papst durfte damals in Gallien Könige absetzen.
+              en: Only the pope was allowed to depose kings in Gaul at that time.
+            correct: false
+            info:
+              de: Dieses Recht hatte der Papst nicht. Es war ein Mittel der Rechtfertigung.
+              en: The pope had no such right. It was a means of justification.
+          - text:
+              de: Der Papst verwaltete damals das Frankenreich für die Könige.
+              en: The pope was then running the Frankish kingdom for the kings.
+            correct: false
+            info:
+              de: "Das taten die Hausmeier, nicht der Papst."
+              en: "That was done by the mayors of the palace, not by the pope."
         explanation:
-          de: "751 minus 481 sind 270 Jahre. Das Frankenreich bestand schon lange, als die Karolinger kamen."
-          en: 751 minus 481 is 270 years. The Frankish kingdom had existed for a long time when the Carolingians came.
+          de: "Wer eine Herrschaft neu begründet, braucht Zustimmung, die andere überzeugt."
+          en: Whoever founds a new rule needs agreement that convinces others.
       - id: gross-quelle
         type: single-choice
         text:
@@ -229,22 +253,22 @@ blocks:
           en: "The annals tell that the pope approved of Pippin's kingship. Why is care needed?"
         options:
           - text:
-              de: "Der Text wurde später von Anhängern der Karolinger überarbeitet, um Pippin zu rechtfertigen."
-              en: The text was revised later by supporters of the Carolingians to justify Pippin.
+              de: Der Text wurde später von Anhängern der Karolinger überarbeitet.
+              en: The text was revised later by supporters of the Carolingians.
             correct: true
             info:
               de: "Ja: Wer die Sieger sind, schreibt oft die Geschichte."
               en: "Yes: the winners often write the history."
           - text:
-              de: Weil Pippin selbst den Text geschrieben hat.
-              en: Because Pippin wrote the text himself.
+              de: Pippin hat den Text selbst geschrieben.
+              en: Pippin wrote the text himself.
             correct: false
             info:
-              de: Das ist nicht überliefert. Verfasser war ein Geistlicher am Hof.
-              en: That is not recorded. The author was a clergyman at the court.
+              de: Das ist nicht überliefert. Ein Geistlicher am Hof schrieb ihn.
+              en: That is not recorded. A clergyman at the court wrote it.
           - text:
-              de: Weil Annalen immer erfunden sind.
-              en: Because annals are always invented.
+              de: Annalen enthalten grundsätzlich nur erfundene Geschichten.
+              en: Annals contain only invented stories as a rule.
             correct: false
             info:
               de: "Annalen enthalten viel Richtiges, aber sie haben eine Absicht."
@@ -252,6 +276,24 @@ blocks:
         explanation:
           de: "Eine Quelle ist nützlich, wenn man ihre Absicht kennt."
           en: A source is useful when you know its aim.
+      - id: gross-jahre
+        type: number
+        text:
+          de: "Chlodwig wurde 481 König, Pippin 751. Wie viele Jahre lagen zwischen den beiden Königserhebungen?"
+          en: "Clovis became king in 481, Pippin in 751. How many years lay between the two accessions?"
+        answer: 270
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+        mistakes:
+          - answer: 1232
+            message:
+              de: Du hast addiert. Du sollst 481 von 751 abziehen.
+              en: You added. You have to subtract 481 from 751.
+        explanation:
+          de: "751 minus 481 sind 270 Jahre. Das Frankenreich bestand lange, als die Karolinger kamen."
+          en: 751 minus 481 is 270 years. The Frankish kingdom had existed a long time when the Carolingians came.
   - type: section
     id: urteil
     title:
@@ -305,26 +347,26 @@ blocks:
           en: Which answer fits the key question best?
         options:
           - text:
-              de: "Das Römische Reich verschwand nicht ganz: Die Franken führten Teile fort und mischten sie mit Neuem."
-              en: "The Roman Empire did not vanish altogether: the Franks carried parts on and mixed them with new things."
+              de: "Das Römische Reich blieb in Teilen erhalten: Die Franken führten es fort und mischten Neues dazu."
+              en: "The Roman Empire lived on in parts: the Franks carried it on and mixed in new things."
             correct: true
             info:
               de: Das ist eine begründete Antwort mit Belegen.
               en: That is a reasoned answer with evidence.
           - text:
-              de: Das Römische Reich verschwand 476 spurlos.
-              en: The Roman Empire vanished without a trace in 476.
+              de: "Das Römische Reich verschwand 476 ganz, die Franken fingen bei null an."
+              en: "The Roman Empire vanished completely in 476, and the Franks started from nothing."
             correct: false
             info:
               de: "Dagegen sprechen Latein, Kirche und Städte."
               en: "Latin, Church and towns speak against this."
           - text:
-              de: Die Römer eroberten die Franken zurück.
-              en: The Romans conquered the Franks back.
+              de: "Das Römische Reich blieb ganz erhalten, weil die Franken selbst Römer wurden."
+              en: The Roman Empire stayed whole because the Franks became Romans themselves.
             correct: false
             info:
-              de: Das geschah nicht.
-              en: That did not happen.
+              de: Die Franken blieben Franken und mischten Römisches mit Eigenem.
+              en: The Franks stayed Franks and mixed Roman things with their own.
         explanation:
           de: Ein Urteil nennt seine Gründe.
           en: A verdict gives its reasons.

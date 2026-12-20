@@ -1,8 +1,8 @@
 # Gebiete der Europakarte (grob gezeichnet)
 # Küsten: Natural Earth land 1:50m (gemeinfrei) über das npm-Paket world-atlas 2.0.2 (ISC), vereinfacht und projiziert
 # (Plattkarte, Längengrade mit cos 47,5° gestaucht; x = (Länge - -11) * 19.6, y = (60 - Breite) * 29.0).
-# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden (Schema, Grenzen ungefähr), nach Fachliteratur
-# und frei lizenzierten Karten. Keine Schulatlanten abgezeichnet.
+# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden (Schema, Grenzen ungefähr) aus Fachwissen,
+# keine bestimmte Karte abgezeichnet, keine Schulatlanten.
 - id: "roemisch375"
   name: { "de": "Römisches Reich", "en": "Roman Empire" }
   kuerzel: "R"
@@ -129,34 +129,6 @@
   pfad: "M172.5 368.3L239.1 379.9L270.5 420.5L264.6 466.9L254.8 493.0L250.9 504.6L180.3 484.3Z"
   x: 219.5
   y: 446.6
-- id: "burgund534"
-  name: { "de": "Burgund", "en": "Burgundy" }
-  kuerzel: "U"
-  muster: 1
-  pfad: "M301.8 353.8L329.3 353.8L356.7 371.2L356.7 411.8L348.9 446.6L319.5 464.0L303.8 446.6L297.9 406.0Z"
-  x: 321.4
-  y: 391.5
-- id: "thueringen"
-  name: { "de": "Thüringen", "en": "Thuringia" }
-  kuerzel: "Z"
-  muster: 1
-  pfad: "M405.7 240.7L446.9 232.0L474.3 252.3L458.6 284.2L421.4 290.0L407.7 272.6Z"
-  x: 435.1
-  y: 252.3
-- id: "provence"
-  name: { "de": "Provence", "en": "Provence" }
-  kuerzel: "P"
-  muster: 1
-  pfad: "M309.7 487.2L358.7 475.6L354.8 449.5L319.5 464.0L303.8 464.0Z"
-  x: 329.3
-  y: 472.7
-- id: "bayern560"
-  name: { "de": "Bayern (abhängig)", "en": "Bavaria (dependent)" }
-  kuerzel: "Y"
-  muster: 1
-  pfad: "M427.3 324.8L452.8 313.2L486.1 330.6L484.1 365.4L435.1 374.1L417.5 362.5Z"
-  x: 450.8
-  y: 339.3
 - id: "frk768"
   name: { "de": "Frankenreich", "en": "Frankish kingdom" }
   kuerzel: "F"
@@ -168,7 +140,7 @@
   name: { "de": "Sachsen", "en": "Saxony" }
   kuerzel: "S"
   muster: 4
-  pfad: "M372.4 188.5L388.1 232.0L411.6 246.5L443.0 249.4L443.0 179.8L411.6 165.3L382.2 174.0Z"
+  pfad: "M356.7 188.5L356.7 243.6L392.0 252.3L443.0 249.4L443.0 179.8L411.6 165.3L382.2 174.0Z"
   x: 401.8
   y: 220.4
 - id: "bayern768"
@@ -210,7 +182,7 @@
   name: { "de": "Sachsen (unterworfen)", "en": "Saxony (conquered)" }
   kuerzel: "S"
   muster: 1
-  pfad: "M372.4 188.5L388.1 232.0L411.6 246.5L443.0 249.4L443.0 179.8L411.6 165.3L382.2 174.0Z"
+  pfad: "M356.7 188.5L356.7 243.6L392.0 252.3L443.0 249.4L443.0 179.8L411.6 165.3L382.2 174.0Z"
   x: 401.8
   y: 220.4
 - id: "bayern-fr"

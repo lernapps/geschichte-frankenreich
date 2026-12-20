@@ -1,8 +1,8 @@
 # Orte der Europakarte
 # Küsten: Natural Earth land 1:50m (gemeinfrei) über das npm-Paket world-atlas 2.0.2 (ISC), vereinfacht und projiziert
 # (Plattkarte, Längengrade mit cos 47,5° gestaucht; x = (Länge - -11) * 19.6, y = (60 - Breite) * 29.0).
-# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden (Schema, Grenzen ungefähr), nach Fachliteratur
-# und frei lizenzierten Karten. Keine Schulatlanten abgezeichnet.
+# Gebiete und Orte: eigene grobe Zeichnung nach Längen- und Breitengraden (Schema, Grenzen ungefähr) aus Fachwissen,
+# keine bestimmte Karte abgezeichnet, keine Schulatlanten.
 - id: "tournai"
   name: { "de": "Tournai", "en": "Tournai" }
   x: 282.0

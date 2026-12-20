@@ -16,9 +16,9 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du erklären, wie Karl sein Reich regierte und verwaltete. Karls Reich war riesig, aber es gab keine feste Hauptstadt. Der König reiste mit seinem Hof von Ort zu Ort. Man nennt das **Reisekönigtum**. Er hielt sich oft auf **Pfalzen** auf, großen Königshöfen mit Saal, Kirche und Wirtschaftsgebäuden. Die Karte zeigt einige.
+            Nach dieser Seite kannst du erklären, wie Karl sein Reich regierte und verwaltete. Karls Reich war riesig, und lange gab es keine feste Hauptstadt (erst später hielt er sich meist in Aachen auf). Der König reiste mit seinem Hof von Ort zu Ort. Man nennt das **Reisekönigtum**. Er hielt sich oft auf **Pfalzen** auf, großen Königshöfen mit Saal, Kirche und Wirtschaftsgebäuden. Die Karte zeigt einige.
           en: |
-            After this page you can explain how Charles ruled and administered his empire. Charles's empire was huge, but it had no fixed capital. The king travelled with his court from place to place. This is called a **travelling kingship**. He often stayed at **palaces** (Pfalzen), large royal estates with a hall, a church and farm buildings. The map shows some.
+            After this page you can explain how Charles ruled and administered his empire. Charles's empire was huge, and for a long time it had no fixed capital (only later did he stay mostly in Aachen). The king travelled with his court from place to place. This is called a **travelling kingship**. He often stayed at **palaces** (Pfalzen), large royal estates with a hall, a church and farm buildings. The map shows some.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -86,22 +86,22 @@ blocks:
           en: Why did the king travel around with his court?
         options:
           - text:
-              de: "So konnte er überall selbst Recht sprechen, Befehle geben und zeigen, dass er der Herr ist. Auch konnte er so die Vorräte der Königshöfe aufbrauchen."
-              en: He could give judgment and orders himself everywhere and show that he was the lord. He could also use up the stores of the royal estates.
+              de: Er konnte so überall selbst Recht sprechen und Befehle geben.
+              en: That way he could give judgment and orders himself everywhere.
             correct: true
             info:
-              de: "Ja: Ohne Beamte und ohne gute Straßen war die Anwesenheit des Königs das beste Mittel."
-              en: "Yes: without officials and without good roads, the king's presence was the best means."
+              de: "Ja, die Anwesenheit des Königs war das beste Mittel."
+              en: "Yes: without officials and good roads, the king's presence was the best means."
           - text:
-              de: Weil er Angst vor seinen Feinden hatte und sich verstecken musste.
-              en: Because he was afraid of his enemies and had to hide.
+              de: Er musste sich an wechselnden Orten vor Feinden verstecken.
+              en: He had to hide from enemies at changing places.
             correct: false
             info:
               de: Davon berichten die Quellen nicht. Der König wollte gesehen werden.
               en: The sources do not report that. The king wanted to be seen.
           - text:
-              de: Weil er gern reiste und Urlaub machte.
-              en: Because he liked travelling and going on holiday.
+              de: Er wollte viele Gegenden seines Reiches zum Vergnügen sehen.
+              en: He wanted to see many parts of his empire for pleasure.
             correct: false
             info:
               de: "Das Reisen war Arbeit: Gericht, Versammlungen, Krieg."
@@ -120,11 +120,11 @@ blocks:
           de: |
             Doch der König konnte nicht überall sein. Darum setzte Karl in jeder Gegend einen **Grafen** ein. Der Graf sprach Recht, rief Männer zum Heer und trieb Abgaben ein. Er kam meist aus dem Adel und schwor dem König Treue.
 
-            Damit die Grafen ihre Macht nicht missbrauchten, schickte Karl **Königsboten** los, immer zwei: einen Weltlichen und einen Geistlichen. Sie prüften Gericht und Abgaben, hörten Klagen und brachten Befehle des Königs mit. Diese Befehle wurden als Kapitularien aufgeschrieben, in Kapitel eingeteilt. Außerdem förderte Karl Klöster und Schulen, weil er Männer brauchte, die lesen und schreiben konnten.
+            Damit die Grafen ihre Macht nicht missbrauchten, schickte Karl **Königsboten** los, meist zu zweit: einen Weltlichen und einen Geistlichen. Sie prüften Gericht und Abgaben, hörten Klagen und brachten Befehle des Königs mit. Diese Befehle wurden als Kapitularien aufgeschrieben, in Kapitel eingeteilt. Außerdem förderte Karl Klöster und Schulen, weil er Männer brauchte, die lesen und schreiben konnten.
           en: |
             But the king could not be everywhere. So Charles appointed a **count** in each region. The count gave judgment, called men up for the army and collected dues. He usually came from the nobility and swore loyalty to the king.
 
-            To stop the counts from abusing their power, Charles sent out **royal envoys**, always two: one layman and one clergyman. They checked courts and dues, heard complaints and brought the king's orders with them. These orders were written down as capitularies, divided into chapters. Charles also supported monasteries and schools because he needed men who could read and write.
+            To stop the counts from abusing their power, Charles sent out **royal envoys**, usually in a pair: one layman and one clergyman. They checked courts and dues, heard complaints and brought the king's orders with them. These orders were written down as capitularies, divided into chapters. Charles also supported monasteries and schools because he needed men who could read and write.
       - type: definition
         term:
           de: Pfalz
@@ -153,22 +153,22 @@ blocks:
           en: Why did Charles send royal envoys?
         options:
           - text:
-              de: Sie kontrollierten die Grafen und brachten die Befehle des Königs.
+              de: Sie prüften die Grafen und brachten Befehle des Königs.
               en: "They checked the counts and brought the king's orders."
             correct: true
             info:
               de: "Ja, so blieb der König auch in der Ferne im Bild."
               en: "Yes, so the king stayed informed even at a distance."
           - text:
-              de: Sie sollten ein neues Heer anwerben.
-              en: They were meant to recruit a new army.
+              de: Sie warben für den König ein neues Heer an.
+              en: They recruited a new army for the king.
             correct: false
             info:
               de: "Das war Sache der Grafen, nicht der Boten."
               en: "That was the counts' task, not the envoys'."
           - text:
-              de: Sie sammelten die Steuern für den Papst.
-              en: They collected the taxes for the pope.
+              de: Sie brachten Steuern für den Papst nach Rom.
+              en: They brought taxes for the pope to Rome.
             correct: false
             info:
               de: Die Boten arbeiteten für den König.
@@ -219,28 +219,28 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: de
-              en: en
+            - de: Ein Abschnitt aus der Lebensbeschreibung Karls des Großen (Aussehen und Schreiben)
+              en: A section from the life of Charlemagne (his looks and his writing)
           - - de: Wer?
               en: Who?
-            - de: de
-              en: en
+            - de: "Einhard, ein Gelehrter am Hof, der Karl gut kannte"
+              en: "Einhard, a scholar at the court who knew Charles well"
           - - de: Wann?
               en: When?
-            - de: de
-              en: en
+            - de: "um 830, etwa 15 Jahre nach Karls Tod"
+              en: "about 830, around 15 years after Charles's death"
           - - de: Für wen?
               en: For whom?
-            - de: de
-              en: en
+            - de: "Für gebildete Leser, vor allem am Hof seiner Nachfolger"
+              en: "For educated readers, mainly at the court of his successors"
           - - de: Warum?
               en: Why?
-            - de: de
-              en: en
+            - de: Einhard wollte Karl ehren und sich dabei an römischen Kaiserbiografien orientieren.
+              en: "Einhard wanted to honour Charles and followed the model of Roman emperors' biographies."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
-            - de: de
-              en: en
+            - de: "Tradition: absichtlich geschrieben, aber von einem, der dabei war"
+              en: "Intentional: written on purpose, but by someone who was there"
       - type: figure
         image: images/karls-monogramm.svg
         alt:
@@ -267,28 +267,28 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: de
-              en: en
+            - de: "Ein Zeichen, mit dem Karl Urkunden beglaubigte (hier vereinfacht nachgezeichnet)"
+              en: A mark with which Charles authenticated charters (here redrawn in a simplified way)
           - - de: Wer?
               en: Who?
-            - de: de
-              en: en
+            - de: "Karl selbst zog den Strich in der Mitte, der Schreiber schrieb den Rest"
+              en: "Charles himself drew the stroke in the middle, the scribe wrote the rest"
           - - de: Wann?
               en: When?
-            - de: de
-              en: en
+            - de: um 800
+              en: about 800
           - - de: Für wen?
               en: For whom?
-            - de: de
-              en: en
+            - de: "Für die, die die Urkunde lasen und danach handelten"
+              en: For those who read the charter and acted on it
           - - de: Warum?
               en: Why?
-            - de: de
-              en: en
+            - de: "Die Urkunde sollte beweisen: Der König hat es angeordnet."
+              en: "The charter was meant to prove: the king ordered this."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
-            - de: de
-              en: en
+            - de: "Überrest: ein Rechtsdokument für den Alltag des Reiches"
+              en: "Unintentional: a legal document for the everyday running of the empire"
   - type: section
     id: uebung
     title:
@@ -345,15 +345,75 @@ blocks:
         explanation:
           de: "So kann man vorgehen, wenn man das Reich nicht selbst überall sieht."
           en: This is how you can proceed when you cannot see the whole empire yourself.
-      - id: regieren-schreiben
+      - id: regieren-bote-graf
         type: true-false
         text:
-          de: "Einhard schreibt, Karl habe das Schreiben nie ganz gelernt. Das ist eine Quelle für Karls Fähigkeiten, die man trotzdem mit Vorsicht liest."
-          en: "Einhard writes that Charles never learned to write well. This is a source for Charles's abilities, but one to read with care."
-        answer: true
+          de: "Königsboten waren Grafen, die ihre eigene Grafschaft kontrollierten."
+          en: Royal envoys were counts who checked their own county.
+        answer: false
         explanation:
-          de: "Wahr: Einhard kannte Karl, schrieb aber 15 Jahre nach seinem Tod und wollte ihn ehren. Die Stelle zeigt auch Schwächen, das macht sie glaubwürdig."
-          en: "True: Einhard knew Charles but wrote 15 years after his death and wanted to honour him. The passage also shows weaknesses, which makes it more believable."
+          de: "Königsboten kamen von außen, meist zu zweit, und prüften die Grafen."
+          en: "Royal envoys came from outside, usually in a pair, and checked the counts."
+      - id: regieren-schreiben
+        type: single-choice
+        text:
+          de: "Einhard schreibt, Karl habe nie gut schreiben gelernt. Was macht die Stelle glaubwürdig?"
+          en: Einhard writes that Charles never learned to write well. What makes the passage believable?
+        options:
+          - text:
+              de: "Sie nennt eine Schwäche Karls, obwohl Einhard ihn ehren will."
+              en: It names a weakness of Charles although Einhard wants to honour him.
+            correct: true
+            info:
+              de: "Ja, so etwas erfindet man nicht leicht."
+              en: "Yes: what does not fit the hero image is not easily invented."
+          - text:
+              de: "Einhard kannte Karl, also kann er sich nicht irren."
+              en: "Einhard knew Charles, so he cannot be wrong."
+            correct: false
+            info:
+              de: Auch Augenzeugen irren sich.
+              en: Even a witness can be wrong or leave things out.
+          - text:
+              de: Viele spätere Bücher schreiben es genauso.
+              en: Many later books write it in the same way.
+            correct: false
+            info:
+              de: Spätere Bücher stützen sich oft auf Einhard.
+              en: Later books often rest on Einhard. They are not a second piece of evidence.
+        explanation:
+          de: "Quellen prüft man auf Absicht und auf das, was nicht ins Bild passt."
+          en: You check sources for aim and for what does not fit the picture.
+      - id: regieren-monogramm
+        type: single-choice
+        text:
+          de: Karl zog den Strich in der Mitte seines Monogramms selbst. Wofür war das Monogramm in Urkunden gedacht?
+          en: Charles drew the stroke in the middle of his monogram himself. What was the monogram in charters for?
+        options:
+          - text:
+              de: "Es sollte zeigen, dass der König die Urkunde angeordnet hat."
+              en: It was meant to show that the king had ordered the charter.
+            correct: true
+            info:
+              de: "Ja, es ersetzte die Unterschrift."
+              en: "Yes, it took the place of a signature."
+          - text:
+              de: "Es zeigt, wie gut Karl mit der Feder umgehen konnte."
+              en: It shows how well Charles could handle a pen.
+            correct: false
+            info:
+              de: Karl schrieb schlecht. Darum zog er nur den Strich.
+              en: Charles wrote badly. That is why he drew only the stroke.
+          - text:
+              de: Es diente als Schmuck an den Wänden der Pfalz.
+              en: It served as decoration on the walls of the palace.
+            correct: false
+            info:
+              de: Es war ein Beglaubigungszeichen auf Pergament.
+              en: It was a mark of authentication on parchment.
+        explanation:
+          de: "Das Monogramm ist ein Überrest: ein Zeichen im Alltag der Verwaltung."
+          en: "The monogram is a surviving trace: a mark in everyday administration."
       - id: regieren-darstellung
         type: single-choice
         text:
@@ -361,26 +421,26 @@ blocks:
           en: "Dürer's picture of Charles from about 1513 is …"
         options:
           - text:
-              de: "eine Darstellung, weil es 700 Jahre später entstand."
-              en: "an account, because it was made 700 years later."
+              de: "eine Darstellung, weil es rund 700 Jahre später entstand."
+              en: "an account, because it was made around 700 years later."
             correct: true
             info:
               de: "Es zeigt, wie man sich Karl später vorstellte, nicht wie er aussah."
               en: "It shows how people later imagined Charles, not what he looked like."
           - text:
-              de: eine Quelle für Karls Aussehen.
-              en: "a source for Charles's looks."
+              de: "eine Quelle für Karls Aussehen, weil es ihn zeigt."
+              en: "a source for Charles's looks, because it shows him."
             correct: false
             info:
               de: Dürer hat Karl nie gesehen.
               en: Dürer never saw Charles.
           - text:
-              de: ein Überrest aus Karls Zeit.
-              en: "a surviving trace from Charles's time."
+              de: "ein Überrest aus Karls Zeit, weil es so berühmt ist."
+              en: "a surviving trace from Charles's time, because it is so famous."
             correct: false
             info:
-              de: Es stammt von etwa 1513.
-              en: It comes from about 1513.
+              de: Es stammt von etwa 1513. Berühmt zu sein macht kein Bild zur Quelle.
+              en: It comes from about 1513. Being famous does not make a picture a source.
         explanation:
           de: Eine Darstellung wird später gemacht.
           en: An account is made later.
@@ -405,12 +465,12 @@ blocks:
               de: "Ja, man zog weiter, wenn die Vorräte aufgebraucht waren."
               en: "Yes, you moved on when the stores were used up."
           - text:
-              de: "Es gab keine Straßen, auf denen man hätte reisen können."
-              en: There were no roads on which one could have travelled.
+              de: Der König durfte nie länger als eine Woche an einem Ort bleiben.
+              en: The king was never allowed to stay at one place for more than a week.
             correct: false
             info:
-              de: Es gab alte Römerstraßen und Flüsse.
-              en: There were old Roman roads and rivers.
+              de: Eine solche Regel gab es nicht.
+              en: There was no such rule. He stayed as long as was needed.
         explanation:
           de: "Der Hof ernährte sich von den Gütern des Reiches. Das Reich war riesig, die Verwaltung dünn."
           en: The court lived off the estates of the empire. The empire was huge and the administration thin.
