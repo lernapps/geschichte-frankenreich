@@ -2,10 +2,15 @@ title:
   de: "Weihnachten 800: Karl wird Kaiser"
   en: "Christmas 800: Charlemagne becomes emperor"
 description:
-  de: Warum Karl der Große im Jahr 800 vom Papst zum Kaiser gekrönt wurde und was das für Kaiser und Papst bedeutete; mit zwei Sichten auf dasselbe Ereignis.
-  en: "Why Charlemagne was crowned emperor by the pope in 800, and what this meant for emperor and pope; with two views of the same event."
+  de: "Warum Papst Leo III. Karl den Großen im Jahr 800 zum Kaiser krönte, was beide davon hatten und wie verschiedene Quellen davon berichten."
+  en: "Why Pope Leo III crowned Charlemagne emperor in 800, what both gained from it, and how different sources report it."
 competencies:
   - kaiserkroenung-800
+scope:
+  de: |
+    Ein Kaiser ist der oberste Herrscher über mehrere Reiche. Nach 476 gab es römische Kaiser nur noch in Konstantinopel (Byzanz). Dort herrschte seit 797 eine Frau, Irene; manche Franken erkannten das nicht an und nannten den Thron frei. 799 griffen Gegner Papst Leo III. in Rom an; er brauchte Schutz und floh zu Karl nach Paderborn. Karl war der mächtigste König im Westen, auch Italien gehörte zu seinem Reich. Ende 800 kam er nach Rom, und am 25. Dezember 800 setzte ihm der Papst in der Peterskirche eine Krone auf. So band der Papst einen starken Beschützer an sich. Karl stand nun über anderen Königen, beanspruchte den Rang des Herrschers in Konstantinopel und war Beschützer der Kirche. Konstantinopel erkannte ihn erst 812 als Kaiser an. Die Quellen betonen Verschiedenes: Die Reichsannalen vom fränkischen Hof berichten von der Krone und dem Ruf des Volkes, das Karl als von Gott gekrönten Kaiser grüßte. Das römische Papstbuch betont, der Papst habe ihn mit eigener Hand gekrönt. Einhard schreibt um 830, Karl wäre nicht in die Kirche gegangen, wenn er die Absicht gekannt hätte. Ob Karl überrascht war, weiß niemand; vielleicht sollte es nicht so aussehen, als verdanke er den Titel dem Papst. Ein Gemälde um 1455 bis 1460 ist eine spätere Darstellung.
+  en: |
+    An emperor is the highest ruler over several realms. After 476 there were Roman emperors only in Constantinople (Byzantium). Since 797 a woman, Irene, had ruled there; some Franks did not accept this and called the throne empty. In 799 opponents attacked Pope Leo III in Rome; he needed protection and fled to Charlemagne in Paderborn. Charlemagne was the most powerful king in the west, and Italy was part of his empire too. At the end of 800 he came to Rome, and on 25 December 800 the pope placed a crown on his head in St Peter's. In this way the pope tied a strong protector to himself. Charlemagne now stood above other kings, claimed the rank of the ruler in Constantinople and was protector of the church. Constantinople recognised him as emperor only in 812. The sources stress different things: the Royal Frankish Annals from the Frankish court report the crown and the shout of the people, who hailed Charlemagne as emperor crowned by God. The Roman Book of the Popes stresses that the pope crowned him with his own hand. Einhard writes around 830 that Charlemagne would not have gone into the church had he known the plan. Nobody knows whether he was surprised; perhaps it was not meant to look as if he owed the title to the pope. A painting from around 1455 to 1460 is a later account.
 blocks:
   - type: section
     id: einstieg
@@ -16,13 +21,29 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du erklären, warum Karl im Jahr 800 zum Kaiser gekrönt wurde und was das für Kaiser und Papst bedeutete. Ein **Kaiser** ist der oberste Herrscher über mehrere Reiche. Im Westen war 476 der letzte Kaiser abgesetzt worden. Im Osten herrschte in Konstantinopel noch ein römischer Kaiser, seit 797 aber eine Frau, Irene. Manche Franken sagten deshalb, der Kaiserthron sei frei.
+            Nach dieser Seite kannst du erklären, warum Karl im Jahr 800 zum Kaiser gekrönt wurde und was das für Kaiser und Papst bedeutete. Ein **Kaiser** ist der oberste Herrscher über mehrere Reiche.
 
-            Papst Leo III. war 799 in Rom von Gegnern angegriffen worden. Er floh zu Karl nach Paderborn. Karl kam Ende 800 nach Rom.
+            **Der Kaiser im Osten.** Im Westen war 476 der letzte Kaiser abgesetzt worden. Im Osten, in Konstantinopel, gab es aber weiter römische Kaiser. Ihr Reich heißt auch Byzanz.
+
+            **Eine Frau auf dem Thron.** Seit 797 herrschte dort eine Frau, Irene. Manche Franken erkannten das nicht an und sagten deshalb, der Kaiserthron sei frei.
+
+            **Der Papst in Not.** In Rom hatte Papst Leo III. Feinde. 799 überfielen sie ihn mit Gewalt. Er brauchte Schutz und floh zu Karl nach Paderborn.
+
+            **Karl als Beschützer.** Karl war der mächtigste König im Westen, und auch Italien gehörte zu seinem Reich. Ende 800 kam er nach Rom, um zu entscheiden, wer im Streit zwischen dem Papst und seinen Feinden recht hatte.
+
+            Wer hatte damals Macht, und wo? Die Karte zeigt es.
           en: |
-            After this page you can explain why Charlemagne was crowned emperor in 800 and what this meant for emperor and pope. An **emperor** is the highest ruler over several kingdoms. In the west the last emperor had been removed in 476. In the east, in Constantinople, a Roman emperor still ruled, but since 797 a woman, Irene, held the throne. Some Franks therefore said that the imperial throne was empty.
+            After this page you can explain why Charlemagne was crowned emperor in 800 and what this meant for emperor and pope. An **emperor** is the highest ruler over several kingdoms.
 
-            Pope Leo III had been attacked in Rome by opponents in 799. He fled to Charlemagne at Paderborn. Charlemagne came to Rome at the end of 800 and restored order.
+            **The emperor in the east.** In the west the last emperor had been removed in 476. But in the east, in Constantinople, there were still Roman emperors. Their empire is also called Byzantium.
+
+            **A woman on the throne.** Since 797 a woman, Irene, had ruled there. Some Franks did not accept this and therefore said that the imperial throne was empty.
+
+            **The pope in trouble.** Pope Leo III had enemies in Rome. In 799 they attacked him violently. He needed protection and fled to Charlemagne at Paderborn.
+
+            **Charlemagne as protector.** Charlemagne was the most powerful king in the west, and Italy also belonged to his empire. At the end of 800 he came to Rome to decide who was right in the quarrel between the pope and his enemies.
+
+            Who had power then, and where? The map shows it.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -51,8 +72,8 @@ blocks:
                 - rom
                 - konstantinopel
               satz:
-                de: "800: Karl herrscht über das fränkische Reich mit Italien. Der Papst in Rom und der Kaiser in Konstantinopel sind die anderen Mächte."
-                en: "800: Charlemagne rules the Frankish empire with Italy. The pope in Rome and the emperor in Constantinople are the other powers."
+                de: "800: Karl herrscht über das Frankenreich mit Italien. Aachen ist eine seiner wichtigen Pfalzen, also Königshöfe. Weitere Mächte sind der Papst in Rom und das Kaiserreich in Konstantinopel."
+                en: "800: Charlemagne rules the Frankish kingdom including Italy. Aachen is one of his important palaces, that is, royal estates. Other powers are the pope in Rome and the empire in Constantinople."
               ausschnitt:
                 west: -6
                 ost: 32
@@ -72,8 +93,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: neu
+              en: new
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
@@ -81,13 +102,13 @@ blocks:
               de: "Karte mit Aachen, Paderborn, Rom und Konstantinopel."
               en: "Map with Aachen, Paderborn, Rome and Constantinople."
         nojs:
-          de: "Karte um 800: das Reich Karls mit Italien, der Kirchenstaat des Papstes, Byzanz. Orte: Aachen, Paderborn, Rom, Konstantinopel."
-          en: "Map about 800: Charlemagne's empire with Italy, the papal territory, Byzantium. Places: Aachen, Paderborn, Rome, Constantinople."
+          de: "Karte um 800: das Reich Karls mit Italien, das Gebiet des Papstes, Byzanz. Orte: Aachen, Paderborn, Rom, Konstantinopel."
+          en: "Map about 800: Charlemagne's empire with Italy, the territory of the pope, Byzantium. Places: Aachen, Paderborn, Rome, Constantinople."
       - id: kaiser-wer
         type: single-choice
         text:
-          de: Wer herrschte um 800 als einziger Kaiser?
-          en: Who ruled as the only emperor about 800?
+          de: "Wer hatte vor Weihnachten 800 den Kaisertitel?"
+          en: "Who held the title of emperor before Christmas 800?"
         options:
           - text:
               de: "Karl, der schon seit 768 Kaiser genannt wurde"
@@ -104,15 +125,15 @@ blocks:
               de: "Der Papst war Kirchenoberhaupt, kein Kaiser."
               en: "The pope was head of the Church, not an emperor."
           - text:
-              de: Der Herrscher in Konstantinopel
-              en: The ruler in Constantinople
+              de: "Wer in Konstantinopel herrschte"
+              en: "Whoever ruled in Constantinople"
             correct: true
             info:
               de: "Ja, das Oströmische Reich bestand weiter."
               en: "Yes, the Eastern Roman Empire went on."
         explanation:
-          de: "Vor der Krönung gab es im Westen keinen Kaiser, nur den in Konstantinopel."
-          en: "Before the coronation there was no emperor in the west, only the one in Constantinople."
+          de: "Vor der Krönung gab es im Westen keinen Kaiser. Den Titel gab es nur in Konstantinopel."
+          en: "Before the coronation there was no emperor in the west. The title existed only in Constantinople."
   - type: section
     id: quellen
     title:
@@ -122,9 +143,13 @@ blocks:
       - type: text
         text:
           de: |
-            Am 25. Dezember 800 setzte der Papst Karl in der Peterskirche in Rom eine Krone auf. Das ist sicher. Wie man es erzählt, ist verschieden. Hier sprechen zwei Stimmen. Die Stimmen sind **erfunden**. Sie fassen zusammen, wie die Quellen die Krönung darstellen.
+            Am 25. Dezember 800 setzte der Papst Karl in der Peterskirche in Rom eine Krone auf. Das ist sicher. Erzählt wird es aber verschieden, weil jeder Verfasser etwas anderes betonen wollte.
+
+            Zuerst liest du zwei kurze Texte von zwei Sprechern. Die Sprecher sind **erfunden**. Ihre Sätze helfen dir, den Unterschied zwischen zwei Quellen schnell zu erkennen. Die Quellen selbst folgen danach.
           en: |
-            On 25 December 800 the pope put a crown on Charlemagne in St Peter's church in Rome. That is certain. How it is told differs. Here two voices speak. The voices are **invented**. They sum up how the sources present the coronation.
+            On 25 December 800 the pope put a crown on Charlemagne in St Peter's church in Rome. That is certain. But it is told in different ways, because each author wanted to stress something different.
+
+            First you read two short texts by two speakers. The speakers are **invented**. Their words help you to see quickly how two sources differ. The sources themselves follow afterwards.
       - type: text
         text:
           de: |
@@ -135,6 +160,10 @@ blocks:
             **Frankish court clergyman** (invented, based on the Royal Frankish Annals): “The Roman people cried: To Charlemagne, crowned by God, life and victory! That is how it is written in our annals.”
 
             **Roman clergyman** (invented, based on the Book of the Popes): “Our pope crowned Charlemagne with his own hands. That is how it is written in the book about his life.”
+      - type: text
+        text:
+          de: "Das nächste Bild ist eine Darstellung. Eine **Darstellung** entsteht später: Jemand, der nicht dabei war, rekonstruiert die frühere Zeit oder stellt sie sich vor, zum Beispiel Forschende von heute oder ein Maler Jahrhunderte danach. Wie stellte sich dieser Maler die Krönung vor?"
+          en: "The next picture is an account. An **account** is made later: someone who was not there reconstructs or imagines the earlier time, for example a researcher today or a painter centuries afterwards. How did this painter imagine the coronation?"
       - type: figure
         image: images/karl-kaiserkroenung-800.jpg
         alt:
@@ -146,10 +175,14 @@ blocks:
         source: https://commons.wikimedia.org/wiki/File:Sacre_de_Charlemagne.jpg
         author: Jean Fouquet (Werkstatt oder Umkreis)
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "**Die fränkische Quelle.** Eine **Quelle** ist ein Zeugnis aus früherer Zeit, aus dem wir etwas erfahren. An Karls Hof schrieb man Jahr für Jahr auf, was geschah. Diese Jahresberichte heißen **Reichsannalen**. Zur Krönung steht dort:"
+          en: "**The Frankish source.** A **source** is evidence from an earlier time that we can learn something from. At Charlemagne's court people wrote down year by year what happened. These yearly reports are called the **Royal Frankish Annals**. They say about the coronation:"
       - type: quote
         text:
-          de: "Der Papst setzte ihm eine Krone auf, und das ganze römische Volk rief: Karl, dem Augustus (so hieß der erste römische Kaiser, später ein Kaisertitel), von Gott gekrönten, großen, friedenbringenden Kaiser der Römer, Leben und Sieg! Er wurde nun Kaiser und Augustus genannt."
-          en: "The pope put a crown on him, and the whole Roman people cried: To Charlemagne, Augustus (the name of the first Roman emperor, later a title of emperors), crowned by God, great and peace-bringing emperor of the Romans, life and victory! He was now called emperor and Augustus."
+          de: "Der Papst setzte ihm eine Krone auf, und das ganze römische Volk rief: Karl, dem Augustus, von Gott gekrönten, großen, friedenbringenden Kaiser der Römer, Leben und Sieg! Er wurde nun Kaiser und Augustus genannt."
+          en: "The pope put a crown on him, and the whole Roman people cried: To Charlemagne, Augustus, crowned by God, great and peace-bringing emperor of the Romans, life and victory! He was now called emperor and Augustus."
         origin:
           author:
             de: Reichsannalen
@@ -164,6 +197,14 @@ blocks:
           de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
           en: "own translation from the Latin, by sense and shortened"
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "„Augustus“ hieß der erste römische Kaiser. Später wurde der Name zu einem Titel für Kaiser."
+          en: "“Augustus” was the name of the first Roman emperor. Later the name became a title for emperors."
+      - type: text
+        text:
+          de: "Wer berichtet hier, und was will er zeigen? Das beantwortet das Quellenkärtchen. Die letzte Zeile fragt, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gedacht) oder eine **Tradition** (absichtlich für spätere Leser geschrieben)."
+          en: "Who is reporting here, and what do they want to show? The source card answers this. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose for later readers)."
       - type: table
         caption:
           de: Quellenkärtchen zu den Reichsannalen (Krönung)
@@ -193,12 +234,16 @@ blocks:
               en: For the Frankish court
           - - de: Warum?
               en: Why?
-            - de: "Der Text zeigt: Das Volk von Rom rief Karl zum Kaiser aus, und Gott hatte ihn gekrönt."
-              en: "The text shows: the people of Rome acclaimed Charlemagne as emperor, and God had crowned him."
+            - de: "Der Schreiber wollte zeigen: Das Volk von Rom rief Karl zum Kaiser aus, und Gott hatte ihn gekrönt."
+              en: "The writer wanted to show: the people of Rome acclaimed Charlemagne as emperor, and God had crowned him."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich geschrieben, aus fränkischer Sicht"
               en: "Intentional: written on purpose, from the Frankish point of view"
+      - type: text
+        text:
+          de: "**Die römische Quelle.** In Rom führte man Lebensbeschreibungen der Päpste. Diese Sammlung heißt **Papstbuch** (lateinisch Liber Pontificalis). Dort heißt es:"
+          en: "**The Roman source.** In Rome people kept the lives of the popes. This collection is called the **Book of the Popes** (in Latin Liber Pontificalis). It says:"
       - type: quote
         text:
           de: Der Papst krönte Karl mit eigener Hand mit einer sehr kostbaren Krone.
@@ -217,6 +262,10 @@ blocks:
           de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
           en: "own translation from the Latin, by sense and shortened"
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "Wer berichtet hier, und was stellt er in den Vordergrund? Das zeigt das Quellenkärtchen."
+          en: "Who is reporting here, and what do they put in the foreground? The source card shows it."
       - type: table
         caption:
           de: Quellenkärtchen zum Papstbuch (Liber Pontificalis)
@@ -246,12 +295,16 @@ blocks:
               en: For the Church of Rome
           - - de: Warum?
               en: Why?
-            - de: "Der Text zeigt: Der Papst selbst krönte Karl mit eigenen Händen."
-              en: "The text shows: the pope himself crowned Charlemagne with his own hands."
+            - de: "Die Verfasser wollten zeigen: Der Papst selbst krönte Karl mit eigenen Händen."
+              en: "The writers wanted to show: the pope himself crowned Charlemagne with his own hands."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich geschrieben, aus der Sicht der römischen Kirche"
               en: "Intentional: written on purpose, from the point of view of the Church of Rome"
+      - type: text
+        text:
+          de: "**Einhards Sicht.** Einhard, ein Gelehrter an Karls Hof, erzählt etwas Überraschendes über Karl:"
+          en: "**Einhard's view.** Einhard, a scholar at Charlemagne's court, tells something surprising about Charlemagne:"
       - type: quote
         text:
           de: "Wenn er die Absicht des Papstes vorher gewusst hätte, wäre er an jenem Tag nicht in die Kirche gegangen, obwohl es ein hohes Fest war."
@@ -273,9 +326,21 @@ blocks:
       - type: text
         text:
           de: |
-            Einhard behauptet, Karl sei von der Krönung überrascht worden. Vielleicht wollte Karl nicht aussehen, als verdanke er den Titel dem Papst. Der Papst gab Karl den Titel und Schutz, Karl schützte die Kirche. Für beide Seiten brachte die Krönung Vorteile.
+            **War Karl wirklich überrascht?** Das weiß niemand sicher. Vielleicht wollten Karl oder Einhard den Eindruck vermeiden, Karl verdanke den Titel dem Papst.
+
+            **Was hatte der Papst davon?** Er war angegriffen worden und brauchte Schutz. Mit der Krönung band er den mächtigsten König des Westens an sich.
+
+            **Was hatte Karl davon?** Als Kaiser stand er über anderen Königen. Er beanspruchte nun denselben Rang wie der Herrscher in Konstantinopel. Zugleich war er der Beschützer der Kirche.
+
+            **Was sagte Konstantinopel?** Dort sah man sich als das einzige Römische Reich. Deshalb erkannte man Karl zunächst nicht als Kaiser an. Das geschah erst 812.
           en: |
-            Einhard claims that Charlemagne was surprised by the coronation. Perhaps Charlemagne did not want to look as if he owed the title to the pope. The pope gave Charlemagne the title and protection, and Charlemagne protected the Church. The coronation brought advantages for both sides.
+            **Was Charlemagne really surprised?** Nobody knows for sure. Perhaps Charlemagne or Einhard wanted to avoid the impression that Charlemagne owed the title to the pope.
+
+            **What did the pope gain?** He had been attacked and needed protection. By crowning him, he tied the most powerful king of the west to himself.
+
+            **What did Charlemagne gain?** As emperor he stood above other kings. He now claimed the same rank as the ruler in Constantinople. At the same time he was the protector of the Church.
+
+            **What did Constantinople say?** People there saw their state as the only Roman Empire. So at first they did not accept Charlemagne as emperor. That happened only in 812.
   - type: section
     id: uebung
     title:
@@ -292,22 +357,22 @@ blocks:
               de: Fränkischer Hofgeistlicher
               en: Frankish court clergyman
             right:
-              de: Das Volk und Gott machten Karl zum Kaiser.
-              en: The people and God made Charlemagne emperor.
+              de: "Er betont: Das Volk rief Karl zum Kaiser aus, den Gott gekrönt hatte."
+              en: "He stresses: the people acclaimed Charlemagne as emperor, crowned by God."
           - left:
               de: Römischer Geistlicher
               en: Roman clergyman
             right:
-              de: Der Papst krönte Karl mit eigener Hand.
-              en: The pope crowned Charlemagne with his own hand.
+              de: "Er betont: Der Papst krönte Karl mit eigener Hand."
+              en: "He stresses: the pope crowned Charlemagne with his own hand."
           - left:
               de: Einhard
               en: Einhard
             right:
-              de: "Karl hätte die Kirche nicht betreten, wenn er es gewusst hätte."
-              en: Charlemagne would not have entered the church had he known.
+              de: "Karl hätte die Kirche nicht betreten, wenn er die Absicht des Papstes gekannt hätte."
+              en: "Charlemagne would not have entered the church if he had known what the pope intended."
         explanation:
-          de: "Dasselbe Ereignis, drei Sichten. Jede Quelle hebt anderes hervor."
+          de: "Dasselbe Ereignis, drei Sichten. Jede Quelle betont etwas anderes."
           en: "The same event, three views. Each source stresses something different."
       - id: kaiser-ablauf
         type: ordering
@@ -324,8 +389,8 @@ blocks:
           - de: Der Papst krönt Karl in der Peterskirche
             en: "The pope crowns Charlemagne in St Peter's church"
         explanation:
-          de: "799 Angriff, Flucht zu Karl, Ende 800 Karl in Rom, Weihnachten 800 Krönung."
-          en: "799 attack, flight to Charlemagne, end of 800 Charlemagne in Rome, Christmas 800 coronation."
+          de: "799 wurde der Papst angegriffen und floh zu Karl. Ende 800 kam Karl nach Rom, an Weihnachten 800 folgte die Krönung."
+          en: "In 799 the pope was attacked and fled to Charlemagne. At the end of 800 Charlemagne came to Rome, and the coronation followed at Christmas 800."
       - id: kaiser-gewinn
         type: multiple-choice
         text:
@@ -333,12 +398,26 @@ blocks:
           en: What did the coronation bring for Charlemagne and for the pope? Choose all statements that apply.
         options:
           - text:
+              de: "Der Papst durfte von nun an das Frankenreich regieren."
+              en: "From then on the pope was allowed to rule the Frankish kingdom."
+            correct: false
+            info:
+              de: "Nein, das Frankenreich regierte weiter Karl."
+              en: "No, Charlemagne went on ruling the Frankish kingdom."
+          - text:
               de: Karl beanspruchte nun einen Titel wie der Kaiser in Konstantinopel.
               en: Charlemagne now claimed a title like that of the emperor in Constantinople.
             correct: true
             info:
-              de: "Ja. Byzanz erkannte ihn aber erst 812 an, und auch dann als anderen Herrscher."
-              en: "Yes. But Byzantium accepted him only in 812, and even then as a different kind of ruler."
+              de: "Ja. Konstantinopel erkannte Karl aber erst 812 als Kaiser an."
+              en: "Yes. But Constantinople accepted Charlemagne as emperor only in 812."
+          - text:
+              de: "Karl wurde dadurch auch Herrscher über Konstantinopel."
+              en: "This also made Charlemagne ruler of Constantinople."
+            correct: false
+            info:
+              de: "Nein, in Konstantinopel herrschte weiter Irene."
+              en: "No, Irene went on ruling in Constantinople."
           - text:
               de: Der Papst gewann einen mächtigen Beschützer.
               en: The pope gained a powerful protector.
@@ -346,23 +425,9 @@ blocks:
             info:
               de: "Ja, Karl schützte Rom und die Kirche."
               en: "Yes, Charlemagne protected Rome and the Church."
-          - text:
-              de: Der Papst wurde Kaiser.
-              en: The pope became emperor.
-            correct: false
-            info:
-              de: "Nein, er setzte nur die Krone auf."
-              en: "No, he only placed the crown."
-          - text:
-              de: Das Frankenreich wurde ein römischer Staat mit Senat.
-              en: The Frankish empire became a Roman state with a senate.
-            correct: false
-            info:
-              de: Das Frankenreich blieb ein fränkisches Reich.
-              en: The Frankish empire remained a Frankish empire.
         explanation:
-          de: "Beide Seiten gewannen. Auch Streit war angelegt, wer wem verpflichtet sei."
-          en: Both sides gained. A quarrel was also planted over who owed what to whom.
+          de: "Beide Seiten hatten einen Vorteil. Zugleich konnte Streit entstehen: Wer verdankte wem sein Amt?"
+          en: "Both sides had an advantage. At the same time a quarrel could arise: who owed their office to whom?"
       - id: kaiser-irene
         type: single-choice
         text:
@@ -370,19 +435,12 @@ blocks:
           en: Why could Franks say in 800 that the imperial throne in Constantinople was empty?
         options:
           - text:
-              de: "Dort herrschte eine Frau, und manche Franken erkannten das nicht an."
-              en: "A woman ruled there, and some Franks did not accept that."
-            correct: true
-            info:
-              de: "Ja, so konnte man Karls Titel als Lücke füllen erklären."
-              en: "Yes, this let people explain Charlemagne's title as filling a gap."
-          - text:
               de: Der Kaiser in Konstantinopel war im Jahr 800 gestorben.
               en: The emperor in Constantinople had died in 800.
             correct: false
             info:
-              de: Es war kein Todesfall. Irene herrschte seit 797.
-              en: It was no death. Irene had ruled since 797.
+              de: "In Konstantinopel war damals niemand gestorben. Irene herrschte seit 797."
+              en: "Nobody had died in Constantinople then. Irene had ruled since 797."
           - text:
               de: Der Papst hatte den Kaiser im Osten abgesetzt.
               en: The pope had deposed the emperor in the east.
@@ -390,9 +448,16 @@ blocks:
             info:
               de: Der Papst hatte dazu keine Macht.
               en: The pope had no power to do so.
+          - text:
+              de: "Dort herrschte eine Frau, und manche Franken erkannten das nicht an."
+              en: "A woman ruled there, and some Franks did not accept that."
+            correct: true
+            info:
+              de: "Ja. So ließ sich sagen, dass Karl einen freien Platz einnahm."
+              en: "Yes. That way people could say that Charlemagne was taking an empty place."
         explanation:
-          de: "Die Frage, wer rechtmäßiger Kaiser ist, war auch eine Frage der Sicht."
-          en: The question of who was the rightful emperor was also a matter of point of view.
+          de: "Wer der rechtmäßige Kaiser war, sahen die Menschen verschieden."
+          en: "People had different views on who was the rightful emperor."
       - id: kaiser-annalen
         type: true-false
         text:
@@ -430,5 +495,5 @@ blocks:
               de: Das ist nicht belegt. Er schrieb Jahrzehnte später.
               en: That is not recorded. He wrote decades later.
         explanation:
-          de: "Eine Quelle kann ein Bild formen, das dem Verfasser nützt."
-          en: A source can shape a picture that is useful to its author.
+          de: "Ein Verfasser kann ein Ereignis so erzählen, wie es seiner Absicht nützt."
+          en: "An author can tell an event in the way that serves his purpose."

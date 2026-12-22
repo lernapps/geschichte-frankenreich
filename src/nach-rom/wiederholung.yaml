@@ -8,6 +8,11 @@ recap:
   - geschichte/epochen
   - geschichte/limes
   - geschichte/christen-im-roemischen-reich
+scope:
+  de: |
+    Die Seite wiederholt, was das erste Kapitel voraussetzt. Seine Leitfrage lautet: Was blieb vom Römischen Reich, als es im Westen zerfiel, und wer führte es weiter? Das Kapitel reicht von 375 bis 751 und liegt am Anfang des Mittelalters, nach Ägypten, Griechenland und Rom. Die Epochen heißen in dieser Reihenfolge Urgeschichte, Antike, Mittelalter und Neuzeit, das Mittelalter beginnt um 500. Der Limes war die befestigte Nordgrenze des Römischen Reiches. Auf der anderen Seite lebten germanische Stämme, die mit den Römern handelten, aber auch gegen sie kämpften. Die Christen wurden im Römischen Reich erst verfolgt, später wurde das Christentum Staatsreligion.
+  en: |
+    The page goes over what the first chapter builds on. Its key question is: what was left of the Roman Empire when it fell apart in the west, and who carried it on? The chapter runs from 375 to 751, at the start of the Middle Ages, after Egypt, Greece and Rome. The periods in order are prehistory, antiquity, the Middle Ages and the modern age, and the Middle Ages begin around 500. The limes was the fortified northern border of the Roman Empire. Germanic tribes lived on the other side; they traded with the Romans but also fought them. Christians in the Roman Empire were first persecuted, and later Christianity became the state religion.
 blocks:
   - type: section
     id: wiederholung
@@ -20,11 +25,11 @@ blocks:
           de: |
             **Leitfrage dieses Kapitels: Was blieb vom Römischen Reich, als es im Westen zerfiel, und wer führte es weiter?**
 
-            Der Zeitstrahl zeigt, wo wir sind: Das Mittelalter beginnt. Davor stehen die Explainer über Ägypten, Griechenland und Rom.
+            In welcher Zeit spielt dieses Kapitel? Darauf antwortet der Zeitstrahl: am Anfang des Mittelalters. Die Zeiten von Ägypten, Griechenland und Rom liegen davor. Über sie gibt es eigene Lern-Apps.
           en: |
             **Key question of this chapter: What was left of the Roman Empire when it fell apart in the west, and who carried it on?**
 
-            The timeline shows where we are: the Middle Ages begin. Before it come the explainers on Egypt, Greece and Rome.
+            When does this chapter take place? The timeline answers: at the start of the Middle Ages. The times of Egypt, Greece and Rome come before it. There are separate learning apps about them.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -54,10 +59,13 @@ blocks:
                 en: End of the Western Roman Empire
               jahr: 476
             - name:
-                de: Taufe Chlodwigs
-                en: Baptism of Clovis
+                de: Taufe Chlodwigs (ungefähr)
+                en: Baptism of Clovis (approximate)
               jahr: 500
           texte:
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             massstab:
               de: "Maßstab: große Zeitleiste"
               en: "Scale: long timeline"
@@ -103,49 +111,49 @@ blocks:
       - type: text
         text:
           de: |
-            Drei Dinge brauchst du für dieses Kapitel:
+            Um das Kapitel zu verstehen, brauchst du drei Dinge. Kannst du sie schon?
 
             - **Epochen** (Epochen der Geschichte): Ich kann die Epochen Urgeschichte, Antike, Mittelalter und Neuzeit in die richtige Reihenfolge bringen und ungefähr datieren. Das Mittelalter beginnt um 500.
             - **Limes** (Limes: Römer und Germanen): Ich kann erklären, was der Limes war und wie Römer und Germanen an dieser Grenze zusammenlebten und Handel trieben.
             - **Christen im Römischen Reich**: Ich kann beschreiben, wie die Christen im Römischen Reich erst verfolgt wurden und das Christentum dann Staatsreligion wurde.
           en: |
-            You need three things for this chapter:
+            To understand this chapter, you need three things. Can you do them already?
 
             - **Periods** (Historical periods): I can put the periods Prehistory, Ancient times, the Middle Ages and Modern times in order and date them roughly. The Middle Ages begin about AD 500.
             - **Limes** (The Roman frontier): I can explain what the limes was and how Romans and Germanic peoples lived and traded together at this frontier.
             - **Christians in the Roman Empire**: I can describe how Christians were first persecuted in the Roman Empire and how Christianity then became the state religion.
       - type: self-test
         question:
-          de: Der Limes war die Grenze des Römischen Reiches. Wer lebte auf der anderen Seite?
-          en: The limes was the frontier of the Roman Empire. Who lived on the other side?
+          de: Der Limes war die befestigte Grenze des Römischen Reiches im Norden. Wer lebte auf der anderen Seite?
+          en: The limes was the fortified northern frontier of the Roman Empire. Who lived on the other side?
         options:
           - text:
               de: "Germanische Stämme, die oft mit den Römern Handel trieben"
               en: Germanic tribes that often traded with the Romans
             correct: true
             info:
-              de: "Richtig: An der Grenze gab es Handel, aber auch Kämpfe."
-              en: "Right: there was trade at the frontier, but also fighting."
+              de: "Richtig: Die Menschen auf beiden Seiten handelten miteinander, kämpften aber auch gegeneinander."
+              en: "Right: the people on both sides traded with each other, but they also fought."
           - text:
-              de: "Nur Wüste, es lebte dort niemand"
-              en: "Only desert, nobody lived there"
+              de: "Griechische Städte, die mit den Römern Krieg führten"
+              en: "Greek cities that were at war with the Romans"
             correct: false
             info:
-              de: "Nördlich des Limes lebten viele Menschen, die Römer nannten sie Germanen."
-              en: Many people lived north of the limes. The Romans called them Germani.
+              de: "Die Griechen lebten nicht nördlich des Limes. Dort lebten viele Stämme, die die Römer Germanen nannten."
+              en: "The Greeks did not live north of the limes. Many tribes lived there, and the Romans called them Germani."
           - text:
-              de: Die Griechen
-              en: The Greeks
+              de: "Römische Bauern, die vor dem Kaiser geflohen waren"
+              en: "Roman farmers who had fled from the emperor"
             correct: false
             info:
-              de: "Die Griechen lebten im Osten und im Süden, nicht jenseits des Limes im Norden."
-              en: "The Greeks lived in the east and south, not beyond the limes in the north."
+              de: "Jenseits des Limes lebten vor allem germanische Stämme, keine geflohenen Römer."
+              en: "Beyond the limes lived mainly Germanic tribes, not Romans who had fled."
         right:
           de: Gut. Dann kannst du weiterlesen.
           en: Good. Then you can read on.
         wrong:
-          de: "Lies noch einmal bei „Limes: Römer und Germanen“ nach."
-          en: Read “The Roman frontier (limes)” again.
+          de: "Lies noch einmal beim Thema „Limes: Römer und Germanen“ nach."
+          en: Go back to the topic “The Roman frontier (limes)”.
 recapTitles:
   geschichte/epochen:
     de: Epochen der Geschichte

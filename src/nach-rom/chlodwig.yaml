@@ -6,6 +6,11 @@ description:
   en: "How Clovis made the Franks into one kingdom, had himself baptised and why this was a turning point; with Gregory of Tours as a source."
 competencies:
   - frankenreich
+scope:
+  de: |
+    Chlodwig stammte aus der Familie der Merowinger und wurde 481 König der Salischen Franken, eines germanischen Volkes. 486 besiegte er den Römer Syagrius, er gewann Gebiete der Alemannen, 507 besiegte er die Westgoten bei Vouillé und gewann Aquitanien. 511 starb er. Um 500 ließ er sich katholisch taufen, wahrscheinlich in Reims durch Bischof Remigius; die Forschung nennt Jahre zwischen 497 und 508. Seine Frau Chrodechild war schon katholisch und wollte das. Die meisten christlichen Germanen waren Arianer, die Menschen in Gallien meist katholisch. Als Katholik konnte Chlodwig auf die Unterstützung der Römer und Bischöfe hoffen, die lesen, schreiben und verwalten konnten, auch bei Katholiken in anderen germanischen Reichen. Die Bischöfe hofften auf einen König, der ihre Kirchen schützte. Gregor von Tours, ein katholischer Bischof, erzählt um 590, fast 90 Jahre nach der Taufe, Chlodwig habe in einer Schlacht gegen die Alemannen zu Christus gebetet, gesiegt und sich danach taufen lassen. Gregor wollte zeigen, dass der christliche Gott stärker ist und dem rechtgläubigen König half. Er war nicht dabei. Sicher ist, dass Chlodwig katholisch wurde; dass Gott den Sieg gab, ist Gregors Deutung; was Chlodwig betete, weiß man nicht. Auch die Buchmalerei der Taufe aus dem 14. Jahrhundert ist ein Bild aus viel späterer Zeit.
+  en: |
+    Clovis came from the Merovingian family and became king of the Salian Franks, a Germanic people, in 481. In 486 he defeated the Roman Syagrius, he won lands of the Alemanni, and in 507 he defeated the Visigoths at Vouillé and gained Aquitaine. He died in 511. Around 500 he had himself baptised as a Catholic, probably in Reims by Bishop Remigius; researchers give years between 497 and 508. His wife Chrodechild was already a Catholic and wanted this. Most Christian Germanic peoples were Arians, while the people in Gaul were mostly Catholic. As a Catholic, Clovis could hope for the support of the Romans and the bishops, who could read, write and administer, and also of Catholics in other Germanic kingdoms. The bishops hoped for a king who would protect their churches. Around 590, almost 90 years after the baptism, Gregory of Tours, a Catholic bishop, tells that Clovis prayed to Christ in a battle against the Alemanni, won and was then baptised. Gregory wanted to show that the Christian God is stronger and helped the king with the right faith. He was not there. It is certain that Clovis became a Catholic; that God gave him victory is Gregory's interpretation; what Clovis prayed is unknown. The 14th century book painting of the baptism is also a picture from a much later time.
 blocks:
   - type: section
     id: einstieg
@@ -16,13 +21,17 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du beschreiben, wie Chlodwig sein Reich vergrößerte und warum seine Taufe um 500 so wichtig war. Die **Franken** waren ein germanisches Volk am Rhein und in Nordgallien (heute Frankreich und Belgien). Chlodwig war König der Salischen Franken, also eines Teils der Franken. Er gehörte zur Familie der **Merowinger**, die nach einem Vorfahren Merowech heißt.
+            Die **Franken** waren ein germanisches Volk. Sie lebten am Rhein und im Norden von **Gallien**. So hieß ein Land, das ungefähr dem heutigen Frankreich und Belgien entspricht. Ein Teil von ihnen hieß Salische Franken. Ihr König war **Chlodwig**. Er stammte aus der Familie der **Merowinger**, die nach einem Vorfahren namens Merowech heißt.
 
-            Schalte die Stände der Karte um. Was kommt jedes Mal dazu?
+            Nach dieser Seite kannst du beschreiben, wie Chlodwig sein Reich vergrößerte und warum seine Taufe um 500 so wichtig war.
+
+            Wie wuchs Chlodwigs Reich? Das zeigt die Karte. Schalte zwischen den drei Jahren um: Was kommt jedes Mal dazu?
           en: |
-            After this page you can describe how Clovis enlarged his kingdom and why his baptism about 500 was so important. The **Franks** were a Germanic people on the Rhine and in northern Gaul (today France and Belgium). Clovis was king of the Salian Franks, one part of the Franks. He belonged to the family of the **Merovingians**, named after an ancestor, Merovech.
+            The **Franks** were a Germanic people. They lived on the Rhine and in the north of **Gaul**. That was the name of a land that roughly matches today's France and Belgium. One part of them was called the Salian Franks. Their king was **Clovis**. He came from the family of the **Merovingians**, named after an ancestor called Merovech.
 
-            Switch between the stages of the map. What is added each time?
+            After this page you can describe how Clovis enlarged his kingdom and why his baptism about 500 was so important.
+
+            How did Clovis's kingdom grow? The map shows this. Switch between the three dates: what is added each time?
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -45,8 +54,8 @@ blocks:
                 - tournai
                 - soissons
               satz:
-                de: "481: Chlodwig wird König der Salischen Franken. Im Süden liegt noch ein Rest des Römischen Reiches unter Syagrius."
-                en: "481: Clovis becomes king of the Salian Franks. To the south lies a remnant of the Roman Empire under Syagrius."
+                de: "481: Chlodwig wird König der Salischen Franken. Südlich davon liegt noch ein Rest des Römischen Reiches. Dort herrscht der Römer Syagrius."
+                en: "481: Clovis becomes king of the Salian Franks. To the south lies a remnant of the Roman Empire, ruled by the Roman Syagrius."
               ausschnitt:
                 west: -6
                 ost: 12
@@ -66,8 +75,8 @@ blocks:
                 - reims
                 - zuelpich
               satz:
-                de: "Um 500: Chlodwig hat Syagrius besiegt (486) und Gebiete der Alemannen am Rhein gewonnen. Nach seiner Taufe in Reims unterstützen ihn die Bischöfe."
-                en: "About 500: Clovis has defeated Syagrius (486) and won areas of the Alemanni on the Rhine. After his baptism at Reims, the bishops support him."
+                de: "Um 500: Chlodwig hat Syagrius besiegt (486) und Gebiete der Alemannen am Rhein gewonnen. Nach seiner Taufe in Reims unterstützen ihn die Bischöfe, also die Leiter der Kirche in den Städten."
+                en: "About 500: Clovis has defeated Syagrius (486) and won areas of the Alemanni on the Rhine. After his baptism at Reims, the bishops, the leaders of the Church in the towns, support him."
               ausschnitt:
                 west: -6
                 ost: 12
@@ -87,8 +96,8 @@ blocks:
                 - vouille
                 - toulouse
               satz:
-                de: "511: Chlodwig stirbt. Er hat die Westgoten bei Vouillé besiegt (507) und Aquitanien gewonnen. Paris ist sein Sitz."
-                en: "511: Clovis dies. He has defeated the Visigoths at Vouillé (507) and won Aquitaine. Paris is his seat."
+                de: "511: Chlodwig stirbt. 507 hat er die Westgoten bei Vouillé besiegt und Aquitanien gewonnen. Er hat Paris zu seinem Sitz gemacht."
+                en: "511: Clovis dies. In 507 he defeated the Visigoths at Vouillé and won Aquitaine. He has made Paris his seat."
               ausschnitt:
                 west: -6
                 ost: 12
@@ -108,8 +117,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: neu
+              en: new
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
@@ -122,16 +131,16 @@ blocks:
       - id: chlodwig-zuwachs
         type: single-choice
         text:
-          de: Was kam zwischen dem Stand um 500 und dem Stand 511 dazu?
-          en: What was added between the stage about 500 and the stage 511?
+          de: Welches Gebiet gewann Chlodwig zwischen um 500 und 511?
+          en: Which area did Clovis win between about 500 and 511?
         options:
           - text:
               de: Das Land der Ostgoten
               en: The land of the Ostrogoths
             correct: false
             info:
-              de: Die Ostgoten herrschten in Italien und blieben unabhängig.
-              en: The Ostrogoths ruled in Italy and stayed independent.
+              de: "Die Ostgoten herrschten in Italien. Ihr Land gehörte nicht zu Chlodwigs Reich."
+              en: "The Ostrogoths ruled in Italy. Their land was not part of Clovis's kingdom."
           - text:
               de: Aquitanien im Südwesten
               en: Aquitaine in the south-west
@@ -147,8 +156,8 @@ blocks:
               de: "Burgund kam erst später zum Frankenreich, unter Chlodwigs Söhnen."
               en: "Burgundy joined the Frankish kingdom only later, under Clovis's sons."
         explanation:
-          de: "Die Karte zeigt, dass das Reich nach Südwesten wuchs."
-          en: The map shows that the kingdom grew to the south-west.
+          de: "Nach dem Sieg über die Westgoten wuchs das Reich nach Südwesten."
+          en: "After the victory over the Visigoths, the kingdom grew to the south-west."
   - type: section
     id: erklaerung
     title:
@@ -158,28 +167,46 @@ blocks:
       - type: text
         text:
           de: |
-            Die meisten Germanen im Römischen Reich waren Christen einer anderen Richtung, den **Arianern**. Die Bevölkerung Galliens war aber **katholisch**, wie die römische Kirche. Chlodwig ließ sich um 500 katholisch taufen, wahrscheinlich in Reims durch Bischof Remigius. Seine Frau Chrodechild, eine Burgunderin, war schon katholisch. Chlodwig sicherte sich so die Unterstützung der Bischöfe und der römischen Bevölkerung. Sie kannten sich mit Verwaltung und Schrift aus.
+            **Zwei Arten von Christen.** Die meisten Germanen, die schon Christen waren, waren **Arianer**. Sie glaubten, dass Jesus unter Gott, dem Vater, steht. Die Menschen in Gallien waren dagegen meist **katholisch**: Sie glaubten wie die Kirche in Rom, dass Jesus dem Vater gleich ist.
 
-            Wann genau die Taufe war, wissen wir nicht: Die Forschung nennt Jahre zwischen 497 und 508. Darum schreibt man „um 500“.
+            **Kriege und Gegner.** Chlodwig vergrößerte sein Reich durch Kriege. 486 besiegte er den Römer Syagrius. Außerdem gewann er Land von den Alemannen, einem germanischen Volk. 507 besiegte er bei Vouillé die **Westgoten**. Dieses germanische Volk herrschte in Spanien und im Südwesten Galliens. Die Westgoten waren Arianer und Chlodwigs Gegner.
+
+            **Die Taufe.** Um 500 ließ sich Chlodwig katholisch taufen, wahrscheinlich in Reims durch den Bischof Remigius. Ein **Bischof** leitet die Kirche einer Stadt und ihres Umlands. Chlodwigs Frau Chrodechild, eine Königstochter aus dem Volk der Burgunder, war schon katholisch. Sie wollte, dass auch ihr Mann an ihren Gott glaubte.
+
+            **Warum war das klug?** Chlodwig herrschte nun über viele Römer. Sie und ihre Bischöfe konnten einen König mit demselben Glauben leichter anerkennen. Die Bischöfe konnten ihrerseits auf einen König hoffen, der ihre Kirchen schützte. Ihre Hilfe war wertvoll, weil sie lesen, schreiben und verwalten konnten. Andere germanische Könige waren Arianer. Auch in ihren Reichen konnte der katholische Chlodwig deshalb bei Katholiken auf Unterstützung hoffen.
+
+            **Wann war die Taufe?** Das wissen wir nicht genau. Die Forschung nennt Jahre zwischen 497 und 508. Darum schreibt man „um 500“.
           en: |
-            Most Germanic peoples in the Roman Empire were Christians of another kind, the **Arians**. The people of Gaul, however, were **Catholic**, like the Church of Rome. About 500 Clovis had himself baptised as a Catholic, probably at Reims by Bishop Remigius. His wife Chrodechild, a Burgundian, was already Catholic. In this way Clovis won the support of the bishops and the Roman population. They knew about administration and writing.
+            **Two kinds of Christians.** Most Germanic peoples who were already Christians were **Arians**. They believed that Jesus ranks below God the Father. Most people in Gaul, however, were **Catholic**: like the Church in Rome, they believed that Jesus is equal to the Father.
 
-            We do not know exactly when the baptism was: scholars name years between 497 and 508. So we write “about 500”.
+            **Wars and opponents.** Clovis enlarged his kingdom through wars. In 486 he defeated the Roman Syagrius. He also won land from the Alemanni, a Germanic people. In 507 he defeated the **Visigoths** at Vouillé. This Germanic people ruled in Spain and in the south-west of Gaul. The Visigoths were Arians and Clovis's opponents.
+
+            **The baptism.** About 500 Clovis had himself baptised as a Catholic, probably at Reims by Bishop Remigius. A **bishop** leads the Church in a town and the land around it. Clovis's wife Chrodechild, a king's daughter from the Burgundian people, was already Catholic. She wanted her husband to believe in her God too.
+
+            **Why was it a clever move?** Clovis now ruled over many Romans. They and their bishops could accept a king of their own faith more easily. The bishops, for their part, could hope for a king who would protect their churches. Their help was valuable because they could read, write and run things. Other Germanic kings were Arians. So the Catholic Clovis could hope for support from Catholics in their kingdoms too.
+
+            **When was the baptism?** We do not know exactly. Scholars name years between 497 and 508. So we write “about 500”.
       - type: definition
         term:
           de: Merowinger
           en: Merovingians
         explanation:
-          de: Die Königsfamilie der Franken von Chlodwig bis 751. Sie ist nach dem Ahnherrn Merowech benannt.
-          en: The royal family of the Franks from Clovis to 751. It is named after the ancestor Merovech.
+          de: "Die Königsfamilie der Franken von Chlodwig bis 751. Sie ist nach ihrem Vorfahren Merowech benannt."
+          en: "The royal family of the Franks from Clovis to 751. It is named after its ancestor Merovech."
+      - type: text
+        text:
+          de: |
+            Wie stellte man sich die Taufe später vor, und was erzählte man darüber? Das Bild und die Textstelle stammen beide aus einer Zeit lange nach Chlodwig. Der Bischof Gregor von Tours berichtet, was Chlodwig vor einer Schlacht gebetet haben soll.
+          en: |
+            How did people later picture the baptism, and what did they tell about it? The picture and the passage both come from a time long after Clovis. Bishop Gregory of Tours reports what Clovis is said to have prayed before a battle.
       - type: figure
         image: images/chlodwig-taufe-chronik.jpg
         alt:
           de: "Mittelalterliche Buchmalerei: Ein nackter gekrönter Mann steht im Taufbecken, ein Bischof mit Mitra und Stab segnet ihn, links stehen Männer in langen Gewändern, oben schwebt eine Taube."
           en: "Medieval manuscript painting: a crowned man stands naked in a baptismal font while a bishop with mitre and crozier blesses him; men in long robes stand at the left and a dove hovers above."
         caption:
-          de: "Darstellung: Die Taufe Chlodwigs, gemalt im 14. Jahrhundert, rund 800 Jahre nach dem Ereignis."
-          en: "Account: the baptism of Clovis, painted in the 14th century, about 800 years after the event."
+          de: "Späteres Bild: Die Taufe Chlodwigs, gemalt im 14. Jahrhundert, rund 800 Jahre nach dem Ereignis."
+          en: "A later picture: the baptism of Clovis, painted in the 14th century, about 800 years after the event."
         source: https://commons.wikimedia.org/wiki/File:Baptism_of_Clovis,_from_Chroniques_de_France_ou_de_St_Denis,_14th_century_(22727635581).jpg
         author: unbekannter Buchmaler (Chroniques de France ou de Saint-Denis, British Library)
         licence: gemeinfrei
@@ -201,6 +228,12 @@ blocks:
           de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
           en: "own translation from the Latin, by sense and shortened"
         licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wer erzählt das, wann und warum? Diese Fragen beantwortet das Quellenkärtchen. Die letzte Zeile fragt, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gedacht) oder eine **Tradition** (absichtlich für spätere Leser geschrieben).
+          en: |
+            Who tells this, when and why? The source card answers these questions. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose to pass something on to later readers).
       - type: table
         caption:
           de: Quellenkärtchen zu Gregor von Tours
@@ -214,8 +247,8 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: "Zwei Stellen aus einer Geschichte der Franken: Chlodwigs Gebet vor der Schlacht und seine Taufe"
-              en: "Two passages from a history of the Franks: Clovis's prayer before battle and his baptism"
+            - de: "Eine Stelle aus einer Geschichte der Franken: Chlodwigs Gebet in der Schlacht"
+              en: "A passage from a history of the Franks: Clovis's prayer in the battle"
           - - de: Wer?
               en: Who?
             - de: "Gregor, Bischof von Tours in Gallien"
@@ -230,12 +263,12 @@ blocks:
               en: For clergy and educated readers in the Frankish kingdom
           - - de: Warum?
               en: Why?
-            - de: "Gregor wollte zeigen, dass Gott dem rechtgläubigen Chlodwig half. Er war selbst Bischof."
-              en: Gregory wanted to show that God helped the orthodox Clovis. He was a bishop himself.
+            - de: "Gregor war selbst katholischer Bischof. Er wollte zeigen, dass Gott dem rechtgläubigen Chlodwig half, also dem König mit dem richtigen Glauben."
+              en: "Gregory was a Catholic bishop himself. He wanted to show that God helped the orthodox Clovis, the king with the right faith."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich geschrieben, lange nach den Ereignissen"
-              en: "Intentional: written on purpose, long after the events"
+              en: "Intentional (written to pass something on): long after the events"
   - type: section
     id: quelle
     title:
@@ -245,9 +278,13 @@ blocks:
       - type: text
         text:
           de: |
-            Gregor schreibt, Chlodwig habe im Kampf gegen die Alemannen, ein anderes germanisches Volk, so gebetet. Das Gebet richtet sich an Jesus Christus, von dem seine Frau Chrodechild ihm erzählt hatte. Er habe gesiegt und sich danach taufen lassen. Das ist eine Geschichte mit Absicht: Sie zeigt, dass der christliche Gott stärker ist als die alten Götter. Gregor war Bischof und schrieb fast 90 Jahre später. Sicher ist nur: Chlodwig wurde katholisch, und das war politisch klug. Ob er wirklich so gebetet hat, wissen wir nicht.
+            Gregor erzählt: Im Kampf gegen die Alemannen, ein anderes germanisches Volk, drohte Chlodwig zu verlieren. In dieser Not betete er zu Jesus Christus, von dem ihm seine Frau Chrodechild erzählt hatte. Er siegte und ließ sich danach taufen.
+
+            Gregor erzählt das mit einer Absicht: Die Geschichte soll zeigen, dass der christliche Gott stärker ist als die alten Götter. Außerdem war Gregor Bischof und schrieb fast 90 Jahre nach der Taufe. Ob Chlodwig wirklich so gebetet hat, wissen wir deshalb nicht. Sicher ist: Chlodwig wurde katholisch, und das war politisch klug.
           en: |
-            Gregory writes that Clovis prayed like this in the battle against the Alemanni, another Germanic people. The prayer is addressed to Jesus Christ, of whom his wife Chrodechild had told him. He won, he says, and had himself baptised afterwards. This is a story with a purpose: it shows that the Christian God is stronger than the old gods. Gregory was a bishop and wrote almost 90 years later. Only this is sure: Clovis became Catholic, and it was a clever political move. We do not know whether he really prayed like this.
+            Gregory tells the story: in the battle against the Alemanni, another Germanic people, Clovis was about to lose. In this danger he prayed to Jesus Christ, of whom his wife Chrodechild had told him. He won and had himself baptised afterwards.
+
+            Gregory tells this with a purpose: the story is meant to show that the Christian God is stronger than the old gods. Gregory was also a bishop and wrote almost 90 years after the baptism. So we do not know whether Clovis really prayed like this. This much is certain: Clovis became Catholic, and it was a clever political move.
   - type: section
     id: uebung
     title:
@@ -269,58 +306,51 @@ blocks:
           - de: Chlodwig besiegt die Westgoten bei Vouillé
             en: Clovis defeats the Visigoths at Vouillé
         explanation:
-          de: "481 König, 486 Syagrius, um 500 Taufe, 507 Vouillé."
-          en: "481 king, 486 Syagrius, about 500 baptism, 507 Vouillé."
+          de: "481 wurde Chlodwig König, 486 besiegte er Syagrius, um 500 ließ er sich taufen, 507 siegte er bei Vouillé."
+          en: "Clovis became king in 481, defeated Syagrius in 486, was baptised about 500 and won at Vouillé in 507."
       - id: chlodwig-gruende
         type: multiple-choice
         text:
-          de: Warum war die Taufe für Chlodwig klug? Wähle alle Gründe.
-          en: Why was the baptism a clever move for Clovis? Choose all reasons.
+          de: Was sprach für Chlodwig dafür, sich katholisch taufen zu lassen? Wähle alle Gründe.
+          en: What spoke in favour of Clovis being baptised as a Catholic? Choose all reasons.
         options:
           - text:
-              de: Die katholischen Bischöfe und die römische Bevölkerung Galliens unterstützten ihn.
-              en: The Catholic bishops and the Roman population of Gaul supported him.
+              de: Die katholischen Bischöfe und die Römer in Gallien konnten ihn so leichter unterstützen.
+              en: The Catholic bishops and the Romans in Gaul could support him more easily.
             correct: true
             info:
-              de: "Ja, sie waren für die Verwaltung wichtig."
-              en: "Yes, they were important for administration."
+              de: "Ja. Ihre Hilfe war wichtig, weil sie lesen, schreiben und verwalten konnten."
+              en: "Yes. Their help mattered because they could read, write and run things."
           - text:
               de: Seine Frau Chrodechild war schon katholisch.
               en: His wife Chrodechild was already Catholic.
             correct: true
             info:
-              de: "Ja, sie drängte ihn laut Gregor zur Taufe."
-              en: "Yes, according to Gregory she urged him to be baptised."
+              de: "Ja. Sie wollte, dass ihr Mann an ihren Gott glaubte."
+              en: "Yes. She wanted her husband to believe in her God."
           - text:
               de: "Die Westgoten, seine Gegner, waren schon katholisch."
               en: "The Visigoths, his opponents, were already Catholic."
             correct: false
             info:
-              de: "Nein, die Westgoten waren Arianer. Das trennte sie von den Katholiken in Gallien."
-              en: "No, the Visigoths were Arians. That set them apart from the Catholics in Gaul."
+              de: "Nein, die Westgoten waren Arianer. Ihr Glaube unterschied sie von den meisten Menschen in Gallien."
+              en: "No, the Visigoths were Arians. Their faith set them apart from most people in Gaul."
           - text:
-              de: "Andere Germanenkönige waren Arianer, er hob sich von ihnen ab."
-              en: "Other Germanic kings were Arians, so he stood apart from them."
+              de: "Andere germanische Könige waren Arianer, er konnte sich von ihnen abheben."
+              en: "Other Germanic kings were Arians, so he could stand apart from them."
             correct: true
             info:
-              de: "Ja, so gewann er Verbündete im Kampf gegen sie."
-              en: "Yes, this won him allies against them."
+              de: "Ja. So konnte er bei den Katholiken in ihren Reichen auf Unterstützung hoffen."
+              en: "Yes. This let him hope for support from Catholics in their kingdoms."
         explanation:
-          de: Die Taufe sicherte Unterstützung. Sie war eine Entscheidung mit politischem Nutzen.
-          en: The baptism secured support. It was a decision with political use.
+          de: "Die Taufe brachte Chlodwig Unterstützung. Seine Entscheidung nützte ihm deshalb auch politisch."
+          en: "The baptism brought Clovis support. So his decision also helped him politically."
       - id: chlodwig-quelle
         type: single-choice
         text:
-          de: Was sagt Gregors Text sicher über die Zeit Chlodwigs aus?
-          en: "What does Gregory's text tell us for sure about the time of Clovis?"
+          de: "Gregor, ein Bischof, erzählt fast 90 Jahre nach Chlodwigs Taufe, was Chlodwig in der Schlacht gebetet haben soll. Was kann man seinem Text sicher entnehmen?"
+          en: "Almost 90 years after Clovis's baptism, Gregory, a bishop, tells what Clovis is said to have prayed in the battle. What can we take from his text for sure?"
         options:
-          - text:
-              de: Wie man die Taufe später in der Kirche erzählte und deutete.
-              en: How the baptism was later told and interpreted in the Church.
-            correct: true
-            info:
-              de: Das lässt sich sicher sagen. Der Text zeigt die Sicht eines Bischofs.
-              en: That can be said for sure. The text shows the view of a bishop.
           - text:
               de: "Genau die Worte, die Chlodwig vor der Schlacht sprach."
               en: The exact words Clovis said before the battle.
@@ -329,15 +359,22 @@ blocks:
               de: Das wissen wir nicht. Gregor war nicht dabei und schrieb fast 90 Jahre später.
               en: We do not know that. Gregory was not there and wrote almost 90 years later.
           - text:
+              de: Wie ein Bischof später den Weg zur Taufe erzählte und deutete.
+              en: How a bishop later told and interpreted the road to the baptism.
+            correct: true
+            info:
+              de: Das lässt sich sicher sagen. Der Text zeigt die Sicht eines Bischofs.
+              en: That can be said for sure. The text shows the view of a bishop.
+          - text:
               de: "Den genauen Tag, an dem Chlodwig getauft wurde."
               en: The exact day on which Clovis was baptised.
             correct: false
             info:
-              de: Gregor nennt kein Jahr. Die Forschung nennt Jahre zwischen 497 und 508.
-              en: Gregory names no year. Scholars name years between 497 and 508.
+              de: "Den Tag kennen wir nicht. Selbst beim Jahr ist sich die Forschung unsicher: Sie nennt Jahre zwischen 497 und 508."
+              en: "We do not know the day. Scholars are not even sure of the year: they name years between 497 and 508."
         explanation:
-          de: "Eine Tradition sagt viel über die Absicht ihres Verfassers, aber nicht automatisch, wie es wirklich war."
-          en: "A source written on purpose says a lot about its author's aim, but not automatically how things really were."
+          de: "Eine Tradition verrät viel darüber, was ihr Verfasser zeigen wollte. Wie es wirklich war, verrät sie nicht ohne Weiteres."
+          en: "An intentional source says a lot about what its author wanted to show. It does not simply tell us how things really were."
       - id: chlodwig-gregor
         type: true-false
         text:
@@ -345,13 +382,13 @@ blocks:
           en: "Gregory of Tours was at Clovis's baptism in Reims and tells it as an eyewitness."
         answer: false
         explanation:
-          de: Gregor wurde erst Jahrzehnte nach Chlodwigs Tod geboren und schrieb um 590.
-          en: "Gregory was born only decades after Clovis's death and wrote about 590."
+          de: "Gregor war kein Augenzeuge: Er wurde erst Jahrzehnte nach Chlodwigs Tod geboren und schrieb um 590."
+          en: "Gregory was not an eyewitness: he was born decades after Clovis's death and wrote about 590."
       - id: chlodwig-sicher
         type: matching
         text:
-          de: "Was ist bei der Taufe Chlodwigs sicher, was Gregors Deutung, was nicht überliefert? Ordne zu."
-          en: "What is certain about Clovis's baptism, what is Gregory's interpretation, and what is not recorded? Match."
+          de: "Gregor erzählt von Chlodwigs Gebet, Sieg und Taufe. Was ist sicher, was ist Gregors Deutung, und was weiß man nicht? Ordne zu."
+          en: "Gregory tells of Clovis's prayer, victory and baptism. What is certain, what is Gregory's interpretation, and what do we not know? Match."
         pairs:
           - left:
               de: Chlodwig wurde katholisch.
@@ -369,16 +406,16 @@ blocks:
               de: Die Worte seines Gebets vor der Schlacht
               en: The words of his prayer before the battle
             right:
-              de: nicht überliefert
-              en: not recorded
+              de: unbekannt
+              en: unknown
         explanation:
-          de: "Sicher ist, dass Chlodwig katholisch wurde. Dass Gott den Sieg gab, ist die Deutung eines Bischofs. Den Wortlaut kennen wir nicht."
-          en: "It is certain that Clovis became Catholic. That God gave the victory is a bishop's interpretation. We do not know the wording."
+          de: "Sicher ist, dass Chlodwig katholisch wurde. Dass Gott ihm den Sieg gab, ist die Deutung eines Bischofs. Was Chlodwig wirklich betete, weiß man nicht."
+          en: "It is certain that Clovis became Catholic. That God gave him the victory is a bishop's interpretation. We do not know what Clovis really prayed."
       - id: chlodwig-kaertchen
         type: matching
         text:
-          de: Gregors Text ist eine Quelle. Ordne die Fragen des Kärtchens den Antworten zu.
-          en: "Gregory's text is a source. Match the questions of the card with the answers."
+          de: "Gregors Text über Chlodwigs Gebet ist eine Quelle. Ordne jeder Frage des Quellenkärtchens die passende Antwort zu."
+          en: "Gregory's text about Clovis's prayer is a source. Match each question on the source card with its answer."
         pairs:
           - left:
               de: Wer?
@@ -390,14 +427,14 @@ blocks:
               de: Wann?
               en: When?
             right:
-              de: "um 590, etwa 80 Jahre später"
-              en: "about 590, around 80 years later"
+              de: "um 590, fast 90 Jahre nach der Taufe"
+              en: "about 590, almost 90 years after the baptism"
           - left:
               de: Warum?
               en: Why?
             right:
-              de: Er wollte die Hilfe Gottes für den rechtgläubigen König zeigen.
-              en: "He wanted to show God's help for the orthodox king."
+              de: "Er wollte zeigen, dass Gott dem rechtgläubigen König half."
+              en: "He wanted to show that God helped the orthodox king."
         explanation:
-          de: "Das Kärtchen hilft zu fragen, wer schreibt, wann und mit welcher Absicht."
-          en: "The card helps you to ask who writes, when and with what aim."
+          de: "Das Kärtchen hilft dir zu fragen: Wer schreibt, wann und mit welcher Absicht?"
+          en: "The card helps you to ask: who is writing, when and with what aim?"

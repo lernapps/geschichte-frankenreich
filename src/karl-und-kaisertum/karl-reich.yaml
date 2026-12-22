@@ -1,28 +1,37 @@
 title:
-  de: Das Reich Karls des Großen wächst
-  en: The empire of Charlemagne grows
+  de: "Das Reich Karls des Großen wächst"
+  en: "The empire of Charlemagne grows"
 description:
-  de: "Wie Karl der Große sein Reich durch Kriege gegen Langobarden, Sachsen, Bayern und Awaren vergrößerte und was die Marken waren."
-  en: "How Charlemagne enlarged his empire by wars against the Lombards, Saxons, Bavarians and Avars, and what the marches were."
+  de: "Wie Karl der Große sein Reich durch Kriege vergrößerte, warum er gegen Langobarden, Sachsen, Bayern und Awaren kämpfte und was die Marken waren."
+  en: "How Charlemagne enlarged his empire by wars, why he fought the Lombards, Saxons, Bavarians and Avars, and what the marches were."
 competencies:
   - karl-der-grosse
+scope:
+  de: |
+    Das zweite Kapitel fragt: War Karl wirklich „der Große“, und warum wurde er Kaiser? Karl stammte aus der Familie der Karolinger, wurde 768 König der Franken und starb 814. Er führte fast sein ganzes Leben Krieg. 773 und 774 besiegte er die Langobarden, deren König das Gebiet des Papstes bedrohte; der Papst hatte um Hilfe gebeten, und Karl wurde selbst ihr König. Gegen die Sachsen kämpfte er von 772 bis 804: Er wollte sie unterwerfen und zu Christen machen, sie wollten selbstständig bleiben und ihren Glauben behalten. Er zwang viele zur Taufe, drohte mit dem Tod und ließ 782 bei Verden viele hinrichten. 788 setzte er den Herzog von Bayern ab, der selbstständig regieren wollte. Zwischen 791 und 796 besiegte er die Awaren, um die Grenze im Osten zu sichern. An den Grenzen richtete er Marken ein, Grenzgebiete, die ein Markgraf verteidigte, etwa gegen die Awaren und gegen die Araber in Spanien. Alkuin, ein gelehrter Mönch und Berater, schrieb Karl um 796, man könne Menschen zur Taufe zwingen, aber nicht zum Glauben. Der Brief ist ein Überrest und zeigt, dass Zwangstaufen schon damals kritisiert wurden.
+  en: |
+    The second chapter asks: was Charles really "the Great", and why did he become emperor? Charlemagne came from the Carolingian family, became king of the Franks in 768 and died in 814. He waged war for almost all his life. In 773 and 774 he defeated the Lombards, whose king threatened the pope's territory; the pope had asked for help, and Charlemagne became their king himself. He fought the Saxons from 772 to 804: he wanted to subdue them and make them Christians, while they wanted to stay independent and keep their faith. He forced many to be baptised, threatened them with death and in 782 had many executed at Verden. In 788 he deposed the duke of Bavaria, who wanted to rule independently. Between 791 and 796 he defeated the Avars to secure the eastern border. On the borders he set up marches, border lands defended by a margrave, for example against the Avars and against the Arabs in Spain. Around 796 Alcuin, a learned monk and adviser, wrote to Charlemagne that people can be forced to be baptised but not to believe. The letter is a relic and shows that forced baptism was already criticised at the time.
 blocks:
   - type: section
     id: einstieg
     title:
-      de: Ein Reich ohne Hauptstadt
-      en: An empire without a capital
+      de: "Karl und seine Zeit"
+      en: "Charlemagne and his time"
     blocks:
       - type: text
         text:
           de: |
             **Leitfrage dieses Kapitels: War Karl wirklich „der Große“, und warum wurde er Kaiser?**
 
-            Der Zeitstrahl zeigt Karls Zeit: Er wurde 768 König und starb 814. Du siehst, dass sie mitten im frühen Mittelalter liegt.
+            **Karl der Große** (lateinisch Carolus Magnus) war ein König der Franken. Er wurde 768 König und starb 814.
+
+            Wann war das, verglichen mit den alten Ägyptern, Griechen und Römern? Das zeigt der Zeitstrahl.
           en: |
             **Key question of this chapter: Was Charlemagne really “the Great”, and why did he become emperor?**
 
-            The timeline shows Charlemagne's time: he became king in 768 and died in 814. You can see that it lies in the middle of the early Middle Ages.
+            **Charlemagne** (Latin Carolus Magnus, “Charles the Great”) was a king of the Franks. He became king in 768 and died in 814.
+
+            When was that, compared with the ancient Egyptians, Greeks and Romans? The timeline shows it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -82,6 +91,9 @@ blocks:
             heute:
               de: heute
               en: today
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             vChr:
               de: v. Chr.
               en: BC
@@ -97,9 +109,17 @@ blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du beschreiben, wie Karl sein Reich vergrößerte. **Karl der Große** (lateinisch Carolus Magnus) war ein König der Franken aus der Familie der Karolinger. Er führte fast sein ganzes Leben Kriege. Schalte die Stände der Karte um: Was kommt dazu? Gebiete mit gleicher Farbe und gleichem Muster gehören zum selben Reich. Ein dicker Rand zeigt, was neu ist.
+            Nach dieser Seite kannst du beschreiben, wie Karl sein Reich vergrößerte und warum er Kriege führte.
+
+            Karl stammte aus der Familie der **Karolinger**. Fast sein ganzes Leben lang führte er Krieg. Dadurch wurde sein Reich immer größer.
+
+            Welche Gebiete kamen dazu? Das zeigt die Karte. Schalte zwischen den Jahren 768, 774 und 800 um. Gleiche Farbe und gleiches Muster bedeuten: Das gehört zum selben Reich. Ein dicker Rand zeigt, was neu ist.
           en: |
-            After this page you can describe how Charlemagne enlarged his empire. **Charlemagne** (Latin Carolus Magnus, “Charlemagne the Great”) was a king of the Franks from the family of the Carolingians. He fought wars for almost his whole life. Switch between the stages of the map: what is added? Areas with the same colour and pattern belong to the same empire. A thick border shows what is new.
+            After this page you can describe how Charlemagne enlarged his empire and why he fought wars.
+
+            Charlemagne came from the family of the **Carolingians**. He fought wars for almost his whole life. As a result his empire grew bigger and bigger.
+
+            Which areas were added? The map shows it. Switch between the years 768, 774 and 800. The same colour and pattern mean: this belongs to the same empire. A thick border shows what is new.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -127,8 +147,8 @@ blocks:
                 - pavia
                 - rom
               satz:
-                de: "768: Karl wird König (zuerst mit seinem Bruder Karlmann). Sachsen, Bayern und das Langobardenreich in Italien sind noch selbstständig. Der Papst hat ein Gebiet um Rom."
-                en: "768: Charlemagne becomes king (at first together with his brother Carloman). Saxony, Bavaria and the Lombard kingdom in Italy are still independent. The pope has a territory around Rome."
+                de: "768: Karl wird König, zuerst gemeinsam mit seinem Bruder Karlmann. Sachsen, Bayern und das Langobardenreich in Italien sind noch selbstständig. Der Papst hat ein eigenes Gebiet um Rom."
+                en: "768: Charlemagne becomes king, at first together with his brother Carloman. Saxony, Bavaria and the Lombard kingdom in Italy are still independent. The pope has a territory of his own around Rome."
               ausschnitt:
                 west: -6
                 ost: 22
@@ -150,8 +170,8 @@ blocks:
                 - pavia
                 - rom
               satz:
-                de: "774: Karl hat die Langobarden besiegt und ist selbst König in Pavia. Sachsen und Bayern sind noch frei."
-                en: "774: Charlemagne has defeated the Lombards and is king in Pavia himself. Saxony and Bavaria are still free."
+                de: "774: Karl hat die Langobarden besiegt und ist nun selbst ihr König. Ihre Hauptstadt war Pavia. Sachsen und Bayern sind noch selbstständig."
+                en: "774: Charlemagne has defeated the Lombards and is now their king himself. Their capital was Pavia. Saxony and Bavaria are still independent."
               ausschnitt:
                 west: -6
                 ost: 22
@@ -172,13 +192,11 @@ blocks:
                 - byzanz800
               orte:
                 - aachen
-                - paderborn
                 - verden
-                - roncesvalles
                 - rom
               satz:
-                de: "800: Bayern ist fränkisch (788). Sachsen ist nach langen Kriegen unterworfen. Im Osten liegt die Awarenmark, im Südwesten die Spanische Mark."
-                en: "800: Bavaria is Frankish (788). Saxony is conquered after long wars. In the east lies the Avar March, in the south-west the Spanish March."
+                de: "800: Bayern gehört seit 788 zum Frankenreich. Den größten Teil Sachsens hat Karl in langen Kriegen unterworfen. Im Osten liegt die Awarenmark, im Südwesten die Spanische Mark."
+                en: "800: Bavaria has been part of the Frankish kingdom since 788. Charlemagne has conquered most of Saxony in long wars. In the east lies the Avar March, in the south-west the Spanish March."
               ausschnitt:
                 west: -6
                 ost: 22
@@ -198,17 +216,17 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: neu
+              en: new
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
             karte:
-              de: Karte Europas mit dem Reich Karls des Großen in drei Ständen.
-              en: "Map of Europe with Charlemagne's empire in three stages."
+              de: "Drei Karten Europas mit dem Reich Karls des Großen: 768, 774 und 800."
+              en: "Three maps of Europe with Charlemagne's empire: 768, 774 and 800."
         nojs:
-          de: "Karte in drei Ständen. 768: Frankenreich; Sachsen, Bayern, Langobardenreich und Kirchenstaat selbstständig. 774: Italien fränkisch. 800: dazu Sachsen, Bayern, Awarenmark und Spanische Mark."
-          en: "Map in three stages. 768: Frankish kingdom; Saxony, Bavaria, Lombard kingdom and papal territory independent. 774: Italy Frankish. 800: Saxony, Bavaria, the Avar March and the Spanish March added."
+          de: "Drei Karten. 768: Frankenreich; Sachsen, Bayern, Langobardenreich und Gebiet des Papstes sind selbstständig. 774: Italien ist fränkisch. 800: Sachsen, Bayern, Awarenmark und Spanische Mark sind dazugekommen."
+          en: "Three maps. 768: Frankish kingdom; Saxony, Bavaria, the Lombard kingdom and the territory of the pope are independent. 774: Italy is Frankish. 800: Saxony, Bavaria, the Avar March and the Spanish March have been added."
       - id: karl-neu774
         type: single-choice
         text:
@@ -237,31 +255,55 @@ blocks:
               de: "Ja, Karl eroberte es und wurde König der Langobarden."
               en: "Yes, Charlemagne conquered it and became king of the Lombards."
         explanation:
-          de: "Die Karte zeigt: Zuerst Italien, später Bayern, Sachsen und die Marken."
-          en: "The map shows: first Italy, later Bavaria, Saxony and the marches."
+          de: "Die Karte zeigt: Zuerst kam Italien dazu, später Bayern, Sachsen und die Marken."
+          en: "The map shows: Italy was added first, later Bavaria, Saxony and the marches."
   - type: section
     id: erklaerung
     title:
-      de: Kriege und Marken
-      en: Wars and marches
+      de: "Warum Karl Krieg führte"
+      en: "Why Charlemagne went to war"
     blocks:
       - type: text
         text:
           de: |
-            Karl kämpfte vor allem gegen vier Gegner. 773 und 774 besiegte er die **Langobarden**, ein germanisches Volk in Italien, weil der Papst ihn um Hilfe gebeten hatte. Von 772 bis 804 kämpfte er gegen die Sachsen. Sie waren nicht getauft. Karl zwang viele zur Taufe, auch mit der Todesstrafe, und ließ 782 bei Verden viele Sachsen hinrichten. 788 setzte er den Herzog von Bayern ab. Zwischen 791 und 796 besiegte er die Awaren, ein Reitervolk an der Donau.
+            Karl kämpfte vor allem gegen vier Gegner. Jeder dieser Kriege hatte eigene Gründe.
 
-            Gegen Feinde am Rand schützte Karl das Reich durch **Marken**, Grenzgebiete mit einem Markgrafen. Es gab sie zum Beispiel gegen die Awaren und gegen die Araber in Spanien.
+            **Gegen die Langobarden.** Die Langobarden waren ein germanisches Volk und hatten in Italien ein Reich. Ihr König bedrohte das Gebiet des Papstes. Deshalb bat der Papst Karl um Hilfe. Karl besiegte die Langobarden 773 und 774. Danach war er selbst ihr König.
+
+            **Gegen die Sachsen.** An der Grenze zwischen Franken und Sachsen gab es seit Langem Streit und Überfälle. Karl wollte die Sachsen unterwerfen und zu Christen machen. Die Sachsen wollten aber selbstständig bleiben und ihren eigenen Glauben behalten.
+
+            Deshalb wehrten sie sich immer wieder, und der Krieg dauerte von 772 bis 804. Karl zwang viele Sachsen zur Taufe und drohte dabei auch mit dem Tod. 782 ließ er bei Verden viele Sachsen hinrichten.
+
+            **Gegen Bayern.** Ein Herzog war ein mächtiger Herr, der über ein großes Land herrschte. Der Herzog von Bayern wollte sein Land möglichst selbstständig regieren. Das nahm Karl nicht hin. 788 setzte er den Herzog ab.
+
+            **Gegen die Awaren.** Die Awaren waren ein Reitervolk an der Donau, östlich von Karls Reich. Karl wollte die Grenze im Osten sichern. Zwischen 791 und 796 besiegte er sie.
+
+            **Schutz an den Rändern.** Auch nach einem Sieg konnten Feinde an der Grenze angreifen. Deshalb richtete Karl **Marken** ein. Das waren Grenzgebiete, die ein Markgraf verteidigte. Im Osten lag die **Awarenmark** gegen die Awaren. Im Südwesten lag die **Spanische Mark** gegen die Araber in Spanien.
           en: |
-            Charlemagne fought mainly four opponents. In 773 and 774 he defeated the **Lombards** in Italy because the pope had asked him for help. From 772 to 804 he fought the Saxons. They were not baptised. Charlemagne forced many to be baptised, even by threatening death, and in 782 he had many Saxons executed at Verden. In 788 he deposed the duke of Bavaria. Between 791 and 796 he defeated the Avars, a people of horse riders on the Danube.
+            Charlemagne fought mainly four opponents. Each of these wars had its own reasons.
 
-            Against enemies on the edge, Charlemagne protected the empire with **marches**, border areas ruled by a margrave. There were marches, for example, against the Avars and against the Arabs in Spain.
+            **Against the Lombards.** The Lombards were a Germanic people with a kingdom in Italy. Their king threatened the territory of the pope. So the pope asked Charlemagne for help. Charlemagne defeated the Lombards in 773 and 774. After that he was their king himself.
+
+            **Against the Saxons.** There had long been quarrels and raids on the border between Franks and Saxons. Charlemagne wanted to conquer the Saxons and make them Christians. But the Saxons wanted to stay independent and keep their own faith.
+
+            So they fought back again and again, and the war lasted from 772 to 804. Charlemagne forced many Saxons to be baptised, even by threatening death. In 782 he had many Saxons executed at Verden.
+
+            **Against Bavaria.** A duke was a powerful lord who ruled a large land. The duke of Bavaria wanted to rule his land as independently as possible. Charlemagne did not accept this. In 788 he deposed the duke.
+
+            **Against the Avars.** The Avars were a people of horse riders on the Danube, east of Charlemagne's empire. Charlemagne wanted to secure the border in the east. Between 791 and 796 he defeated them.
+
+            **Protection at the edges.** Even after a victory, enemies could attack at the border. So Charlemagne set up **marches**. These were border areas defended by a margrave. In the east lay the **Avar March**, facing the Avars. In the south-west lay the **Spanish March**, facing the Arabs in Spain.
       - type: definition
         term:
           de: Mark
           en: March
         explanation:
-          de: "Ein Grenzgebiet des Reiches mit einem Markgrafen, der es verteidigte."
-          en: A border area of the empire with a margrave who defended it.
+          de: "Ein Grenzgebiet des Reiches. Ein Markgraf verteidigte es."
+          en: "A border area of the empire. A margrave defended it."
+      - type: text
+        text:
+          de: "**Kritik an den Zwangstaufen.** Nicht alle Christen fanden richtig, wie Karl vorging. Alkuin, ein gelehrter Mönch und Berater Karls, schrieb ihm deshalb:"
+          en: "**Criticism of forced baptisms.** Not all Christians thought that Charlemagne was doing the right thing. So Alcuin, a learned monk and adviser of Charlemagne, wrote to him:"
       - type: quote
         text:
           de: "Der Glaube ist eine Sache des freien Willens, nicht des Zwanges. Einen Menschen kann man zur Taufe zwingen, aber nicht zum Glauben."
@@ -280,6 +322,10 @@ blocks:
           de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
           en: "own translation from the Latin, by sense and shortened"
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "Der Brief ist eine Quelle. Eine **Quelle** ist ein Zeugnis aus früherer Zeit, aus dem wir etwas erfahren. Wer schrieb ihn, wann und wozu? Das beantwortet das Quellenkärtchen. Die letzte Zeile fragt, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gedacht) oder eine **Tradition** (absichtlich für spätere Leser geschrieben)."
+          en: "The letter is a source. A **source** is evidence from an earlier time that we can learn something from. Who wrote it, when and what for? The source card answers these questions. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose for later readers)."
       - type: table
         caption:
           de: Quellenkärtchen zu Alkuins Brief
@@ -293,16 +339,16 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: Ein Brief mit einem Rat zur Mission bei Sachsen und Awaren
-              en: A letter with advice on mission among Saxons and Avars
+            - de: "Ein Brief mit einem Rat, wie man den Glauben bei Sachsen und Awaren verbreiten soll"
+              en: "A letter with advice on how to spread the faith among Saxons and Avars"
           - - de: Wer?
               en: Who?
-            - de: "Alkuin, ein gelehrter Mönch aus England, früher am Hof Karls"
-              en: "Alcuin, a learned monk from England, earlier at Charlemagne's court"
+            - de: "Alkuin, ein gelehrter Mönch aus England, der früher am Hof Karls gelebt hatte"
+              en: "Alcuin, a learned monk from England who had earlier lived at Charlemagne's court"
           - - de: Wann?
               en: When?
-            - de: "um 796, mitten in den Kriegen"
-              en: "about 796, in the middle of the wars"
+            - de: "um 796, während die Kriege noch liefen"
+              en: "about 796, while the wars were still going on"
           - - de: Für wen?
               en: For whom?
             - de: Für Karl persönlich
@@ -339,42 +385,44 @@ blocks:
       - id: karl-sachsen
         type: true-false
         text:
-          de: Karl unterwarf die Sachsen in einem einzigen Feldzug.
-          en: Charlemagne conquered the Saxons in a single campaign.
+          de: "Karl unterwarf die Sachsen in einem einzigen Feldzug."
+          en: "Charlemagne conquered the Saxons in a single campaign."
         answer: false
         explanation:
-          de: "Die Sachsenkriege zogen sich von 772 bis 804 hin, über mehr als 30 Jahre."
-          en: "The Saxon wars dragged on from 772 to 804, for more than 30 years."
+          de: "Die Kriege gegen die Sachsen dauerten von 772 bis 804, also mehr als 30 Jahre."
+          en: "The wars against the Saxons lasted from 772 to 804, more than 30 years."
       - id: karl-gegner
         type: matching
         text:
-          de: Welches Gebiet hängt mit welchem Ereignis zusammen? Ordne zu.
-          en: Which area belongs to which event? Match.
+          de: "Was passt zu welchem Gebiet? Ordne zu."
+          en: "What fits which area? Match."
         pairs:
           - left:
               de: Italien
               en: Italy
             right:
-              de: Der Papst bat um Hilfe gegen die Langobarden.
-              en: The pope asked for help against the Lombards.
+              de: "Der Papst fühlte sich bedroht und bat Karl um Hilfe."
+              en: "The pope felt threatened and asked Charlemagne for help."
           - left:
               de: Sachsen
               en: Saxony
             right:
-              de: Über 30 Jahre Krieg und Zwangstaufen
-              en: More than 30 years of war and forced baptisms
+              de: "Zwangstaufen und ein Krieg, der länger als 30 Jahre dauerte"
+              en: "Forced baptisms and a war that lasted more than 30 years"
           - left:
-              de: Donau
-              en: Danube
+              de: "Land östlich von Bayern"
+              en: "Land east of Bavaria"
             right:
-              de: Sieg über die reitenden Awaren
-              en: Victory over the Avar horse riders
+              de: "Sieg über ein Reitervolk"
+              en: "Victory over a people of horse riders"
         distractors:
           - de: Sieg bei Tours und Poitiers
             en: Victory at Tours and Poitiers
+          - de: Ein Herzog wird abgesetzt
+            en: A duke is deposed
         explanation:
-          de: Karl hatte verschiedene Gegner und verschiedene Gründe.
-          en: Charlemagne had different opponents and different reasons.
+          de: "Karl hatte verschiedene Gegner, und er hatte verschiedene Gründe für seine Kriege."
+          en: "Charlemagne had different opponents, and he had different reasons for his wars."
       - id: karl-quelle
         type: multiple-choice
         text:
@@ -382,19 +430,19 @@ blocks:
           en: "What does Alcuin's letter show? Choose all statements that are true."
         options:
           - text:
-              de: Schon zu Karls Zeit hielten manche Zeitgenossen Zwangstaufen für falsch.
-              en: "Even in Charlemagne's time some contemporaries thought forced baptisms were wrong."
-            correct: true
-            info:
-              de: "Ja, der Brief ist ein Beleg dafür."
-              en: "Yes, the letter is evidence of this."
-          - text:
-              de: Alle Franken waren mit Karls Mission einverstanden.
-              en: "All Franks agreed with Charlemagne's mission."
+              de: "Alkuin fand, die Sachsen sollten gar nicht erst Christen werden."
+              en: "Alcuin thought the Saxons should not become Christians at all."
             correct: false
             info:
-              de: Der Brief zeigt das Gegenteil.
-              en: The letter shows the opposite.
+              de: "Alkuin wollte, dass sie glauben, aber ohne Zwang."
+              en: "Alcuin wanted them to believe, but without force."
+          - text:
+              de: "Schon zu Karls Zeit hielten manche Menschen Zwangstaufen für falsch."
+              en: "Even in Charlemagne's time some people thought forced baptisms were wrong."
+            correct: true
+            info:
+              de: "Ja, der Brief belegt das."
+              en: "Yes, the letter is evidence of this."
           - text:
               de: "Der Brief stammt von einem Mann, der Karl nahestand."
               en: The letter comes from a man close to Charlemagne.
@@ -403,8 +451,8 @@ blocks:
               de: "Ja, Alkuin kannte Karl gut und gehörte zu seinen Beratern."
               en: "Yes, Alcuin knew Charlemagne well and was one of his advisers."
         explanation:
-          de: "Quellen zeigen, dass es verschiedene Sichten gab."
-          en: Sources show that there were different views.
+          de: "Die Quelle zeigt: Schon damals gab es verschiedene Meinungen über Karls Vorgehen."
+          en: "The source shows: even then there were different opinions about what Charlemagne did."
       - id: karl-dazu
         type: number
         text:
@@ -516,5 +564,5 @@ blocks:
         answer: 5
         tolerance: 0
         explanation:
-          de: "Neu sind Sachsen, Bayern, Italien, die Awarenmark und die Spanische Mark. Das sind fünf Gebiete. Der Vergleich zweier Stände zeigt, was neu ist."
-          en: "New are Saxony, Bavaria, Italy, the Avar March and the Spanish March. That is five areas. Comparing two stages shows what is new."
+          de: "Neu sind Sachsen, Bayern, Italien, die Awarenmark und die Spanische Mark. Das sind fünf Gebiete. Der Vergleich zweier Karten zeigt, was neu ist."
+          en: "New are Saxony, Bavaria, Italy, the Avar March and the Spanish March. That is five areas. Comparing two maps shows what is new."

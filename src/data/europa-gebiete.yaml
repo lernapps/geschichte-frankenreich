@@ -145,34 +145,34 @@
   y: 220.4
 - id: "bayern768"
   name: { "de": "Bayern", "en": "Bavaria" }
-  kuerzel: "Y"
+  kuerzel: "B"
   muster: 3
   pfad: "M427.3 324.8L452.8 310.3L486.1 330.6L488.0 382.8L454.7 382.8L419.4 388.6L417.5 362.5Z"
   x: 456.7
   y: 336.4
 - id: "langobarden"
-  name: { "de": "Langobarden", "en": "Lombards" }
+  name: { "de": "Langobardenreich", "en": "Lombard kingdom" }
   kuerzel: "L"
   muster: 2
   pfad: "M352.8 458.2L356.7 406.0L395.9 391.5L454.7 382.8L488.0 388.6L484.1 420.5L462.6 437.9L454.7 461.1L439.0 487.2L433.2 510.4L411.6 498.8L382.2 475.6Z"
   x: 427.3
   y: 423.4
 - id: "papst"
-  name: { "de": "Kirchenstaat (Papst)", "en": "Papal territory" }
-  kuerzel: "K"
+  name: { "de": "Gebiet des Papstes", "en": "Territory of the pope" }
+  kuerzel: "P"
   muster: 5
   pfad: "M427.3 504.6L462.6 455.3L478.2 464.0L486.1 507.5L478.2 545.2L443.0 533.6Z"
   x: 460.6
   y: 516.2
 - id: "byzanz800"
-  name: { "de": "Byzanz", "en": "Byzantium" }
-  kuerzel: "By"
+  name: { "de": "Oströmisches Reich (Byzanz)", "en": "Eastern Roman Empire (Byzantium)" }
+  kuerzel: "Or"
   muster: 6
   pfad: "M595.8 507.5L656.6 443.7L797.7 426.3L797.7 493.0L999.6 493.0L999.6 725.0L595.8 725.0L588.0 580.0Z"
   x: 725.2
   y: 568.4
 - id: "italien774"
-  name: { "de": "Reich der Langobarden (fränkisch seit 774)", "en": "Lombard kingdom (Frankish since 774)" }
+  name: { "de": "Italien (fränkisch seit 774)", "en": "Italy (Frankish since 774)" }
   kuerzel: "I"
   muster: 1
   pfad: "M352.8 458.2L356.7 406.0L395.9 391.5L454.7 382.8L488.0 388.6L484.1 420.5L462.6 437.9L454.7 461.1L439.0 487.2L433.2 510.4L411.6 498.8L382.2 475.6Z"
@@ -187,21 +187,21 @@
   y: 220.4
 - id: "bayern-fr"
   name: { "de": "Bayern (fränkisch seit 788)", "en": "Bavaria (Frankish since 788)" }
-  kuerzel: "Y"
+  kuerzel: "B"
   muster: 1
   pfad: "M427.3 324.8L452.8 310.3L486.1 330.6L488.0 382.8L454.7 382.8L419.4 388.6L417.5 362.5Z"
   x: 456.7
   y: 336.4
 - id: "awarenmark"
   name: { "de": "Awarenmark", "en": "Avar March" }
-  kuerzel: "Aw"
+  kuerzel: "A"
   muster: 1
   pfad: "M488.0 382.8L486.1 330.6L548.8 330.6L556.6 388.6L521.4 406.0Z"
   x: 521.4
   y: 371.2
 - id: "spanische-mark"
   name: { "de": "Spanische Mark", "en": "Spanish March" }
-  kuerzel: "Sm"
+  kuerzel: "M"
   muster: 1
   pfad: "M180.3 484.3L250.9 504.6L280.3 510.4L278.3 545.2L233.2 553.9L207.8 533.6Z"
   x: 243.0

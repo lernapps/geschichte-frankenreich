@@ -2,82 +2,95 @@ title:
   de: Vom Königreich zum Großreich
   en: From kingdom to large empire
 description:
-  de: "Wie aus Chlodwigs Königreich unter den Karolingern ein Großreich wurde und wie dabei römische, christliche und germanische Traditionen zusammenkamen."
-  en: "How the Carolingians turned Clovis's kingdom into a large empire and how Roman, Christian and Germanic traditions came together."
+  de: "Wie aus Chlodwigs Königreich unter den Karolingern ein Großreich wurde und wie dabei römische, christliche und germanische Wurzeln zusammenkamen."
+  en: "How the Carolingians turned Clovis's kingdom into a large empire and how Roman, Christian and Germanic roots came together."
 competencies:
   - frankenreich
+scope:
+  de: |
+    Das Frankenreich hatte drei Wurzeln: römische (Latein in Kirche und Verwaltung, Bischofssitze in römischen Städten, römisches Recht für Römer), christliche (Taufe des Königs, Bischöfe als Berater, Klöster und Mission) und germanische (König als Heerführer, Gefolgsleute, eigenes Recht wie das Salische Gesetz, auf Latein geschrieben). Nach Chlodwig teilten die Könige das Reich oft unter ihren Söhnen, sie wurden schwächer, und die Hausmeier, ihre obersten Beamten, regierten. Der Hausmeier Karl Martell besiegte 732 bei Tours und Poitiers ein Heer der Araber. Um 750 war sein Sohn Pippin Hausmeier und regierte, König war aber ein Merowinger. Pippin wollte den Titel. Weil die Merowinger als rechtmäßige Könige galten, brauchte er eine gute Begründung und bat den Papst um Zustimmung. Der Papst wurde von den Langobarden bedroht und suchte einen starken Beschützer; Bonifatius hatte die fränkische Kirche eng an Rom gebunden. 751 wurde Pippin mit Zustimmung des Papstes König, später bekam er auch dessen Segen und schützte ihn. Die neue Königsfamilie heißt Karolinger. Die Reichsannalen berichten die Antwort des Papstes erst in einer nach 800 überarbeiteten Fassung, die zeigen soll, dass Pippin zu Recht König wurde. Urteil zur Leitfrage des Kapitels: Vom Römischen Reich blieb viel, etwa Latein, Städte, Bischöfe und Wissen über Verwaltung. Die Franken führten dieses Erbe weiter und verbanden es mit germanischem Recht und katholischem Glauben, ohne das Reich wieder aufzubauen.
+  en: |
+    The Frankish kingdom had three roots: Roman (Latin in church and administration, bishops' seats in Roman towns, Roman law for Romans), Christian (the king's baptism, bishops as advisers, monasteries and mission) and Germanic (the king as war leader, followers, their own law such as the Salic Law, written in Latin). After Clovis the kings often divided the kingdom among their sons, they grew weaker, and the mayors of the palace, their highest officials, governed. In 732 the mayor Charles Martel defeated an Arab army near Tours and Poitiers. Around 750 his son Pippin was mayor of the palace and ruled, but the king was a Merovingian. Pippin wanted the title. Because the Merovingians counted as the rightful kings, he needed a good reason and asked the pope for his approval. The pope was threatened by the Lombards and was looking for a strong protector; Boniface had tied the Frankish church closely to Rome. In 751 Pippin became king with the pope's approval, later he also received his blessing and protected him. The new royal family is called the Carolingians. The Royal Frankish Annals report the pope's answer only in a version revised after 800, meant to show that Pippin became king rightfully. Judgement on the chapter's key question: much of the Roman Empire remained, such as Latin, towns, bishops and knowledge of administration. The Franks carried this heritage on and joined it with Germanic law and the Catholic faith, without rebuilding the empire.
 blocks:
   - type: section
     id: einstieg
     title:
-      de: Drei Traditionen
-      en: Three traditions
+      de: Drei Wurzeln
+      en: Three roots
     blocks:
       - type: text
         text:
           de: |
-            Nach dieser Seite kannst du beschreiben, wie das Frankenreich zu einem Großreich wurde und welche drei Traditionen es verband. Die Franken kamen aus einer germanischen Welt, sie übernahmen römische Einrichtungen in Gallien und wurden Christen. Das Frankenreich verband alles drei.
+            Nach dieser Seite kannst du beschreiben, wie das Frankenreich zu einem Großreich wurde. Du kannst auch erklären, welche drei **Wurzeln** es hatte. Damit ist gemeint, woher die Franken ihre Bräuche, ihr Recht und ihren Glauben hatten.
+
+            Die Franken stammten aus der germanischen Welt. In Gallien, ungefähr dem heutigen Frankreich und Belgien, übernahmen sie vieles von den Römern, weil es sich bewährt hatte. Außerdem wurden sie Christen.
+
+            Was kam im Frankenreich woher? Für jede der drei Wurzeln nennt die Tabelle Beispiele.
           en: |
-            After this page you can describe how the Frankish kingdom became a large empire and which three traditions it combined. The Franks came from a Germanic world, took over Roman institutions in Gaul and became Christians. The Frankish kingdom combined all three.
+            After this page you can describe how the Frankish kingdom became a large empire. You can also explain which three **roots** it had. This means where the Franks got their customs, their law and their faith from.
+
+            The Franks came from the Germanic world. In Gaul, roughly today's France and Belgium, they took over many things from the Romans because these worked well. They also became Christians.
+
+            What in the Frankish kingdom came from where? The table gives examples for each of the three roots.
       - type: table
         caption:
-          de: Drei Traditionen im Frankenreich
-          en: Three traditions in the Frankish kingdom
+          de: Drei Wurzeln des Frankenreichs
+          en: Three roots of the Frankish kingdom
         header:
-          - de: Tradition
-            en: Tradition
+          - de: Wurzel
+            en: Root
           - de: Beispiel im Frankenreich
             en: Example in the Frankish kingdom
         rowHeaders: true
         rows:
           - - de: Römisch
               en: Roman
-            - de: Latein als Sprache von Kirche und Verwaltung; Bischofssitze in römischen Städten; römisches Recht für die römische Bevölkerung
-              en: "Latin as the language of Church and administration; bishops' seats in Roman towns; Roman law for the Roman population"
+            - de: Latein als Sprache von Kirche und Verwaltung; Bischofssitze (Orte, von denen aus ein Bischof die Kirche leitet) in römischen Städten; römisches Recht für die römische Bevölkerung
+              en: "Latin as the language of Church and administration; bishops' seats (places from which a bishop leads the Church) in Roman towns; Roman law for the Roman population"
           - - de: Christlich
               en: Christian
-            - de: "Taufe des Königs, Bischöfe als Berater, Klöster und Mission"
-              en: "baptism of the king, bishops as advisers, monasteries and mission"
+            - de: "Taufe des Königs; Bischöfe als Berater; Klöster (Häuser für Mönche oder Nonnen) und Mission (Menschen für den Glauben gewinnen)"
+              en: "baptism of the king; bishops as advisers; monasteries (houses for monks or nuns) and mission (winning people for the faith)"
           - - de: Germanisch
               en: Germanic
-            - de: "Der König als Heerführer, Gefolgsleute, Stammesrecht wie das Salische Gesetz"
-              en: "the king as war leader, followers, tribal law such as the Salic Law"
+            - de: "Der König als Heerführer; Gefolgsleute, also Männer, die ihm folgen und für ihn kämpfen; eigenes Recht des Stammes wie das Salische Gesetz"
+              en: "the king as war leader; followers, that is, men who serve him and fight for him; the tribe's own law, such as the Salic Law"
       - type: text
         text:
           de: |
-            Die Franken waren also keine Römer und keine einfachen Germanen mehr. Sie waren etwas Neues.
+            Weil die Franken alle drei Wurzeln verbanden, waren sie keine Römer, aber auch nicht mehr dasselbe wie andere Germanen. Sie waren etwas Neues.
           en: |
-            So the Franks were no longer Romans and no longer simple Germanic peoples. They were something new.
+            Because the Franks combined all three roots, they were not Romans, but they were no longer the same as other Germanic peoples either. They were something new.
       - id: gross-wurzeln
         type: single-choice
         text:
-          de: "Das Salische Gesetz hielt fest, wie die Franken Streit regelten. Zu welcher Tradition gehört es?"
-          en: The Salic Law recorded how the Franks settled disputes. Which tradition does it belong to?
+          de: "Die Franken hielten im Salischen Gesetz auf Latein fest, wie sie Streit nach ihrem eigenen Recht regelten. Aus welcher Wurzel stammt dieses Recht?"
+          en: "In the Salic Law the Franks wrote down, in Latin, how they settled disputes by their own law. Which root does this law come from?"
         options:
           - text:
-              de: Zur römischen Tradition
-              en: The Roman tradition
+              de: Aus der römischen Wurzel
+              en: The Roman root
             correct: false
             info:
-              de: "Es ist auf Latein geschrieben, enthält aber fränkisches Recht."
-              en: "It is written in Latin, but it contains Frankish law."
+              de: "Die Sprache ist römisch, das Recht darin aber ist das der Franken."
+              en: "The language is Roman, but the law in it is that of the Franks."
           - text:
-              de: Zur germanischen Tradition
-              en: The Germanic tradition
+              de: Aus der germanischen Wurzel
+              en: The Germanic root
             correct: true
             info:
-              de: "Es hielt das Stammesrecht der Franken fest, aufgeschrieben auf Latein."
-              en: "It recorded the tribal law of the Franks, written down in Latin."
+              de: "Ja. Es ist das eigene Recht der Franken, aufgeschrieben auf Latein."
+              en: "Yes. It is the Franks' own law, written down in Latin."
           - text:
-              de: Zur christlichen Tradition
-              en: The Christian tradition
+              de: Aus der christlichen Wurzel
+              en: The Christian root
             correct: false
             info:
-              de: "Es regelt Buße und Streit, nicht den Glauben."
+              de: "Es regelt Streit und Entschädigungen, nicht den Glauben."
               en: "It regulates compensation and disputes, not faith."
         explanation:
-          de: "Das Beispiel zeigt die Mischung: germanisches Recht in lateinischer Schrift."
-          en: "The example shows the mixture: Germanic law in Latin writing."
+          de: "Das Beispiel zeigt die Mischung: germanisches Recht, aufgeschrieben in der Sprache der Römer."
+          en: "The example shows the mixture: Germanic law, written in the language of the Romans."
   - type: section
     id: erklaerung
     title:
@@ -87,13 +100,25 @@ blocks:
       - type: text
         text:
           de: |
-            Nach Chlodwig teilten seine Nachfolger das Reich oft unter den Söhnen. Streit gab es viel. Mit der Zeit regierten in den Teilreichen nicht mehr die Könige, sondern ihre obersten Beamten, die **Hausmeier**. Einer von ihnen, Karl Martell, besiegte 732 ein Heer der Araber aus Spanien bei Tours und Poitiers. Sein Sohn Pippin wollte selbst König sein.
+            **Die Könige verlieren Macht.** Nach Chlodwig teilten die Könige das Reich oft unter ihren Söhnen auf. Deshalb gab es viel Streit, und die Könige wurden nach und nach schwächer. Regiert haben in den einzelnen Teilen schließlich ihre obersten Beamten, die **Hausmeier**.
 
-            751 ließ sich Pippin zum König erheben, mit Zustimmung des Papstes. Der Papst brauchte Schutz vor den Langobarden in Italien. Der Heilige **Bonifatius** hatte als Missionar und Bischof die Kirche im Frankenreich gestärkt und eng an Rom gebunden. Pippin schützte den Papst und bekam dessen Segen. Die neue Königsfamilie heißt **Karolinger**, nach Karl Martell und später Karl dem Großen.
+            **Eine neue Familie steigt auf.** Einer dieser Hausmeier war Karl Martell. 732 besiegte er bei Tours und Poitiers ein Heer der Araber, das aus Spanien kam. Der Sieg brachte seiner Familie viel Ansehen.
+
+            **Pippin will König werden.** Karl Martells Sohn Pippin war ebenfalls Hausmeier. Er regierte, aber König war ein Merowinger. Pippin wollte den Titel zu seiner Macht. Weil die Merowinger als die rechtmäßigen Könige galten, brauchte er eine gute Begründung. Er bat deshalb um die Zustimmung des **Papstes**, des Bischofs von Rom und obersten Geistlichen der Kirche im Westen.
+
+            **Der Papst braucht Hilfe.** Der Papst wurde von den **Langobarden** bedroht, einem germanischen Volk, das in Italien herrschte. Er suchte einen starken Beschützer. An die Franken zu denken, lag nahe: Der Missionar und Bischof **Bonifatius** hatte die Kirche im Frankenreich gestärkt und eng an Rom gebunden.
+
+            **Beide gewinnen.** 751 ließ sich Pippin mit Zustimmung des Papstes zum König machen. Später bekam er auch den Segen des Papstes und schützte ihn vor den Langobarden. Die neue Königsfamilie heißt **Karolinger**, nach Karl Martell und Karl dem Großen, Pippins Sohn.
           en: |
-            After Clovis, his successors often divided the kingdom among their sons. There was a lot of quarrelling. In time the kings no longer ruled in the divided kingdoms. Their chief officials, the **mayors of the palace**, did. One of them, Charles Martel, defeated an Arab army from Spain at Tours and Poitiers in 732. His son Pippin wanted to be king himself.
+            **The kings lose power.** After Clovis, the kings often divided the kingdom among their sons. That led to much quarrelling, and little by little the kings grew weaker. In the end their chief officials, the **mayors of the palace**, ruled the divided kingdoms.
 
-            In 751 Pippin had himself raised to be king, with the pope's agreement. The pope needed protection from the Lombards in Italy. Saint **Boniface**, as missionary and bishop, had strengthened the Church in the Frankish kingdom and tied it closely to Rome. Pippin protected the pope and got his blessing. The new royal family is called the **Carolingians**, after Charles Martel and later Charlemagne.
+            **A new family rises.** One of these mayors was Charles Martel. In 732, at Tours and Poitiers, he defeated an Arab army that had come from Spain. The victory won his family great respect.
+
+            **Pippin wants to be king.** Charles Martel's son Pippin was mayor of the palace too. He ruled, but the king was a Merovingian. Pippin wanted the title to go with his power. Because the Merovingians were seen as the rightful kings, he needed a good justification. So he asked for the agreement of the **pope**, the bishop of Rome and head of the Church in the west.
+
+            **The pope needs help.** The pope was threatened by the **Lombards**, a Germanic people who ruled in Italy. He was looking for a strong protector. The Franks were an obvious choice: the missionary and bishop **Boniface** had strengthened the Church in the Frankish kingdom and tied it closely to Rome.
+
+            **Both sides gain.** In 751 Pippin had himself raised to be king, with the pope's agreement. Later he also received the pope's blessing and protected him from the Lombards. The new royal family is called the **Carolingians**, after Charles Martel and Charlemagne, Pippin's son.
       - type: definition
         term:
           de: Hausmeier
@@ -108,6 +133,16 @@ blocks:
         explanation:
           de: "Die Königsfamilie der Franken nach den Merowingern, von Pippin bis ins 10. Jahrhundert."
           en: "The royal family of the Franks after the Merovingians, from Pippin into the 10th century."
+      - type: text
+        text:
+          de: |
+            Was soll der Papst geantwortet haben? Davon erzählen die **Reichsannalen**. Annalen sind Berichte, die Jahr für Jahr aufschreiben, was geschah.
+
+            Die Frage an den Papst lautete: Ist es gut, wenn Könige keine Macht haben? Die Antwort war sinngemäß: Wer die Macht hat, soll auch König heißen. In der Quelle steht dafür „den König zu nennen“, also: ihn König nennen.
+          en: |
+            What is the pope said to have answered? The **Royal Frankish Annals** tell of it. Annals are reports that record year by year what happened.
+
+            The question to the pope was: is it good for kings to have no power? The answer was, in short: whoever holds the power should also be called king.
       - type: quote
         text:
           de: "Der Papst ließ Pippin sagen, es sei besser, den König zu nennen, der die Macht habe, als den, der ohne königliche Macht bleibe."
@@ -126,6 +161,12 @@ blocks:
           de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
           en: "own translation from the Latin, by sense and shortened"
         licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wer erzählt das, wann und warum? Diese Fragen beantwortet das Quellenkärtchen. Die letzte Zeile fragt, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gedacht) oder eine **Tradition** (absichtlich für spätere Leser geschrieben).
+          en: |
+            Who tells this, when and why? The source card answers these questions. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose to pass something on to later readers).
       - type: table
         caption:
           de: Quellenkärtchen zu den Reichsannalen
@@ -139,8 +180,8 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: "Ein Eintrag über die Anfrage beim Papst, ob Pippin König werden darf"
-              en: An entry on the request to the pope whether Pippin may become king
+            - de: "Ein Eintrag darüber, wie man den Papst fragte, ob Pippin König werden soll"
+              en: "An entry about how the pope was asked whether Pippin should become king"
           - - de: Wer?
               en: Who?
             - de: Ein unbekannter Geistlicher am Hof der Karolinger
@@ -155,12 +196,12 @@ blocks:
               en: For the court and the clergy of the kingdom
           - - de: Warum?
               en: Why?
-            - de: "Der Text soll zeigen, dass Pippin mit Segen des Papstes König wurde. Er rechtfertigt die Karolinger."
-              en: "The text is meant to show that Pippin became king with the pope's blessing. It justifies the Carolingians."
+            - de: "Der Text soll zeigen, dass Pippin zu Recht König wurde, weil der Papst zustimmte. So rechtfertigt er die Karolinger."
+              en: "The text is meant to show that Pippin became king rightly, because the pope agreed. In this way it justifies the Carolingians."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich geschrieben, später und aus der Sicht der Sieger"
-              en: "Intentional: written on purpose, later and from the point of view of the winners"
+              en: "Intentional (written to pass something on): later and from the point of view of the winners"
   - type: section
     id: uebung
     title:
@@ -170,12 +211,12 @@ blocks:
       - id: gross-wurzeln-zuordnen
         type: matching
         text:
-          de: "Ordne jedes Beispiel der Tradition zu, aus der es kommt."
-          en: Match each example to the tradition it comes from.
+          de: "Ordne jedes Beispiel der Wurzel zu, aus der es kommt."
+          en: Match each example to the root it comes from.
         pairs:
           - left:
-              de: Bischofssitz in einer römischen Stadt
-              en: "A bishop's seat in a Roman town"
+              de: Latein als Sprache der Verwaltung
+              en: Latin as the language of administration
             right:
               de: römisch
               en: Roman
@@ -192,8 +233,8 @@ blocks:
               de: germanisch
               en: Germanic
         explanation:
-          de: "Städte und Latein stammen aus dem Römischen Reich, Mission aus dem Christentum, der Heerkönig aus der germanischen Welt."
-          en: "Towns and Latin come from the Roman Empire, mission from Christianity, the war-king from the Germanic world."
+          de: "Latein kommt aus dem Römischen Reich und die Mission aus dem Christentum. Dass der König selbst das Heer führt, stammt aus der germanischen Welt."
+          en: "Latin comes from the Roman Empire and mission from Christianity. The king leading the army himself comes from the Germanic world."
       - id: gross-reihenfolge
         type: ordering
         text:
@@ -207,13 +248,13 @@ blocks:
           - de: Pippin wird König mit Zustimmung des Papstes
             en: "Pippin becomes king with the pope's agreement"
         explanation:
-          de: "Erst Chlodwig (481), dann die Zeit der Hausmeier, dann Pippin (751)."
-          en: "First Clovis (481), then the time of the mayors, then Pippin (751)."
+          de: "Zuerst herrschte Chlodwig (ab 481). Später wurden die Könige schwach, und die Hausmeier regierten. 751 wurde der Hausmeier Pippin selbst König."
+          en: "First Clovis ruled (from 481). Later the kings grew weak and the mayors of the palace governed. In 751 the mayor Pippin became king himself."
       - id: gross-pippin
         type: single-choice
         text:
-          de: Pippin hatte die Macht schon. Warum holte er trotzdem die Zustimmung des Papstes?
-          en: "Pippin already held the power. Why did he still ask for the pope's agreement?"
+          de: "Pippin regierte schon als Hausmeier. Warum holte er trotzdem die Zustimmung des Papstes, als er König werden wollte?"
+          en: "Pippin was already ruling as mayor of the palace. Why did he still ask for the pope's agreement when he wanted to be king?"
         options:
           - text:
               de: Der Papst verwaltete damals das Frankenreich für die Könige.
@@ -227,8 +268,8 @@ blocks:
               en: It was meant to justify his claim to the royal title before the Franks.
             correct: true
             info:
-              de: "Ja, die Zustimmung des Papstes machte aus Macht ein anerkanntes Königtum."
-              en: "Yes, the pope's agreement turned power into an accepted kingship."
+              de: "Ja. Weil der Papst zustimmte, konnten die Franken Pippin leichter als König anerkennen."
+              en: "Yes. Because the pope agreed, the Franks could accept Pippin as king more easily."
           - text:
               de: Der Papst sollte ihm ein Heer gegen die Merowinger stellen.
               en: The pope was to give him an army against the Merovingians.
@@ -241,59 +282,63 @@ blocks:
               en: Only the pope was allowed to depose kings in Gaul at that time.
             correct: false
             info:
-              de: Dieses Recht hatte der Papst nicht. Es war ein Mittel der Rechtfertigung.
-              en: The pope had no such right. It was a means of justification.
+              de: "Ein solches Recht hatte der Papst nicht. Seine Zustimmung sollte Pippins Schritt rechtfertigen."
+              en: "The pope had no such right. His agreement was meant to justify Pippin's step."
         explanation:
-          de: "Wer eine Herrschaft neu begründet, braucht Zustimmung, die andere überzeugt."
-          en: Whoever founds a new rule needs agreement that convinces others.
+          de: "Wer neu König werden will, muss andere überzeugen, dass er es zu Recht wird. Dabei half Pippin die Zustimmung des Papstes."
+          en: "Whoever wants to become the new king must convince others that it is right. The pope's agreement helped Pippin to do that."
       - id: gross-quelle
         type: single-choice
         text:
-          de: "Die Reichsannalen erzählen, der Papst habe Pippins Königtum gutgeheißen. Warum ist Vorsicht nötig?"
-          en: "The annals tell that the pope approved of Pippin's kingship. Why is care needed?"
+          de: "Die Reichsannalen berichten, der Papst sei dafür gewesen, dass Pippin König wird. Warum muss man bei diesem Bericht vorsichtig sein?"
+          en: "The Royal Frankish Annals report that the pope was in favour of Pippin becoming king. Why must we treat this report with care?"
         options:
+          - text:
+              de: Der Text stammt von Gegnern der Karolinger, die Pippin schaden wollten.
+              en: The text comes from opponents of the Carolingians who wanted to harm Pippin.
+            correct: false
+            info:
+              de: "Nein. Er entstand am Hof der Karolinger und rechtfertigt sie."
+              en: "No. It was written at the court of the Carolingians and justifies them."
+          - text:
+              de: Der Text wurde 749 von einem Boten des Papstes niedergeschrieben.
+              en: The text was written down in 749 by a messenger of the pope.
+            correct: false
+            info:
+              de: "Nein. Der Eintrag gehört zum Jahr 749, diese Fassung entstand aber erst nach 800."
+              en: "No. The entry belongs to the year 749, but this version was not written until after 800."
           - text:
               de: Der Text wurde später von Anhängern der Karolinger überarbeitet.
               en: The text was revised later by supporters of the Carolingians.
             correct: true
             info:
-              de: "Ja: Wer die Sieger sind, schreibt oft die Geschichte."
-              en: "Yes: the winners often write the history."
-          - text:
-              de: Pippin hat den Text selbst geschrieben.
-              en: Pippin wrote the text himself.
-            correct: false
-            info:
-              de: Das ist nicht überliefert. Ein Geistlicher am Hof schrieb ihn.
-              en: That is not recorded. A clergyman at the court wrote it.
-          - text:
-              de: Annalen enthalten grundsätzlich nur erfundene Geschichten.
-              en: Annals contain only invented stories as a rule.
-            correct: false
-            info:
-              de: "Annalen enthalten viel Richtiges, aber sie haben eine Absicht."
-              en: "Annals contain much that is right, but they have an aim."
+              de: "Ja. Die Anhänger der Karolinger wollten zeigen, dass Pippin zu Recht König wurde."
+              en: "Yes. The supporters of the Carolingians wanted to show that Pippin became king rightly."
         explanation:
-          de: "Eine Quelle ist nützlich, wenn man ihre Absicht kennt."
-          en: A source is useful when you know its aim.
+          de: "Auch eine Quelle mit Absicht ist nützlich, wenn man diese Absicht kennt."
+          en: "Even a source with an aim is useful when you know what that aim is."
       - id: gross-jahre
         type: number
         text:
-          de: "Chlodwig wurde 481 König, Pippin 751. Wie viele Jahre lagen zwischen den beiden Königserhebungen?"
-          en: "Clovis became king in 481, Pippin in 751. How many years lay between the two accessions?"
+          de: "Chlodwig wurde 481 König. Wie viele Jahre später wurde der Hausmeier Pippin mit Zustimmung des Papstes König?"
+          en: "Clovis became king in 481. How many years later did Pippin, the mayor of the palace, become king with the pope's agreement?"
         answer: 270
         tolerance: 0
         unit:
           de: Jahre
           en: years
         mistakes:
-          - answer: 1232
+          - answer: 268
             message:
-              de: Du hast addiert. Du sollst 481 von 751 abziehen.
-              en: You added. You have to subtract 481 from 751.
+              de: "Du hast mit dem Jahr gerechnet, zu dem die Annalen die Frage an den Papst berichten. König wurde Pippin erst danach."
+              en: "You used the year under which the annals report the question to the pope. Pippin became king only after that."
+          - answer: 251
+            message:
+              de: "Du hast mit Karl Martells Sieg gerechnet. Gefragt ist, wann Pippin König wurde."
+              en: "You used Charles Martel's victory. The question is when Pippin became king."
         explanation:
-          de: "751 minus 481 sind 270 Jahre. Das Frankenreich bestand lange, als die Karolinger kamen."
-          en: 751 minus 481 is 270 years. The Frankish kingdom had existed a long time when the Carolingians came.
+          de: "Pippin wurde 751 König. 751 minus 481 sind 270 Jahre. Das Frankenreich gab es also schon lange, als die Karolinger Könige wurden."
+          en: "Pippin became king in 751. 751 minus 481 is 270 years. So the Frankish kingdom had existed for a long time when the Carolingians became kings."
   - type: section
     id: urteil
     title:
@@ -305,41 +350,45 @@ blocks:
           de: |
             Die Leitfrage lautete: **Was blieb vom Römischen Reich, als es im Westen zerfiel, und wer führte es weiter?**
 
-            Antwort: Viel blieb. Latein, Städte, Bischöfe und Verwaltungswissen lebten weiter. Die Franken führten es fort und verbanden es mit germanischem Recht und dem katholischen Glauben. Ein Reich wie das römische entstand nicht neu, aber die Franken machten sich zu Erben von Teilen davon.
+            Vom Römischen Reich blieb viel, obwohl der Kaiser im Westen verschwunden war. Latein, Städte, Bischöfe und das Wissen, wie man ein Land verwaltet, gab es weiter.
+
+            Die Franken führten dieses Erbe weiter, weil es ihnen beim Regieren half. Sie verbanden es mit ihrem germanischen Recht und dem katholischen Glauben. Das Römische Reich bauten sie nicht wieder auf, aber sie übernahmen Teile davon.
           en: |
             The key question was: **What was left of the Roman Empire when it fell apart in the west, and who carried it on?**
 
-            Answer: a lot was left. Latin, towns, bishops and knowledge of administration lived on. The Franks carried it on and joined it with Germanic law and the Catholic faith. An empire like the Roman one did not appear again, but the Franks made themselves heirs of parts of it.
+            Much of the Roman Empire was left, although the emperor in the west had gone. Latin, towns, bishops and the knowledge of how to run a country were still there.
+
+            The Franks carried this heritage on because it helped them to rule. They joined it with their Germanic law and the Catholic faith. They did not rebuild the Roman Empire, but they took over parts of it.
       - id: gross-urteil-belege
         type: multiple-choice
         text:
-          de: Welche Belege stützen die Antwort „Vieles blieb erhalten“? Wähle alle.
-          en: Which pieces of evidence support the answer “A lot was kept”? Choose all.
+          de: Jemand sagt über die Zeit nach 476 „Vom Römischen Reich blieb vieles erhalten“. Welche Belege stützen das? Wähle alle.
+          en: Someone says about the time after 476, “Much of the Roman Empire was kept.” Which pieces of evidence support this? Choose all.
         options:
           - text:
               de: Bischöfe saßen weiter in den römischen Städten.
               en: Bishops kept sitting in the Roman towns.
             correct: true
             info:
-              de: "Ja, sie halfen bei der Verwaltung."
-              en: "Yes, they helped with administration."
+              de: "Ja. Die römischen Städte blieben Sitze von Bischöfen."
+              en: "Yes. The Roman towns remained seats of bishops."
           - text:
-              de: Das Weströmische Reich bestand unverändert weiter.
-              en: The Western Roman Empire went on unchanged.
+              de: Ein Kaiser im Westen setzte weiter die Beamten ein.
+              en: An emperor in the west went on appointing the officials.
             correct: false
             info:
-              de: "Nein, der Kaiser im Westen war weg."
-              en: "No, the emperor in the west was gone."
+              de: "Nein, nach 476 gab es im Westen keinen Kaiser mehr."
+              en: "No, after 476 there was no emperor in the west any more."
           - text:
               de: Latein blieb Sprache der Kirche und der Schrift.
               en: Latin stayed the language of the Church and of writing.
             correct: true
             info:
-              de: "Ja, auch Chlodwigs Hof benutzte römische Schreiber."
-              en: "Yes, Clovis's court also used Roman scribes."
+              de: "Ja. Sogar das eigene Recht der Franken wurde auf Latein aufgeschrieben."
+              en: "Yes. Even the Franks' own law was written down in Latin."
         explanation:
-          de: Die Belege zeigen Kontinuität neben dem Bruch.
-          en: The evidence shows continuity next to the break.
+          de: "Die Belege zeigen: Manches ging zu Ende, anderes ging weiter."
+          en: "The evidence shows that some things ended and others carried on."
       - id: gross-urteil-art
         type: single-choice
         text:
@@ -347,26 +396,57 @@ blocks:
           en: Which answer fits the key question best?
         options:
           - text:
-              de: "Das Römische Reich verschwand 476 ganz, die Franken fingen bei null an."
-              en: "The Roman Empire vanished completely in 476, and the Franks started from nothing."
+              de: "Vom Römischen Reich blieb nichts, weil die Franken nur ihre eigenen Bräuche behielten."
+              en: "Nothing of the Roman Empire was left because the Franks kept only their own customs."
             correct: false
             info:
               de: "Dagegen sprechen Latein, Kirche und Städte."
               en: "Latin, Church and towns speak against this."
           - text:
-              de: "Das Römische Reich blieb ganz erhalten, weil die Franken selbst Römer wurden."
-              en: The Roman Empire stayed whole because the Franks became Romans themselves.
+              de: "Das Römische Reich blieb als Ganzes bestehen, weil die Franken in Gallien zu Römern wurden."
+              en: "The Roman Empire lived on as a whole because the Franks in Gaul became Romans."
             correct: false
             info:
               de: Die Franken blieben Franken und mischten Römisches mit Eigenem.
               en: The Franks stayed Franks and mixed Roman things with their own.
           - text:
-              de: "Das Römische Reich blieb in Teilen erhalten: Die Franken führten es fort und mischten Neues dazu."
-              en: "The Roman Empire lived on in parts: the Franks carried it on and mixed in new things."
+              de: "Teile des Römischen Reiches lebten weiter, weil die Franken sie übernahmen und Eigenes dazugaben."
+              en: "Parts of the Roman Empire lived on because the Franks took them over and added things of their own."
             correct: true
             info:
-              de: Das ist eine begründete Antwort mit Belegen.
-              en: That is a reasoned answer with evidence.
+              de: "Ja. Diese Antwort passt zu dem, was Latein, Kirche und Städte zeigen."
+              en: "Yes. This answer fits what Latin, the Church and the towns show."
         explanation:
-          de: Ein Urteil nennt seine Gründe.
-          en: A verdict gives its reasons.
+          de: "Ein gutes Urteil beantwortet die Leitfrage und nennt Gründe, die zu den Belegen passen."
+          en: "A good verdict answers the key question and gives reasons that fit the evidence."
+      - id: gross-lage-750
+        type: open-task
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage von Pippin und vom Papst um 750 war und was die beiden dazu brachte, sich gegenseitig zu helfen."
+          en: "Describe in your own words what the situation of Pippin and of the pope was about 750, and what led the two of them to help each other."
+        points:
+          - text:
+              de: "Pippin regierte als Hausmeier, aber König war ein Merowinger."
+              en: "Pippin ruled as mayor of the palace, but the king was a Merovingian."
+            source: /nach-rom/grossreich/#erklaerung
+          - text:
+              de: "Pippin wollte König werden und brauchte dafür die Zustimmung des Papstes als Rechtfertigung."
+              en: "Pippin wanted to be king and needed the pope's agreement to justify this."
+            source: /nach-rom/grossreich/#erklaerung
+          - text:
+              de: "Der Papst wurde von den Langobarden bedroht und suchte einen Beschützer."
+              en: "The pope was threatened by the Lombards and was looking for a protector."
+            source: /nach-rom/grossreich/#erklaerung
+          - text:
+              de: "Du verbindest Lage und Handeln mit Wörtern wie „weil“ oder „deshalb“."
+              en: "You link situation and action with words such as “because” or “so”."
+            source: /nach-rom/grossreich/#erklaerung
+        solution:
+          de: |
+            Pippin war Hausmeier und regierte das Frankenreich, aber König war noch ein Merowinger. Pippin wollte selbst König sein. Weil die Merowinger als die rechtmäßigen Könige galten, brauchte er eine gute Begründung. Deshalb bat er um die Zustimmung des Papstes.
+
+            Der Papst wurde von den Langobarden bedroht und brauchte Schutz. Die Franken waren stark, und ihre Kirche war eng mit Rom verbunden. Deshalb half der Papst Pippin, König zu werden, und Pippin schützte später den Papst.
+          en: |
+            Pippin was mayor of the palace and ruled the Frankish kingdom, but a Merovingian was still king. Pippin wanted to be king himself. Because the Merovingians were seen as the rightful kings, he needed a good justification. So he asked for the pope's agreement.
+
+            The pope was threatened by the Lombards and needed protection. The Franks were strong, and their Church was closely tied to Rome. So the pope helped Pippin to become king, and Pippin later protected the pope.
