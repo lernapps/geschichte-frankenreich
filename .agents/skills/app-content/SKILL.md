@@ -48,7 +48,18 @@ Falsche Optionen sind typische Fehlvorstellungen, gleich lang, kein Signalwort (
 
 ## Figures
 
-Karte: `KarteAnzeige` mit `src/data/europa-grundkarte.yaml` (Natural Earth 1:50m, 11° W–40° O, 35–60° N), `europa-gebiete.yaml` (grobe Schemata, Grenzen ungefähr), `europa-orte.yaml`; Stände je Zeitpunkt, `muster` 1–6 je Herrschaft; das Gebiet `papst` heißt „Gebiet des Papstes“ / „Territory of the pope“, Kürzel P. Zeitstrahl: `ZeitstrahlAnzeige` am Kapitelanfang; die neue Vorlage (G-01 aus `konzepte/komponenten/G-01/`) zeigt unter dem Balken einen vergrößerten Ausschnitt mit den Ereignissen, Titel über `texte.ausschnitt` („Ausschnitt“ / „Close-up“). Küsten: Natural Earth (gemeinfrei) über world-atlas 2.0.2 (ISC), als Quelle in `src/app.yaml` genannt. Bilder: Karten als eigene SVG in `src/images/` (`karl-karte-reich-768.svg`, `karl-karte-reich-800.svg`, `source: eigene Zeichnung`, `licence: CC0-1.0`, kein Text im SVG). Historische Bilder nur im Original (Urkunde, Münze, Gemälde, Buchmalerei, geliefert in lernapps/geschichte-frankenreich Branch `vorgaben` unter `bilder/`), mit Quellen-URL, Urheber und Lizenz am `figure`; keine gezeichnete historische Person. `alt` und Bildunterschrift in beiden Sprachen. Komponenten sind Kopien aus lernapps/app-templates (`konzepte/geschichte`), Herkunft im Dateikopf.
+Karte: `KarteAnzeige` mit `src/data/europa-grundkarte.yaml` (Natural Earth 1:50m, 11° W–40° O, 35–60° N), `europa-gebiete.yaml` (grobe Schemata, Grenzen ungefähr), `europa-orte.yaml`; Stände je Zeitpunkt, `muster` 1–6 je Herrschaft; das Gebiet `papst` heißt „Gebiet des Papstes“ / „Territory of the pope“, Kürzel P. Zeitstrahl: `ZeitstrahlAnzeige` am Kapitelanfang; die neue Vorlage (G-01 aus `konzepte/komponenten/G-01/`) zeigt unter dem Balken einen vergrößerten Ausschnitt mit den Ereignissen, Titel über `texte.ausschnitt` („Ausschnitt“ / „Close-up“). Küsten: Natural Earth (gemeinfrei) über world-atlas 2.0.2 (ISC), als Quelle in `src/app.yaml` genannt. Bilder: Karten als eigene SVG in `src/images/` (`karl-karte-reich-768.svg`, `karl-karte-reich-800.svg`, `source: eigene Zeichnung`, `licence: CC0-1.0`, kein Text im SVG). Historische Bilder nur im Original (Urkunde, Gemälde, Buchmalerei, geliefert in lernapps/geschichte-frankenreich Branch `vorgaben` unter `bilder/`), mit Quellen-URL, Urheber und Lizenz am `figure`; keine gezeichnete historische Person. Fotos von dreidimensionalen Dingen (Münze) nur mit bekanntem Fotografen und Lizenz; sonst beschreibt der Text das Ding und verlinkt die Quelle (Karls Denar auf `regieren`). `alt` und Bildunterschrift in beiden Sprachen. Komponenten sind Kopien aus lernapps/app-templates (`konzepte/geschichte`), Herkunft im Dateikopf.
+
+## Components
+
+Die erste Seite mit einer Komponente erklärt, was man sieht und was man bedienen kann. Spätere Seiten nennen nur die Aufgabe. Neue Aufgaben setzen nicht voraus, dass man Punkte auf der Karte mit Namen erkennt: Auf schmalen Bildschirmen stehen die Ortsnamen nur unter der Karte.
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| Zeitstrahl (`ZeitstrahlAnzeige`) | `wiederholung` | keine, nur lesen | Zeitstrahl, Epoche, Ausschnitt | „Maßstab: großer Zeitstrahl“, „Ausschnitt“, „Eingetragen:“, „Frühere Zeiten:“ |
+| Karte (`KarteAnzeige`) | `voelkerwanderung` | Knöpfe je Zeitpunkt, Pfeiltasten | Karte, Gebiet, Kürzel, Ort (Punkt), dicker Rand und „neu“ | „Stand der Karte“, „Gebiete:“, „Orte:“, „neu“; Muster 1 = Frankenreich, 6 = Römisches und Oströmisches Reich, 5 = Gebiet des Papstes |
+| Schemakarte (`labelled-figure`) | `karl-reich`, Aufgabe `karl-dazu` | keine, Kürzel mit Liste | Kürzel wie in der Karte | kurze Namen ohne Zusätze, Legende an |
+| Quellenkärtchen (`table`) | `voelkerwanderung` | keine, nur lesen | Quelle, Überrest, Tradition | Spalten „Frage“, „Antwort“; sechs Fragen |
 
 ## Sources
 

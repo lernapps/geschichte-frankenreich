@@ -201,7 +201,7 @@ blocks:
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich geschrieben, später und aus der Sicht der Sieger"
-              en: "Intentional (written to pass something on): later and from the point of view of the winners"
+              en: "Intentional: written on purpose, later and from the point of view of the winners"
   - type: section
     id: uebung
     title:
@@ -257,19 +257,19 @@ blocks:
           en: "Pippin was already ruling as mayor of the palace. Why did he still ask for the pope's agreement when he wanted to be king?"
         options:
           - text:
-              de: Der Papst verwaltete damals das Frankenreich für die Könige.
-              en: The pope was then running the Frankish kingdom for the kings.
-            correct: false
-            info:
-              de: "Das taten die Hausmeier, nicht der Papst."
-              en: "That was done by the mayors of the palace, not by the pope."
-          - text:
               de: Sie sollte seinen Anspruch auf den Königstitel vor den Franken rechtfertigen.
               en: It was meant to justify his claim to the royal title before the Franks.
             correct: true
             info:
               de: "Ja. Weil der Papst zustimmte, konnten die Franken Pippin leichter als König anerkennen."
               en: "Yes. Because the pope agreed, the Franks could accept Pippin as king more easily."
+          - text:
+              de: Der Papst verwaltete damals das Frankenreich für die Könige.
+              en: The pope was then running the Frankish kingdom for the kings.
+            correct: false
+            info:
+              de: "Das taten die Hausmeier, nicht der Papst."
+              en: "That was done by the mayors of the palace, not by the pope."
           - text:
               de: Der Papst sollte ihm ein Heer gegen die Merowinger stellen.
               en: The pope was to give him an army against the Merovingians.

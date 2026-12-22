@@ -50,9 +50,6 @@ blocks:
               gebiete:
                 - salier481
                 - syagrius
-              orte:
-                - tournai
-                - soissons
               satz:
                 de: "481: Chlodwig wird König der Salischen Franken. Südlich davon liegt noch ein Rest des Römischen Reiches. Dort herrscht der Römer Syagrius."
                 en: "481: Clovis becomes king of the Salian Franks. To the south lies a remnant of the Roman Empire, ruled by the Roman Syagrius."
@@ -70,10 +67,7 @@ blocks:
                 - nordgallien
                 - alemannen
               orte:
-                - tournai
-                - soissons
                 - reims
-                - zuelpich
               satz:
                 de: "Um 500: Chlodwig hat Syagrius besiegt (486) und Gebiete der Alemannen am Rhein gewonnen. Nach seiner Taufe in Reims unterstützen ihn die Bischöfe, also die Leiter der Kirche in den Städten."
                 en: "About 500: Clovis has defeated Syagrius (486) and won areas of the Alemanni on the Rhine. After his baptism at Reims, the bishops, the leaders of the Church in the towns, support him."
@@ -94,7 +88,6 @@ blocks:
               orte:
                 - paris
                 - vouille
-                - toulouse
               satz:
                 de: "511: Chlodwig stirbt. 507 hat er die Westgoten bei Vouillé besiegt und Aquitanien gewonnen. Er hat Paris zu seinem Sitz gemacht."
                 en: "511: Clovis dies. In 507 he defeated the Visigoths at Vouillé and won Aquitaine. He has made Paris his seat."
@@ -126,8 +119,8 @@ blocks:
               de: Karte von Nordgallien und dem Rhein mit dem wachsenden Frankenreich.
               en: Map of northern Gaul and the Rhine with the growing Frankish kingdom.
         nojs:
-          de: "Karte in drei Ständen. 481: Reich Chlodwigs um Tournai, südlich davon das römische Restreich des Syagrius. Um 500: Chlodwig hat Nordgallien und Teile Alemanniens gewonnen; Reims, Soissons, Zülpich. 511: dazu Aquitanien; Paris, Vouillé, Toulouse."
-          en: "Map in three stages. 481: kingdom of Clovis around Tournai, south of it the Roman remnant of Syagrius. About 500: Clovis has won northern Gaul and parts of Alemannia; Reims, Soissons, Zülpich. 511: Aquitaine added; Paris, Vouillé, Toulouse."
+          de: "Karte in drei Ständen. 481: Reich Chlodwigs, südlich davon das römische Restreich des Syagrius. Um 500: Chlodwig hat Nordgallien und Teile Alemanniens gewonnen; Ort: Reims. 511: dazu Aquitanien; Paris, Vouillé."
+          en: "Map in three stages. 481: kingdom of Clovis, south of it the Roman remnant of Syagrius. About 500: Clovis has won northern Gaul and parts of Alemannia; place: Reims. 511: Aquitaine added; Paris, Vouillé."
       - id: chlodwig-zuwachs
         type: single-choice
         text:
@@ -135,19 +128,19 @@ blocks:
           en: Which area did Clovis win between about 500 and 511?
         options:
           - text:
-              de: Das Land der Ostgoten
-              en: The land of the Ostrogoths
-            correct: false
-            info:
-              de: "Die Ostgoten herrschten in Italien. Ihr Land gehörte nicht zu Chlodwigs Reich."
-              en: "The Ostrogoths ruled in Italy. Their land was not part of Clovis's kingdom."
-          - text:
               de: Aquitanien im Südwesten
               en: Aquitaine in the south-west
             correct: true
             info:
               de: "Ja, nach dem Sieg über die Westgoten bei Vouillé."
               en: "Yes, after the victory over the Visigoths at Vouillé."
+          - text:
+              de: Das Land der Ostgoten
+              en: The land of the Ostrogoths
+            correct: false
+            info:
+              de: "Die Ostgoten herrschten in Italien. Ihr Land gehörte nicht zu Chlodwigs Reich."
+              en: "The Ostrogoths ruled in Italy. Their land was not part of Clovis's kingdom."
           - text:
               de: Burgund im Südosten
               en: Burgundy in the south-east
@@ -268,7 +261,7 @@ blocks:
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich geschrieben, lange nach den Ereignissen"
-              en: "Intentional (written to pass something on): long after the events"
+              en: "Intentional: written on purpose, long after the events"
   - type: section
     id: quelle
     title:
@@ -280,9 +273,13 @@ blocks:
           de: |
             Gregor erzählt: Im Kampf gegen die Alemannen, ein anderes germanisches Volk, drohte Chlodwig zu verlieren. In dieser Not betete er zu Jesus Christus, von dem ihm seine Frau Chrodechild erzählt hatte. Er siegte und ließ sich danach taufen.
 
+            Dass Gott Chlodwig den Sieg gab, ist Gregors **Deutung**: So erklärt er, was geschah.
+
             Gregor erzählt das mit einer Absicht: Die Geschichte soll zeigen, dass der christliche Gott stärker ist als die alten Götter. Außerdem war Gregor Bischof und schrieb fast 90 Jahre nach der Taufe. Ob Chlodwig wirklich so gebetet hat, wissen wir deshalb nicht. Sicher ist: Chlodwig wurde katholisch, und das war politisch klug.
           en: |
             Gregory tells the story: in the battle against the Alemanni, another Germanic people, Clovis was about to lose. In this danger he prayed to Jesus Christ, of whom his wife Chrodechild had told him. He won and had himself baptised afterwards.
+
+            That God gave Clovis the victory is Gregory's **interpretation**: this is how he explains what happened.
 
             Gregory tells this with a purpose: the story is meant to show that the Christian God is stronger than the old gods. Gregory was also a bishop and wrote almost 90 years after the baptism. So we do not know whether Clovis really prayed like this. This much is certain: Clovis became Catholic, and it was a clever political move.
   - type: section

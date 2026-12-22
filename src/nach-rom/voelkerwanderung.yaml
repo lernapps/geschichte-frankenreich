@@ -25,13 +25,29 @@ blocks:
 
             Nach dieser Seite kannst du erklären, wie die Völkerwanderung zum Ende des **Weströmischen Reiches** beitrug. So heißt der westliche Teil des Römischen Reiches, der einen eigenen Kaiser hatte. Du kannst auch begründen, warum man den Beginn des Mittelalters nicht an einem Jahr festmachen kann.
 
-            Wer herrschte um 375, um 450 und um 500 in Europa? Darauf antwortet die Karte. Schalte zwischen den drei Zeiten um. Achte darauf, wo das Römische Reich bleibt und welche neuen Reiche entstehen.
+            Wer herrschte um 375, um 450 und um 500 in Europa? Darauf antwortet die Karte.
+
+            **So liest du die Karte.** Über der Karte stehen drei Knöpfe: „Um 375“, „Um 450“ und „Um 500“. Tippe auf einen Knopf, dann zeigt die Karte diese Zeit. Mit der Tastatur wechselst du mit den Pfeiltasten.
+
+            Jede gemusterte Fläche ist ein Gebiet. Die Grenzen sind nur ungefähr. Die Namen stehen in der Karte und in der Liste darunter. Auf kleinen Bildschirmen stehen in der Karte nur Kürzel, also ein oder zwei Buchstaben. Farbe und Muster helfen dir beim Unterscheiden. Welches Gebiet gemeint ist, sagt der Name. Punkte sind Städte. Ihre Namen stehen unter der Karte, auf großen Bildschirmen auch neben dem Punkt.
+
+            Ein dicker Rand und das Wort „neu“ zeigen, was es unter diesem Namen beim Knopf davor noch nicht gab. Unter der Karte fasst ein Satz die Zeit zusammen.
+
+            **Deine Aufgabe:** Wo bleibt das Römische Reich, und welche neuen Reiche entstehen?
           en: |
             Many groups looked for new homes inside the Roman Empire and founded kingdoms of their own. Most of them were **Germanic peoples**, that is, people from the tribes north of the Roman frontier. This time is called the **Migration Period**.
 
             After this page you can explain how the Migration Period helped to end the **Western Roman Empire**. That is the name for the western part of the Roman Empire, which had its own emperor. You can also give reasons why the start of the Middle Ages cannot be pinned to one year.
 
-            Who ruled in Europe about 375, about 450 and about 500? The map answers this. Switch between the three times. Watch where the Roman Empire stays and which new kingdoms appear.
+            Who ruled in Europe about 375, about 450 and about 500? The map answers this.
+
+            **How to read the map.** Above the map are three buttons: “About 375”, “About 450” and “About 500”. Tap a button and the map shows that time. With a keyboard you switch with the arrow keys.
+
+            Each patterned patch is an area. The borders are only approximate. The names are in the map and in the list below it. On small screens the map shows only letters, one or two for each area. Colour and pattern help you to tell areas apart. The name says which area is meant. Dots are towns. Their names are below the map, on large screens also next to the dot.
+
+            A thick border and the word “new” show what did not exist under this name at the button before. A sentence below the map sums up the time.
+
+            **Your task:** where does the Roman Empire stay, and which new kingdoms appear?
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -72,7 +88,6 @@ blocks:
                 - hunnenreich
               orte:
                 - rom
-                - karthago
               satz:
                 de: "Um 450: Im Westen entstehen Gebiete von Westgoten, Vandalen, Burgundern, Franken und Angelsachsen. Das Weströmische Reich ist kleiner geworden. Im Osten besteht das Reich weiter."
                 en: "About 450: In the west, areas of the Visigoths, Vandals, Burgundians, Franks and Anglo-Saxons appear. The Western Roman Empire has become smaller. In the east the empire goes on."
@@ -118,8 +133,8 @@ blocks:
               de: Europakarte mit Römischem Reich und germanischen Reichen.
               en: Map of Europe with the Roman Empire and Germanic kingdoms.
         nojs:
-          de: "Karte Europas in drei Ständen. Um 375: Römisches Reich von Britannien bis in die heutige Türkei; im Norden Germanen und Goten, im Osten Hunnen. Um 450: Weströmisches Reich kleiner, Reiche der Westgoten, Vandalen, Burgunder, Franken und Angelsachsen, Hunnenreich in Pannonien, Oströmisches Reich. Um 500: kein Kaiser im Westen; Ostgoten in Italien, Westgoten in Spanien, Vandalen in Nordafrika, Burgunder, Franken, Angelsachsen, Oströmisches Reich."
-          en: "Map of Europe in three stages. About 375: Roman Empire from Britain to what is now Turkey; Germanic peoples and Goths in the north, Huns in the east. About 450: smaller Western Roman Empire, kingdoms of the Visigoths, Vandals, Burgundians, Franks and Anglo-Saxons, Hunnic empire in Pannonia, Eastern Roman Empire. About 500: no emperor in the west; Ostrogoths in Italy, Visigoths in Spain, Vandals in North Africa, Burgundians, Franks, Anglo-Saxons, Eastern Roman Empire."
+          de: "Karte Europas in drei Ständen. Um 375: Römisches Reich von Britannien bis in die heutige Türkei; im Norden Germanen und Goten, im Osten Hunnen. Um 450: Weströmisches Reich kleiner, Reiche der Westgoten, Vandalen, Burgunder, Franken und Angelsachsen, Hunnenreich, Oströmisches Reich. Um 500: kein Kaiser im Westen; Ostgoten in Italien, Westgoten in Spanien, Vandalen in Nordafrika, Burgunder, Franken, Angelsachsen, Oströmisches Reich."
+          en: "Map of Europe in three stages. About 375: Roman Empire from Britain to what is now Turkey; Germanic peoples and Goths in the north, Huns in the east. About 450: smaller Western Roman Empire, kingdoms of the Visigoths, Vandals, Burgundians, Franks and Anglo-Saxons, Hunnic Empire, Eastern Roman Empire. About 500: no emperor in the west; Ostrogoths in Italy, Visigoths in Spain, Vandals in North Africa, Burgundians, Franks, Anglo-Saxons, Eastern Roman Empire."
       - id: voelker-karte
         type: single-choice
         text:
@@ -127,19 +142,19 @@ blocks:
           en: What does the map show in the west when you compare “About 375” with “About 500”?
         options:
           - text:
-              de: Die Germanen haben das Reich bis Konstantinopel erobert.
-              en: The Germanic peoples have conquered the empire as far as Constantinople.
-            correct: false
-            info:
-              de: Der Osten bleibt oströmisch.
-              en: The east stays Eastern Roman.
-          - text:
               de: Mehrere germanische Könige herrschen statt eines Kaisers.
               en: Several Germanic kings rule instead of one emperor.
             correct: true
             info:
               de: "Ja: Im Westen wurden aus einem Reich viele."
               en: "Yes: one empire in the west became many kingdoms."
+          - text:
+              de: Die Germanen haben das Reich bis Konstantinopel erobert.
+              en: The Germanic peoples have conquered the empire as far as Constantinople.
+            correct: false
+            info:
+              de: Der Osten bleibt oströmisch.
+              en: The east stays Eastern Roman.
           - text:
               de: Das Römische Reich hat im Westen seine Größe behalten.
               en: The Roman Empire has kept its size in the west.
@@ -273,7 +288,7 @@ blocks:
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: absichtlich geschrieben, später und aus der Sicht des Ostens"
-              en: "Intentional (written to pass something on): later and from the point of view of the east"
+              en: "Intentional: written on purpose, later and from the point of view of the east"
       - type: text
         text:
           de: |
@@ -383,8 +398,8 @@ blocks:
               de: Norden des heutigen Frankreich
               en: "The north of today's France"
         distractors:
-          - de: Pannonien
-            en: Pannonia
+          - de: Das Gebiet um Konstantinopel
+            en: The land around Constantinople
         explanation:
           de: "Die Karte zeigt es: Westgoten im Westen, Vandalen jenseits des Meeres in Nordafrika, Ostgoten in Italien, Angelsachsen auf der Insel und Franken im Norden des heutigen Frankreich."
           en: "The map shows it: Visigoths in the west, Vandals across the sea in North Africa, Ostrogoths in Italy, Anglo-Saxons on the island and Franks in the north of today's France."

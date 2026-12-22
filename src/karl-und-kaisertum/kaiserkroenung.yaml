@@ -31,7 +31,7 @@ blocks:
 
             **Karl als Beschützer.** Karl war der mächtigste König im Westen, und auch Italien gehörte zu seinem Reich. Ende 800 kam er nach Rom, um zu entscheiden, wer im Streit zwischen dem Papst und seinen Feinden recht hatte.
 
-            Wer hatte damals Macht, und wo? Die Karte zeigt es.
+            Wer hatte damals Macht, und wo? Suche auf der Karte das Gebiet des Papstes und das Oströmische Reich: Wo liegen sie?
           en: |
             After this page you can explain why Charlemagne was crowned emperor in 800 and what this meant for emperor and pope. An **emperor** is the highest ruler over several kingdoms.
 
@@ -43,7 +43,7 @@ blocks:
 
             **Charlemagne as protector.** Charlemagne was the most powerful king in the west, and Italy also belonged to his empire. At the end of 800 he came to Rome to decide who was right in the quarrel between the pope and his enemies.
 
-            Who had power then, and where? The map shows it.
+            Who had power then, and where? Find the territory of the pope and the Eastern Roman Empire on the map: where are they?
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -64,16 +64,17 @@ blocks:
                 - sachsen-fr
                 - bayern-fr
                 - italien774
+                - awarenmark
+                - spanische-mark
                 - papst
                 - byzanz800
               orte:
-                - aachen
                 - paderborn
                 - rom
                 - konstantinopel
               satz:
-                de: "800: Karl herrscht über das Frankenreich mit Italien. Aachen ist eine seiner wichtigen Pfalzen, also Königshöfe. Weitere Mächte sind der Papst in Rom und das Kaiserreich in Konstantinopel."
-                en: "800: Charlemagne rules the Frankish kingdom including Italy. Aachen is one of his important palaces, that is, royal estates. Other powers are the pope in Rome and the empire in Constantinople."
+                de: "800: Karl herrscht über das Frankenreich mit Italien und den Marken, also Grenzgebieten. Weitere Mächte sind der Papst in Rom und das Kaiserreich in Konstantinopel."
+                en: "800: Charlemagne rules the Frankish kingdom including Italy and the marches, that is, border areas. Other powers are the pope in Rome and the empire in Constantinople."
               ausschnitt:
                 west: -6
                 ost: 32
@@ -99,11 +100,11 @@ blocks:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
             karte:
-              de: "Karte mit Aachen, Paderborn, Rom und Konstantinopel."
-              en: "Map with Aachen, Paderborn, Rome and Constantinople."
+              de: "Karte mit Paderborn, Rom und Konstantinopel."
+              en: "Map with Paderborn, Rome and Constantinople."
         nojs:
-          de: "Karte um 800: das Reich Karls mit Italien, das Gebiet des Papstes, Byzanz. Orte: Aachen, Paderborn, Rom, Konstantinopel."
-          en: "Map about 800: Charlemagne's empire with Italy, the territory of the pope, Byzantium. Places: Aachen, Paderborn, Rome, Constantinople."
+          de: "Karte um 800: das Reich Karls mit Italien, das Gebiet des Papstes, Byzanz. Orte: Paderborn, Rom, Konstantinopel."
+          en: "Map about 800: Charlemagne's empire with Italy, the territory of the pope, Byzantium. Places: Paderborn, Rome, Constantinople."
       - id: kaiser-wer
         type: single-choice
         text:
@@ -435,6 +436,13 @@ blocks:
           en: Why could Franks say in 800 that the imperial throne in Constantinople was empty?
         options:
           - text:
+              de: "Dort herrschte eine Frau, und manche Franken erkannten das nicht an."
+              en: "A woman ruled there, and some Franks did not accept that."
+            correct: true
+            info:
+              de: "Ja. So ließ sich sagen, dass Karl einen freien Platz einnahm."
+              en: "Yes. That way people could say that Charlemagne was taking an empty place."
+          - text:
               de: Der Kaiser in Konstantinopel war im Jahr 800 gestorben.
               en: The emperor in Constantinople had died in 800.
             correct: false
@@ -448,13 +456,6 @@ blocks:
             info:
               de: Der Papst hatte dazu keine Macht.
               en: The pope had no power to do so.
-          - text:
-              de: "Dort herrschte eine Frau, und manche Franken erkannten das nicht an."
-              en: "A woman ruled there, and some Franks did not accept that."
-            correct: true
-            info:
-              de: "Ja. So ließ sich sagen, dass Karl einen freien Platz einnahm."
-              en: "Yes. That way people could say that Charlemagne was taking an empty place."
         explanation:
           de: "Wer der rechtmäßige Kaiser war, sahen die Menschen verschieden."
           en: "People had different views on who was the rightful emperor."

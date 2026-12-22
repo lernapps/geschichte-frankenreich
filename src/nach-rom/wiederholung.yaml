@@ -30,6 +30,16 @@ blocks:
             **Key question of this chapter: What was left of the Roman Empire when it fell apart in the west, and who carried it on?**
 
             When does this chapter take place? The timeline answers: at the start of the Middle Ages. The times of Egypt, Greece and Rome come before it. There are separate learning apps about them.
+      - type: text
+        text:
+          de: |
+            **So liest du den Zeitstrahl.** Der obere Balken zeigt die Geschichte in vier Epochen, also großen Zeitabschnitten. Das Zeichen ≈ heißt: Die Urgeschichte war viel länger, als hier Platz ist. Der kurze, dicke Strich darunter zeigt, wann dieses Kapitel spielt.
+
+            Im Kasten „Ausschnitt“ siehst du diese Zeit vergrößert. Die Nummern dort gehören zur Liste darunter. Ganz unten stehen frühere Zeiten. Anklicken kannst du hier nichts, du liest den Zeitstrahl nur.
+          en: |
+            **How to read the timeline.** The top bar shows history in four periods, that is, long stretches of time. The sign ≈ means: prehistory was much longer than there is room for here. The short, thick line below shows when this chapter takes place.
+
+            In the box “Close-up” you see this time enlarged. The numbers there belong to the list below it. At the bottom are earlier times. There is nothing to click here, you only read the timeline.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -59,16 +69,16 @@ blocks:
                 en: End of the Western Roman Empire
               jahr: 476
             - name:
-                de: Taufe Chlodwigs (ungefähr)
-                en: Baptism of Clovis (approximate)
+                de: Taufe des Frankenkönigs Chlodwig (ungefähr)
+                en: Baptism of Clovis, king of the Franks (approximate)
               jahr: 500
           texte:
             ausschnitt:
               de: Ausschnitt
               en: Close-up
             massstab:
-              de: "Maßstab: große Zeitleiste"
-              en: "Scale: long timeline"
+              de: "Maßstab: großer Zeitstrahl"
+              en: "Scale: large timeline"
             kaestchen:
               de: ""
               en: ""
@@ -103,8 +113,8 @@ blocks:
               de: "Eingetragen:"
               en: "Marked:"
             davor:
-              de: "Davor schon eingetragen:"
-              en: "Already marked before:"
+              de: "Frühere Zeiten:"
+              en: "Earlier times:"
         nojs:
           de: "Zeitstrahl mit vier Epochen. Hervorgehoben ist der Abschnitt von 375 bis 751 am Anfang des Mittelalters. Eingetragen sind 476 (Ende des Weströmischen Reiches) und um 500 (Taufe Chlodwigs). Davor: Ägypten, Griechenland und Rom."
           en: "Timeline with four periods. The section from 375 to 751 at the start of the Middle Ages is marked. Marked: 476 (end of the Western Roman Empire) and about 500 (baptism of Clovis). Before it: Egypt, Greece and Rome."
