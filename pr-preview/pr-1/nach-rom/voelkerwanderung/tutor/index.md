@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Das Frankenrei
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,9 +45,11 @@ Wie Völkerwanderung und das Ende des Weströmischen Reiches 476 zusammenhängen
 
 ### Die Karte verändert sich
 
-Nach dieser Seite kannst du erklären, wie die **Völkerwanderung** zum Ende des Weströmischen Reiches beitrug und warum man den Übergang zum Mittelalter nicht an einem Jahr festmachen kann. Die **Völkerwanderung** war die Zeit, in der viele Gruppen, vor allem Germanen, im Römischen Reich neue Wohnorte suchten und eigene Reiche gründeten.
+Im Römischen Reich suchten viele Gruppen neue Wohnorte und gründeten eigene Reiche. Die meisten von ihnen waren **Germanen**, also Menschen aus den Stämmen nördlich der römischen Grenze. Diese Zeit nennt man die **Völkerwanderung**.
 
-Schalte die drei Stände der Karte um und achte darauf, wo das Römische Reich bleibt und welche neuen Gebiete entstehen.
+Nach dieser Seite kannst du erklären, wie die Völkerwanderung zum Ende des **Weströmischen Reiches** beitrug. So heißt der westliche Teil des Römischen Reiches, der einen eigenen Kaiser hatte. Du kannst auch begründen, warum man den Beginn des Mittelalters nicht an einem Jahr festmachen kann.
+
+Wer herrschte um 375, um 450 und um 500 in Europa? Darauf antwortet die Karte. Schalte zwischen den drei Zeiten um. Achte darauf, wo das Römische Reich bleibt und welche neuen Reiche entstehen.
 
 Interaktiv: Karte Europas in drei Ständen. Um 375: Römisches Reich von Britannien bis in die heutige Türkei; im Norden Germanen und Goten, im Osten Hunnen. Um 450: Weströmisches Reich kleiner, Reiche der Westgoten, Vandalen, Burgunder, Franken und Angelsachsen, Hunnenreich in Pannonien, Oströmisches Reich. Um 500: kein Kaiser im Westen; Ostgoten in Italien, Westgoten in Spanien, Vandalen in Nordafrika, Burgunder, Franken, Angelsachsen, Oströmisches Reich.
 
@@ -53,32 +57,48 @@ Interaktiv: Karte Europas in drei Ständen. Um 375: Römisches Reich von Britann
 
 ### Was geschah?
 
-Die Völkerwanderung hatte viele Gründe. Als um 375 die **Hunnen**, Reiter aus dem Osten, auf die Goten stießen, flohen diese Richtung Römisches Reich. Die Römer ließen Gruppen ins Land, brauchten sie als Soldaten und stritten oft mit ihnen. Im Jahr 410 plünderten Westgoten sogar Rom. Das Reich war zu groß, die Grenzen zu lang, der Kaiser im Westen zu schwach.
+**Warum zogen die Menschen los?** Die Völkerwanderung hatte viele Gründe. Einer davon waren die **Hunnen**, Reiter aus dem Osten. Als sie um 375 auf die **Goten** stießen, ein germanisches Volk, flohen viele Goten an die Grenze des Römischen Reiches, weil sie dort Schutz und Land zum Leben suchten.
 
-Im Jahr 476 setzte der Heerführer Odoaker den letzten Kaiser im Westen, den jungen Romulus Augustulus, ab. Er schickte die Zeichen der Kaiserwürde nach Konstantinopel, wo noch ein Kaiser herrschte. Um 490 zog Theoderich, der König der **Ostgoten**, nach Italien und regierte dort.
+**Warum ließen die Römer sie herein?** Die Römer brauchten Soldaten. Deshalb nahmen sie Gruppen in ihr Reich auf. Trotzdem gab es oft Streit, zum Beispiel um Land, Geld und Versorgung. Im Jahr 410 plünderten die **Westgoten**, ein Teil der Goten, sogar die Stadt Rom.
 
-- **Völkerwanderung**: Die Zeit, in der vor allem Germanen und andere Gruppen in das Römische Reich zogen und dort eigene Reiche gründeten.
+**Warum wurde der Westen so schwach?** Das Reich war sehr groß und seine Grenzen sehr lang. Das Heer konnte deshalb nicht überall sein. Im Westen bestimmten immer öfter die Heerführer, also die Anführer der Soldaten, und nicht mehr der Kaiser.
 
-Das Jahr 476 gilt oft als **Ende des Weströmischen Reiches**. Aber niemand merkte damals, dass ein neues Zeitalter anfing. Viele Römer lebten weiter wie zuvor, sprachen Latein und gingen in die Kirche. Germanische Könige regierten mit römischen Beamten. Das Oströmische Reich mit Konstantinopel bestand noch fast tausend Jahre. Darum ist der Übergang eher ein langer Weg als ein einzelnes Jahr.
+**Was geschah 476?** Die germanischen Soldaten in Italien wollten eigenes Land. Weil sie es nicht bekamen, machten sie den Heerführer Odoaker zu ihrem König. Odoaker setzte den letzten Kaiser im Westen ab, den jungen Romulus Augustulus.
+
+**Warum gab es keinen neuen Kaiser?** Odoaker wollte selbst in Italien regieren, aber keinen Krieg mit dem Kaiser im Osten. Deshalb machte er niemanden zum Kaiser im Westen. Die Zeichen der Kaiserwürde, etwa den Kaisermantel, schickte er nach **Konstantinopel**, der Hauptstadt im Osten. Das hieß: Ein Kaiser genügt, nämlich der dort.
+
+**Wie ging es weiter?** Um 490 zog Theoderich nach Italien. Er war der König der **Ostgoten**, des anderen Teils der Goten. Der Kaiser im Osten unterstützte ihn dabei, weil er Odoaker loswerden wollte. Die Ostgoten suchten ein gutes Land zum Leben. Theoderich besiegte Odoaker und regierte nun selbst in Italien. Auch anderswo herrschten jetzt neue Könige, zum Beispiel die der Franken in **Gallien**, ungefähr dem heutigen Frankreich.
+
+- **Völkerwanderung**: Die Zeit, in der viele Gruppen, vor allem Germanen, in das Römische Reich zogen und dort eigene Reiche gründeten.
+
+**Begann 476 das Mittelalter?** Das Jahr 476 gilt oft als **Ende des Weströmischen Reiches**. Aber damals merkte niemand, dass ein neues Zeitalter anfing, weil sich für viele Menschen wenig änderte. Viele Römer lebten weiter wie zuvor, sprachen Latein und gingen in die Kirche. Germanische Könige regierten mit römischen Beamten, denn diese wussten, wie man ein Land verwaltet.
+
+Außerdem ging das Reich nur im Westen zu Ende. Das **Oströmische Reich**, der östliche Teil mit Konstantinopel, bestand noch fast tausend Jahre. Darum ist der Übergang zum Mittelalter eher ein langer Weg als ein einzelnes Jahr.
 
 ### Eine Quelle zum Jahr 476
+
+Woher wissen wir, was damals geschah? Aus **Quellen**. Eine Quelle ist ein Zeugnis aus früherer Zeit, aus dem wir etwas über die Vergangenheit erfahren. Sie kann auch Jahrzehnte nach dem Ereignis entstanden sein. Eine **Darstellung** ist dagegen eine spätere Rekonstruktion: Forschende oder Autoren von heute erklären, wie es vermutlich war.
+
+Wie sah man das Jahr 476 später im Osten? Das verrät ein Satz aus einer **Chronik**. Eine Chronik ist ein Buch, das Ereignisse Jahr für Jahr aufschreibt.
 
 > Mit diesem Augustulus ging das westliche Reich des römischen Volkes unter.
 >
 > – Marcellinus Comes, Chronik (zum Jahr 476), um 518
 
+Wer hat den Satz geschrieben, wann und warum? Diese Fragen beantwortet das Quellenkärtchen.
+
 Quellenkärtchen zu Marcellinus Comes:
 - Frage | Antwort
-- Was? | Ein Satz aus einer Chronik (einem Zeitbuch): Mit dem letzten Kaiser des Westens ging das Westreich unter.
+- Was? | Ein Satz aus einer Chronik: Mit dem letzten Kaiser im Westen ging das Weströmische Reich unter.
 - Wer? | Marcellinus Comes, ein Beamter und Geschichtsschreiber in Konstantinopel
 - Wann? | um 518, also etwa 40 Jahre nach den Ereignissen
 - Für wen? | Für Leser im Oströmischen Reich
-- Warum? | Er wollte die Geschichte des Reiches von Konstantinopel aus ordnen. Für ihn war das Kaisertum im Osten das eigentliche Römische Reich.
+- Warum? | Er wollte die Geschichte des Reiches aus der Sicht von Konstantinopel ordnen. Für ihn war das Reich im Osten das eigentliche Römische Reich.
 - Überrest oder Tradition? | Tradition: absichtlich geschrieben, später und aus der Sicht des Ostens
 
-In der letzten Zeile des Kärtchens steht, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gemacht, zum Beispiel ein Brief oder eine Münze) oder **Tradition** (absichtlich für spätere Leser geschrieben, zum Beispiel eine Chronik).
+Die letzte Zeile des Kärtchens fragt, wozu die Quelle entstanden ist. Ein **Überrest** war nicht für spätere Leser gedacht, zum Beispiel ein Brief oder eine Münze. Eine **Tradition** wurde absichtlich für spätere Leser geschrieben, zum Beispiel eine Chronik.
 
-Beachte: Marcellinus schreibt aus Konstantinopel, rund 40 Jahre später. In Italien selbst regierte Odoaker weiter und hielt sich für den Vertreter des Kaisers im Osten. Das Jahr 476 ist ein Deutungsvorschlag, kein Ereignis, das jeder damals so erlebte.
+Marcellinus schrieb also rund 40 Jahre später und weit weg, in Konstantinopel. In Italien sah es anders aus: Dort regierte Odoaker und verstand sich als Vertreter des Kaisers im Osten. Dass 476 ein Reich „unterging“, ist deshalb eine Deutung. Nicht alle haben das damals so erlebt.
 
 ### Üben
 
@@ -100,10 +120,10 @@ Beachte: Marcellinus schreibt aus Konstantinopel, rund 40 Jahre später. In Ital
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Germanen haben das Reich bis Konstantinopel erobert. – Der Osten bleibt oströmisch.
-  - ✓ Mehrere germanische Könige herrschen statt eines Kaisers. – Ja: Aus einem Reich wurden viele.
-  - ✗ Das Römische Reich hat im Westen seine Größe behalten. – Die Karte zeigt das Gegenteil.
+  - ✓ Mehrere germanische Könige herrschen statt eines Kaisers. – Ja: Im Westen wurden aus einem Reich viele.
+  - ✗ Das Römische Reich hat im Westen seine Größe behalten. – Die Karte zeigt das Gegenteil: Um 500 gibt es im Westen kein Römisches Reich mehr.
 - Lösung: Mehrere germanische Könige herrschen statt eines Kaisers.
-- Erklärung: Die Karte zeigt den Wandel: viele Reiche im Westen, der Osten bleibt.
+- Erklärung: Die Karte zeigt, was sich änderte: Im Westen entstanden viele Reiche. Das Reich im Osten blieb bestehen.
 - Link: [../?via=tutor#voelker-karte](../?via=tutor#voelker-karte)
 
 ### Aufgabe voelker-nicht-ein-jahr
@@ -111,12 +131,12 @@ Beachte: Marcellinus schreibt aus Konstantinopel, rund 40 Jahre später. In Ital
 - Aufgabe: Warum lässt sich der Beginn des Mittelalters nicht an einem Jahr festmachen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil Odoaker 476 den Kaiser im Osten gestürzt hat. – Odoaker setzte den Kaiser im Westen ab.
-  - ✗ Weil die Römer 476 alle Gebiete freiwillig abgegeben haben. – Die Macht ging über Jahrzehnte an Heerführer und Könige.
-  - ✓ Weil das Leben vieler Menschen gleich blieb und der Osten bestehen blieb. – Genau: Nach 476 gab es Römer, Latein und römische Beamte weiter, und in Konstantinopel herrschte noch ein Kaiser.
-  - ✗ Weil die Germanen das ganze Reich schon 410 erobert hatten. – 410 plünderten Westgoten Rom, sie eroberten aber nicht das ganze Reich.
-- Lösung: Weil das Leben vieler Menschen gleich blieb und der Osten bestehen blieb.
-- Erklärung: Geschichte wird in Epochen eingeteilt, um zu ordnen. Die Grenzen sind Vorschläge von Historikern, die wirklichen Veränderungen dauerten lange.
+  - ✗ Weil Odoaker 476 auch den Kaiser im Osten stürzte und dort herrschte. – Odoaker setzte nur den Kaiser im Westen ab. Den Kaiser im Osten erkannte er an.
+  - ✗ Weil die Römer nach 476 ihre Gebiete freiwillig und ohne Kampf abgaben. – Eine freiwillige Übergabe gab es nicht. Die Macht ging über Jahrzehnte an Heerführer und Könige.
+  - ✓ Weil für viele Menschen das Leben weiterging und das Reich im Osten blieb. – Genau: Nach 476 gab es Römer, Latein und römische Beamte weiter, und in Konstantinopel herrschte noch ein Kaiser.
+  - ✗ Weil die Germanen schon 410 das ganze Reich erobert und geteilt hatten. – 410 plünderten Westgoten Rom, sie eroberten aber nicht das ganze Reich.
+- Lösung: Weil für viele Menschen das Leben weiterging und das Reich im Osten blieb.
+- Erklärung: Historiker teilen die Geschichte in Epochen ein, um sie zu ordnen. Wo eine Epoche endet, ist ihr Vorschlag. Denn die Veränderungen dauerten in Wirklichkeit lange.
 - Link: [../?via=tutor#voelker-nicht-ein-jahr](../?via=tutor#voelker-nicht-ein-jahr)
 
 ### Aufgabe voelker-reihenfolge
@@ -124,50 +144,50 @@ Beachte: Marcellinus schreibt aus Konstantinopel, rund 40 Jahre später. In Ital
 - Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge, das Früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Die Hunnen drängen die Goten Richtung Römisches Reich, 2. Westgoten plündern Rom, 3. Odoaker setzt den letzten Kaiser im Westen ab, 4. Theoderich zieht mit seinen Ostgoten nach Italien
-- Erklärung: Zuerst die Hunnen um 375, dann die Plünderung Roms 410, dann 476 Odoaker, um 490 Theoderich.
+- Erklärung: Um 375 stießen die Hunnen auf die Goten. 410 plünderten Westgoten Rom. 476 setzte Odoaker den Kaiser ab. Um 490 zog Theoderich nach Italien.
 - Link: [../?via=tutor#voelker-reihenfolge](../?via=tutor#voelker-reihenfolge)
 
 ### Aufgabe voelker-reiche
 
 - Aufgabe: Welches Volk gründete sein Reich wo? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Westgoten – Spanien und Südwestgallien; Vandalen – Nordafrika; Ostgoten – Italien; Angelsachsen – Britannien; Franken – Nordgallien
-- Erklärung: Die Karte zeigt es: Westgoten im Westen, Vandalen jenseits des Meeres in Nordafrika, Ostgoten in Italien, Angelsachsen auf der Insel und Franken in Nordgallien.
+- Lösung: Westgoten – Spanien und der Südwesten des heutigen Frankreich; Vandalen – Nordafrika; Ostgoten – Italien; Angelsachsen – Britannien; Franken – Norden des heutigen Frankreich
+- Erklärung: Die Karte zeigt es: Westgoten im Westen, Vandalen jenseits des Meeres in Nordafrika, Ostgoten in Italien, Angelsachsen auf der Insel und Franken im Norden des heutigen Frankreich.
 - Link: [../?via=tutor#voelker-reiche](../?via=tutor#voelker-reiche)
 
 ### Aufgabe voelker-jahre
 
-- Aufgabe: Die Hunnen stießen um 375 auf die Goten. 476 setzte Odoaker den letzten Kaiser ab. Wie viele Jahre liegen dazwischen?
+- Aufgabe: Marcellinus Comes schrieb um 518 über die Absetzung des letzten Kaisers im Westen. Wie viele Jahre lag dieses Ereignis da zurück? Rechne mit 518.
 - Antwortformat: eine Zahl eintippen (Jahre)
-- Lösung: 101 Jahre
-- Erklärung: 476 minus 375 sind 101 Jahre. Das ist die Zeit von den Hunnen bis zum Ende des Westreichs. Die Wanderungen gingen danach noch lange weiter.
+- Lösung: 42 Jahre
+- Erklärung: Odoaker setzte den letzten Kaiser im Westen 476 ab. 518 minus 476 sind 42 Jahre. Marcellinus schrieb also lange nach dem Ereignis.
 - Typische Fehler und was die App sagt:
-  - 100: Du hast ein Jahr zu wenig. Rechne genau 476 minus 375.
-  - 851: Du hast gerechnet 476 plus 375. Du sollst abziehen.
+  - 143: Du hast vom Zusammenstoß der Hunnen mit den Goten aus gerechnet. Gefragt ist die Absetzung des letzten Kaisers.
+  - 994: Du hast addiert. Gesucht ist der Abstand zwischen zwei Jahren.
 - Link: [../?via=tutor#voelker-jahre](../?via=tutor#voelker-jahre)
 
 ### Aufgabe voelker-gruende
 
-- Aufgabe: Welche Dinge trugen zum Ende des Weströmischen Reiches bei? Wähle alle.
+- Aufgabe: Was trug zum Ende des Weströmischen Reiches bei? Wähle alles aus, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Hunnen eroberten Rom und setzten den Kaiser ab. – Nein, die Hunnen waren Auslöser der Wanderungen. Den Kaiser setzte Odoaker ab.
-  - ✓ Gruppen zogen ins Reich, oft als Soldaten oder Flüchtlinge. – Ja, das schwächte die Ordnung im Reich.
-  - ✓ Die Grenzen waren sehr lang und schwer zu schützen. – Ja, das Heer konnte nicht überall sein.
-  - ✓ Heerführer hatten mehr Macht als der Kaiser im Westen. – Ja, wie bei Odoaker.
+  - ✗ Die Hunnen eroberten Rom und setzten den Kaiser ab. – Nein. Die Hunnen trieben andere Gruppen zur Flucht. Den Kaiser setzte aber Odoaker ab.
+  - ✓ Gruppen zogen ins Reich, oft als Soldaten oder Flüchtlinge. – Ja. Weil es oft Streit mit ihnen gab, wurde die Ordnung im Reich schwächer.
+  - ✓ Die Grenzen waren sehr lang und schwer zu schützen. – Ja, deshalb konnte das Heer nicht überall sein.
+  - ✓ Heerführer hatten mehr Macht als der Kaiser im Westen. – Ja. Deshalb konnte Odoaker den Kaiser absetzen.
 - Lösung: Gruppen zogen ins Reich, oft als Soldaten oder Flüchtlinge.; Die Grenzen waren sehr lang und schwer zu schützen.; Heerführer hatten mehr Macht als der Kaiser im Westen.
-- Erklärung: Mehrere Gründe wirkten zusammen. Eine einzelne Ursache gab es nicht.
+- Erklärung: Das Reich endete im Westen nicht aus einem einzigen Grund. Mehrere Gründe wirkten zusammen.
 - Link: [../?via=tutor#voelker-gruende](../?via=tutor#voelker-gruende)
 
 ### Aufgabe voelker-marcellinus
 
-- Aufgabe: Marcellinus schreibt in Konstantinopel, das Westreich sei mit Romulus Augustulus untergegangen. Was folgt daraus für die Quelle?
+- Aufgabe: Marcellinus schrieb in Konstantinopel, rund 40 Jahre nach 476: Mit Romulus Augustulus sei das Weströmische Reich untergegangen. Was verrät das über die Quelle?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er sieht das Reich im Osten als das eigentliche Römische Reich. – Ja, er schrieb für Leser im Oströmischen Reich.
   - ✗ Er war 476 in Rom und hat das Ende selbst erlebt. – Er schrieb rund 40 Jahre später, aus Konstantinopel.
   - ✗ Er schrieb den Satz sofort, als der Kaiser abgesetzt wurde. – Die Chronik entstand um 518, nicht 476.
-  - ✗ Er wollte Odoaker als neuen Kaiser feiern. – Davon steht nichts im Satz.
+  - ✓ Er sieht das Reich im Osten als das eigentliche Römische Reich. – Ja, er schrieb für Leser im Oströmischen Reich.
+  - ✗ Er wollte Odoaker als neuen Kaiser feiern. – Davon steht nichts im Satz. Für Marcellinus ging das Weströmische Reich unter.
 - Lösung: Er sieht das Reich im Osten als das eigentliche Römische Reich.
-- Erklärung: Eine Quelle zeigt den Standpunkt dessen, der schreibt.
+- Erklärung: Eine Quelle zeigt, wie ihr Verfasser die Sache sieht.
 - Link: [../?via=tutor#voelker-marcellinus](../?via=tutor#voelker-marcellinus)

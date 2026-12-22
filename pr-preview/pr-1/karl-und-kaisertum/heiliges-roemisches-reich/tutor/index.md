@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Das Frankenrei
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,29 +41,45 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Von Karl zu Otto: das Heilige Römische Reich“
 
-Wie das Reich Karls 843 geteilt wurde und wie unter Otto dem Großen 962 das Heilige Römische Reich entstand, warum es mit dem Kaisertum verbunden war und was das heute noch bedeutet.
+Wie das Reich Karls geteilt wurde, wie unter Otto dem Großen das Heilige Römische Reich entstand, was es mit dem Kaisertum zu tun hatte und was von Karl bis heute bleibt.
 
 ### Ein Reich wird geteilt
 
-Nach dieser Seite kannst du erklären, wie unter Otto dem Großen das Heilige Römische Reich entstand und warum es mit dem Kaisertum verbunden war. Nach Karls Sohn Ludwig stritten dessen Söhne, unter ihnen Lothar. 843 teilten sie das Reich im Vertrag von Verdun in drei Teile. Schalte die Stände der Karte um.
+Nach dieser Seite kannst du erklären, wie unter Otto dem Großen das Heilige Römische Reich entstand und warum es mit dem Kaisertum verbunden war.
 
-Interaktiv: Karte in zwei Ständen. 843: Westfrankenreich, Mittelreich und Ostfrankenreich. 962: Westfrankenreich, Königreich Burgund und das Reich Ottos I. mit Ostfranken und Italien.
+**Ein Erbe.** Von Karls Söhnen lebte bei seinem Tod nur noch Ludwig. Deshalb erbte Ludwig das ganze Reich.
+
+**Streit ums Erbe.** Bei den Franken war es üblich, dass mehrere Söhne das Erbe teilten. Ludwig hatte mehrere Söhne, unter ihnen Lothar. Sie stritten, weil jeder einen möglichst großen Teil wollte.
+
+**Die Teilung.** 843 einigten sie sich im Vertrag von Verdun und teilten das Reich in drei Teile.
+
+Wie sah das geteilte Reich aus, und was hatte sich bis 962 verändert? Schalte dazu auf der Karte zwischen den beiden Jahren um. 962 lag zwischen den großen Reichen auch das Königreich **Burgund**, ein kleineres eigenes Königreich.
+
+Interaktiv: Zwei Karten. 843: Westfrankenreich, Mittelreich und Ostfrankenreich. 962: Westfrankenreich, Königreich Burgund und das Reich Ottos I. mit Ostfranken und Italien.
 
 - Aufgabe `hrr-teilung` (unten)
 
 ### Otto wird Kaiser
 
-Im Ostfrankenreich starben die Karolinger aus. Von etwa 924 bis 962 hatte der Westen keinen Kaiser. Ab 919 wählten die Herzöge Könige aus Sachsen. Der zweite von ihnen, Otto I., siegte 955 auf dem Lechfeld über die Ungarn, die immer wieder ins Land einfielen. Nach Widukind rief ihn das Heer dort zum Kaiser aus. 962 krönte ihn der Papst in Rom zum **Kaiser**. Otto knüpfte damit an Karl den Großen an und wurde Schutzherr der Kirche.
+**Das Ostfrankenreich.** Dort starben die Karolinger aus. Deshalb wählten die Herzöge, die mächtigsten Herren des Landes, den König. Ab 919 kamen die Könige aus Sachsen. Von etwa 924 bis 962 gab es im Westen auch keinen Kaiser.
 
-So entstand das Reich, das später **Heiliges Römisches Reich** hieß. „Römisch“ wegen des Kaisertitels, der an das alte Rom anknüpfte. „Heilig“ kam später dazu, zuerst unter Kaiser Friedrich Barbarossa: Der Kaiser betonte so, dass sein Amt von Gott kommt. Das Reich bestand bis 1806.
+**Der Sieg über die Ungarn.** Die Ungarn fielen immer wieder ins Land ein und raubten es aus. Der zweite König aus Sachsen, Otto I., besiegte sie 955 auf dem Lechfeld. Der Sieg brachte ihm großes Ansehen. Der Mönch Widukind berichtet, das Heer habe Otto dort zum Kaiser ausgerufen.
+
+**Die Krönung.** Später wurde der Papst in Italien bedrängt und rief Otto zu Hilfe. 962 krönte er Otto in Rom zum **Kaiser**. Damit knüpfte Otto an Karl den Großen an. Als Kaiser war er zugleich der Schutzherr der Kirche.
+
+**Der Name.** So entstand das Reich, das später **Heiliges Römisches Reich** hieß. „Römisch“ hieß es wegen des Kaisertitels, der an das alte Rom anknüpfte. „Heilig“ kam später dazu, zuerst unter Kaiser Friedrich I., genannt Barbarossa („Rotbart“), der im 12. Jahrhundert regierte. Er betonte so, dass sein Amt von Gott kommt. Das Reich bestand bis 1806.
 
 - **Heiliges Römisches Reich**: Das Reich der Kaiser, die vom Papst in Rom gekrönt wurden, seit Otto dem Großen 962 bis 1806.
 
-- **Kaiser**: Der oberste Herrscher über mehrere Reiche. Im Westen war es seit Karl dem Großen ein vom Papst gekrönter Herrscher.
+- **Kaiser**: Der oberste Herrscher über mehrere Reiche. Seit Karl dem Großen wurde der Kaiser im Westen vom Papst gekrönt.
+
+Was nach der Schlacht geschah, erzählt Widukind so:
 
 > Das Heer rief den König nach dem Sieg zum Vater des Vaterlandes und zum Kaiser aus.
 >
 > – Widukind von Corvey, Sachsengeschichte, Buch 3, Kapitel 49, um 968
+
+Widukinds Text ist eine Quelle. Eine **Quelle** ist ein Zeugnis aus früherer Zeit, aus dem wir etwas erfahren. Otto und seine Nachfolger nennt man die **Ottonen**. Wer war Widukind, und wie stand er zu ihnen? Das zeigt das Quellenkärtchen. Die letzte Zeile fragt, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gedacht) oder eine **Tradition** (absichtlich für spätere Leser geschrieben).
 
 Quellenkärtchen zu Widukind von Corvey:
 - Frage | Antwort
@@ -88,26 +106,34 @@ Quellenkärtchen zu Widukind von Corvey:
 
 Die Leitfrage lautete: **War Karl wirklich „der Große“, und warum wurde er Kaiser?**
 
-Antwort: Karl vergrößerte das Reich stark und ordnete es mit Grafen und Königsboten. Dafür nannten ihn viele „den Großen“. Er führte aber auch Kriege mit Zwang, und Quellen wie Alkuins Brief zeigen, dass das schon damals kritisiert wurde. Kaiser wurde er, weil der Papst einen Beschützer brauchte und Karl mächtig war. So entstand die Verbindung von Kaisertum und Kirche.
+**Was für „groß“ spricht.** Karl vergrößerte sein Reich stark. Er ordnete es mit Grafen und Königsboten. Deshalb nannten ihn viele „den Großen“.
+
+**Was dagegen spricht.** Er führte seine Kriege mit Gewalt und zwang Menschen zur Taufe. Alkuins Brief zeigt, dass das schon damals kritisiert wurde.
+
+**Warum er Kaiser wurde.** Der Papst brauchte einen Beschützer, und Karl war mächtig genug dafür. Karl wiederum gewann einen Titel, der ihn über andere Könige stellte. So wurden Kaisertum und Kirche miteinander verbunden.
 
 - Aufgabe `hrr-urteil-belege` (unten)
 
 - Aufgabe `hrr-urteil-art` (unten)
 
+- Aufgabe `hrr-kaiser-lage` (unten)
+
 ### Und heute?
 
-Auch heute erinnert man an Karl: In Aachen wird seit 1950 der **Karlspreis** verliehen, für Verdienste um Europa. Manchmal nennt man Karl „Vater Europas“. Frage dich: Wer sagt das heute, und was lässt er weg? Denk an Alkuins Brief: Schon damals sahen nicht alle Karl nur als Helden.
+**Erinnerung an Karl.** In Aachen wird seit 1950 der **Karlspreis** verliehen. Er ehrt Menschen, die sich um Europa verdient gemacht haben. Manchmal nennt man Karl auch „Vater Europas“.
+
+**Frage dich:** Was an dem Namen „Vater Europas“ passt zu Karl, und was verschweigt der Name? Denk an die Kriege gegen die Sachsen und an Alkuins Brief.
 
 ### Aufgabe hrr-teilung
 
-- Aufgabe: Vergleiche die Stände 843 und 962 der Karte. Was ist neu?
+- Aufgabe: Vergleiche die Karten von 843 und 962. Was ist neu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Osten gibt es ein Reich, das auch Oberitalien umfasst. – Ja: Ottos Reich reicht über die Alpen nach Italien.
   - ✗ Das Westfrankenreich hat Italien gewonnen. – Das Westfrankenreich blieb westlich von Burgund.
+  - ✓ Im Osten gibt es ein Reich, das auch Oberitalien umfasst. – Ja: Ottos Reich reicht über die Alpen nach Italien.
   - ✗ Das Mittelreich besteht noch unverändert. – Das Mittelreich ist zerfallen. Teile gingen an den Osten und an Burgund.
 - Lösung: Im Osten gibt es ein Reich, das auch Oberitalien umfasst.
-- Erklärung: Der Vergleich zweier Stände zeigt, was neu ist.
+- Erklärung: Der Vergleich zweier Karten zeigt, was neu ist.
 - Link: [../?via=tutor#hrr-teilung](../?via=tutor#hrr-teilung)
 
 ### Aufgabe hrr-reihenfolge
@@ -123,9 +149,9 @@ Auch heute erinnert man an Karl: In Aachen wird seit 1950 der **Karlspreis** ver
 - Aufgabe: Eine Mitschülerin sagt: „Von Karl bis 962 gab es im Westen ununterbrochen Kaiser.“ Stimmt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein, von etwa 924 bis 962 war der Titel lange nicht besetzt. – Ja, Otto erneuerte das Kaisertum nach einer Lücke.
   - ✗ Ja, der Titel ging immer sofort an einen Nachfolger. – Das stimmt nicht, es gab eine Lücke.
   - ✗ Nein, nach Karl verschwand der Titel und kam erst 1806 wieder. – 1806 endete das Reich. Der Titel kam schon 962 durch Otto wieder.
+  - ✓ Nein, von etwa 924 bis 962 war der Titel lange nicht besetzt. – Ja, Otto erneuerte das Kaisertum nach einer Lücke.
 - Lösung: Nein, von etwa 924 bis 962 war der Titel lange nicht besetzt.
 - Erklärung: Das Kaisertum war nicht ununterbrochen. Otto knüpfte nach einer Lücke an Karl an.
 - Link: [../?via=tutor#hrr-abstand](../?via=tutor#hrr-abstand)
@@ -135,9 +161,9 @@ Auch heute erinnert man an Karl: In Aachen wird seit 1950 der **Karlspreis** ver
 - Aufgabe: Warum hieß das Reich später „Römisch“ und „Heilig“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Römisch“, weil der Kaiser von Rom aus regierte, „heilig“, weil der Papst dort wohnte. – Der Kaiser regierte nicht von Rom aus.
   - ✓ „Römisch“ wegen des Kaisertitels, „heilig“, weil das Amt von Gott kam. – Ja, „heilig“ kam erst später dazu und betont den Anspruch auf ein Amt von Gott.
-  - ✗ Weil Rom die Hauptstadt war und der Papst dort wohnte. – Der Kaiser regierte nicht von Rom aus.
-  - ✗ Weil die Römer das Reich zurückerobert und geweiht hatten. – Das geschah nicht. Es ging um den Titel.
+  - ✗ „Römisch“, weil die Menschen dort Latein sprachen, „heilig“, weil der Papst das Reich regierte. – Nein. Es ging um den Kaisertitel, und regiert hat der Kaiser.
 - Lösung: „Römisch“ wegen des Kaisertitels, „heilig“, weil das Amt von Gott kam.
 - Erklärung: Der Name kam später, aber er zeigt die Verbindung von Kaisertum und Kirche.
 - Link: [../?via=tutor#hrr-warum-roemisch](../?via=tutor#hrr-warum-roemisch)
@@ -149,9 +175,9 @@ Auch heute erinnert man an Karl: In Aachen wird seit 1950 der **Karlspreis** ver
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er war als Mönch beim Heer auf dem Lechfeld dabei. – Davon ist nichts bekannt. Er lebte in Corvey.
   - ✗ Er war ein Gegner der Ottonen und schrieb gegen sie. – Das Gegenteil trifft zu: Er schrieb wohlwollend für sie.
-  - ✓ Er schrieb 13 Jahre später und wollte die Ottonen rühmen. – Ja, das steht auf dem Kärtchen. Die Stelle ist Darstellung eines Freundes des Hauses.
+  - ✓ Er schrieb 13 Jahre später und wollte die Ottonen rühmen. – Ja, das steht auf dem Kärtchen. Widukind schrieb wie ein Freund der Familie Ottos.
 - Lösung: Er schrieb 13 Jahre später und wollte die Ottonen rühmen.
-- Erklärung: Quellen sind oft gefärbt von dem, der sie schreibt und für wen.
+- Erklärung: Was in einer Quelle steht, hängt oft davon ab, wer sie schrieb und für wen.
 - Link: [../?via=tutor#hrr-widukind](../?via=tutor#hrr-widukind)
 
 ### Aufgabe hrr-name
@@ -159,15 +185,15 @@ Auch heute erinnert man an Karl: In Aachen wird seit 1950 der **Karlspreis** ver
 - Aufgabe: Den Namen „Heiliges Römisches Reich“ gab es schon bei Ottos Krönung 962.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch: Der Name kam erst später auf. Aber das Reich geht auf Otto zurück.
+- Erklärung: Der Name kam erst später auf. Das Reich selbst geht aber auf Otto zurück.
 - Link: [../?via=tutor#hrr-name](../?via=tutor#hrr-name)
 
 ### Aufgabe hrr-urteil-belege
 
-- Aufgabe: Welche Belege stützen die Antwort? Wähle alle.
+- Aufgabe: Ein Urteil sagt: Karl war in vieler Hinsicht groß, führte aber Kriege mit Zwang, und er wurde Kaiser, weil der Papst einen Beschützer brauchte. Welche Aussagen belegen Teile dieses Urteils? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Karl regierte nur über das heutige Frankreich. – Sein Reich reichte weit darüber hinaus.
+  - ✗ Karl vergrößerte sein Reich vor allem durch Verträge, ohne Krieg. – Das stimmt nicht: Er führte fast sein ganzes Leben Krieg.
   - ✓ Das Reich reichte 800 von der Spanischen Mark bis nach Italien und zu den Awaren. – Ja, das zeigt die Karte.
   - ✓ Alkuin kritisierte Zwangstaufen. – Ja, das spricht gegen reines Lob.
   - ✓ Karl wurde im Jahr 800 vom Papst gekrönt. – Ja, das ist die Grundlage des Kaisertums.
@@ -177,12 +203,25 @@ Auch heute erinnert man an Karl: In Aachen wird seit 1950 der **Karlspreis** ver
 
 ### Aufgabe hrr-urteil-art
 
-- Aufgabe: Welche Antwort ist die beste?
+- Aufgabe: Welches Urteil über Karl ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Karl war in vieler Hinsicht groß, aber es gab auch Zwang und Kritik. – Diese Antwort wägt ab und nennt Gründe.
-  - ✗ Karl war ein Held, an dem es nichts zu kritisieren gibt. – Das übersieht die Kritik der Zeitgenossen.
-  - ✗ Karl war ein schlechter Herrscher, weil er Kriege führte. – Das übersieht, was er aufbaute.
-- Lösung: Karl war in vieler Hinsicht groß, aber es gab auch Zwang und Kritik.
-- Erklärung: Ein Urteil wägt ab.
+  - ✗ Karl war groß, weil er viel aufbaute. Zwang gab es zwar, aber damals störte er niemanden. – Alkuins Brief zeigt: Schon damals wurde Zwang kritisiert.
+  - ✗ Karl war nicht groß, weil er Zwang nutzte. Was er aufbaute, zählt deshalb nicht. – Ein Urteil darf das Aufgebaute nicht einfach weglassen.
+  - ✓ Karl war in vielem groß, weil er viel aufbaute. Er nutzte aber auch Zwang, und das wurde kritisiert. – Ja. Dieses Urteil nennt beide Seiten und begründet sie.
+- Lösung: Karl war in vielem groß, weil er viel aufbaute. Er nutzte aber auch Zwang, und das wurde kritisiert.
+- Erklärung: Ein gutes Urteil wägt ab: Was spricht dafür, was dagegen?
 - Link: [../?via=tutor#hrr-urteil-art](../?via=tutor#hrr-urteil-art)
+
+### Aufgabe hrr-kaiser-lage
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage von Papst Leo III. und von Karl dem Großen um das Jahr 800 war und was die beiden dazu brachte, sich miteinander zu verbünden.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Der Papst war in Rom angegriffen worden und brauchte Schutz. Quelle: [/karl-und-kaisertum/kaiserkroenung/#einstieg](../../../karl-und-kaisertum/kaiserkroenung/#einstieg)
+  - P2 (Inhalt) Karl herrschte über ein großes Reich mit Italien und konnte den Papst schützen. Quelle: [/karl-und-kaisertum/kaiserkroenung/#einstieg](../../../karl-und-kaisertum/kaiserkroenung/#einstieg)
+  - P3 (Inhalt) Durch die Krönung bekam Karl den Kaisertitel und damit einen höheren Rang. Quelle: [/karl-und-kaisertum/kaiserkroenung/#quellen](../../../karl-und-kaisertum/kaiserkroenung/#quellen)
+  - P4 (Form) Du verbindest Lage und Handeln mit Wörtern wie „weil“ oder „deshalb“.
+- Musterantwort: Papst Leo III. war 799 in Rom von Gegnern angegriffen worden. Deshalb brauchte er Schutz und floh zu Karl. Karl war der mächtigste König im Westen, und auch Italien gehörte zu seinem Reich. Deshalb konnte er den Papst schützen. An Weihnachten 800 krönte der Papst Karl zum Kaiser. So band er einen starken Beschützer an sich. Karl gewann einen Titel, der ihn über andere Könige stellte und auf eine Stufe mit dem Herrscher in Konstantinopel. Weil beide einen Vorteil hatten, verbündeten sie sich.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#hrr-kaiser-lage](../?via=tutor#hrr-kaiser-lage)

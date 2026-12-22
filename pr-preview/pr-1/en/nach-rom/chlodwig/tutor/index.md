@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Frankish Empire a
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,9 +45,11 @@ How Clovis made the Franks into one kingdom, had himself baptised and why this w
 
 ### A small kingdom grows
 
-After this page you can describe how Clovis enlarged his kingdom and why his baptism about 500 was so important. The **Franks** were a Germanic people on the Rhine and in northern Gaul (today France and Belgium). Clovis was king of the Salian Franks, one part of the Franks. He belonged to the family of the **Merovingians**, named after an ancestor, Merovech.
+The **Franks** were a Germanic people. They lived on the Rhine and in the north of **Gaul**. That was the name of a land that roughly matches today's France and Belgium. One part of them was called the Salian Franks. Their king was **Clovis**. He came from the family of the **Merovingians**, named after an ancestor called Merovech.
 
-Switch between the stages of the map. What is added each time?
+After this page you can describe how Clovis enlarged his kingdom and why his baptism about 500 was so important.
+
+How did Clovis's kingdom grow? The map shows this. Switch between the three dates: what is added each time?
 
 Interactive: Map in three stages. 481: kingdom of Clovis around Tournai, south of it the Roman remnant of Syagrius. About 500: Clovis has won northern Gaul and parts of Alemannia; Reims, Soissons, Zülpich. 511: Aquitaine added; Paris, Vouillé, Toulouse.
 
@@ -53,30 +57,42 @@ Interactive: Map in three stages. 481: kingdom of Clovis around Tournai, south o
 
 ### The baptism
 
-Most Germanic peoples in the Roman Empire were Christians of another kind, the **Arians**. The people of Gaul, however, were **Catholic**, like the Church of Rome. About 500 Clovis had himself baptised as a Catholic, probably at Reims by Bishop Remigius. His wife Chrodechild, a Burgundian, was already Catholic. In this way Clovis won the support of the bishops and the Roman population. They knew about administration and writing.
+**Two kinds of Christians.** Most Germanic peoples who were already Christians were **Arians**. They believed that Jesus ranks below God the Father. Most people in Gaul, however, were **Catholic**: like the Church in Rome, they believed that Jesus is equal to the Father.
 
-We do not know exactly when the baptism was: scholars name years between 497 and 508. So we write “about 500”.
+**Wars and opponents.** Clovis enlarged his kingdom through wars. In 486 he defeated the Roman Syagrius. He also won land from the Alemanni, a Germanic people. In 507 he defeated the **Visigoths** at Vouillé. This Germanic people ruled in Spain and in the south-west of Gaul. The Visigoths were Arians and Clovis's opponents.
 
-- **Merovingians**: The royal family of the Franks from Clovis to 751. It is named after the ancestor Merovech.
+**The baptism.** About 500 Clovis had himself baptised as a Catholic, probably at Reims by Bishop Remigius. A **bishop** leads the Church in a town and the land around it. Clovis's wife Chrodechild, a king's daughter from the Burgundian people, was already Catholic. She wanted her husband to believe in her God too.
 
-Picture: Medieval manuscript painting: a crowned man stands naked in a baptismal font while a bishop with mitre and crozier blesses him; men in long robes stand at the left and a dove hovers above. Caption: Account: the baptism of Clovis, painted in the 14th century, about 800 years after the event.
+**Why was it a clever move?** Clovis now ruled over many Romans. They and their bishops could accept a king of their own faith more easily. The bishops, for their part, could hope for a king who would protect their churches. Their help was valuable because they could read, write and run things. Other Germanic kings were Arians. So the Catholic Clovis could hope for support from Catholics in their kingdoms too.
+
+**When was the baptism?** We do not know exactly. Scholars name years between 497 and 508. So we write “about 500”.
+
+- **Merovingians**: The royal family of the Franks from Clovis to 751. It is named after its ancestor Merovech.
+
+How did people later picture the baptism, and what did they tell about it? The picture and the passage both come from a time long after Clovis. Bishop Gregory of Tours reports what Clovis is said to have prayed before a battle.
+
+Picture: Medieval manuscript painting: a crowned man stands naked in a baptismal font while a bishop with mitre and crozier blesses him; men in long robes stand at the left and a dove hovers above. Caption: A later picture: the baptism of Clovis, painted in the 14th century, about 800 years after the event.
 
 > Jesus Christ, of whom Chrodechild says that you are the son of the living God: if you give me victory over these enemies, I will believe in you and be baptised in your name. For I have called on my gods, and they have not helped me.
 >
 > – Gregory of Tours, Ten Books of Histories, book 2, chapter 30, about 590
 
+Who tells this, when and why? The source card answers these questions. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose to pass something on to later readers).
+
 Source card for Gregory of Tours:
 - Question | Answer
-- What? | Two passages from a history of the Franks: Clovis's prayer before battle and his baptism
+- What? | A passage from a history of the Franks: Clovis's prayer in the battle
 - Who? | Gregory, bishop of Tours in Gaul
 - When? | about 590, almost 90 years after Clovis's baptism
 - For whom? | For clergy and educated readers in the Frankish kingdom
-- Why? | Gregory wanted to show that God helped the orthodox Clovis. He was a bishop himself.
-- Unintentional or intentional? | Intentional: written on purpose, long after the events
+- Why? | Gregory was a Catholic bishop himself. He wanted to show that God helped the orthodox Clovis, the king with the right faith.
+- Unintentional or intentional? | Intentional (written to pass something on): long after the events
 
 ### What does Gregory tell us?
 
-Gregory writes that Clovis prayed like this in the battle against the Alemanni, another Germanic people. The prayer is addressed to Jesus Christ, of whom his wife Chrodechild had told him. He won, he says, and had himself baptised afterwards. This is a story with a purpose: it shows that the Christian God is stronger than the old gods. Gregory was a bishop and wrote almost 90 years later. Only this is sure: Clovis became Catholic, and it was a clever political move. We do not know whether he really prayed like this.
+Gregory tells the story: in the battle against the Alemanni, another Germanic people, Clovis was about to lose. In this danger he prayed to Jesus Christ, of whom his wife Chrodechild had told him. He won and had himself baptised afterwards.
+
+Gregory tells this with a purpose: the story is meant to show that the Christian God is stronger than the old gods. Gregory was also a bishop and wrote almost 90 years after the baptism. So we do not know whether Clovis really prayed like this. This much is certain: Clovis became Catholic, and it was a clever political move.
 
 ### Practise
 
@@ -94,14 +110,14 @@ Gregory writes that Clovis prayed like this in the battle against the Alemanni, 
 
 ### Exercise chlodwig-zuwachs
 
-- Task: What was added between the stage about 500 and the stage 511?
+- Task: Which area did Clovis win between about 500 and 511?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The land of the Ostrogoths – The Ostrogoths ruled in Italy and stayed independent.
+  - ✗ The land of the Ostrogoths – The Ostrogoths ruled in Italy. Their land was not part of Clovis's kingdom.
   - ✓ Aquitaine in the south-west – Yes, after the victory over the Visigoths at Vouillé.
   - ✗ Burgundy in the south-east – Burgundy joined the Frankish kingdom only later, under Clovis's sons.
 - Solution: Aquitaine in the south-west
-- Explanation: The map shows that the kingdom grew to the south-west.
+- Explanation: After the victory over the Visigoths, the kingdom grew to the south-west.
 - Link: [../?via=tutor#chlodwig-zuwachs](../?via=tutor#chlodwig-zuwachs)
 
 ### Exercise chlodwig-reihenfolge
@@ -109,32 +125,32 @@ Gregory writes that Clovis prayed like this in the battle against the Alemanni, 
 - Task: Put these events in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Clovis becomes king of the Salian Franks, 2. Clovis defeats the Roman Syagrius, 3. Clovis has himself baptised as a Catholic, 4. Clovis defeats the Visigoths at Vouillé
-- Explanation: 481 king, 486 Syagrius, about 500 baptism, 507 Vouillé.
+- Explanation: Clovis became king in 481, defeated Syagrius in 486, was baptised about 500 and won at Vouillé in 507.
 - Link: [../?via=tutor#chlodwig-reihenfolge](../?via=tutor#chlodwig-reihenfolge)
 
 ### Exercise chlodwig-gruende
 
-- Task: Why was the baptism a clever move for Clovis? Choose all reasons.
+- Task: What spoke in favour of Clovis being baptised as a Catholic? Choose all reasons.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Catholic bishops and the Roman population of Gaul supported him. – Yes, they were important for administration.
-  - ✓ His wife Chrodechild was already Catholic. – Yes, according to Gregory she urged him to be baptised.
-  - ✗ The Visigoths, his opponents, were already Catholic. – No, the Visigoths were Arians. That set them apart from the Catholics in Gaul.
-  - ✓ Other Germanic kings were Arians, so he stood apart from them. – Yes, this won him allies against them.
-- Solution: The Catholic bishops and the Roman population of Gaul supported him.; His wife Chrodechild was already Catholic.; Other Germanic kings were Arians, so he stood apart from them.
-- Explanation: The baptism secured support. It was a decision with political use.
+  - ✓ The Catholic bishops and the Romans in Gaul could support him more easily. – Yes. Their help mattered because they could read, write and run things.
+  - ✓ His wife Chrodechild was already Catholic. – Yes. She wanted her husband to believe in her God.
+  - ✗ The Visigoths, his opponents, were already Catholic. – No, the Visigoths were Arians. Their faith set them apart from most people in Gaul.
+  - ✓ Other Germanic kings were Arians, so he could stand apart from them. – Yes. This let him hope for support from Catholics in their kingdoms.
+- Solution: The Catholic bishops and the Romans in Gaul could support him more easily.; His wife Chrodechild was already Catholic.; Other Germanic kings were Arians, so he could stand apart from them.
+- Explanation: The baptism brought Clovis support. So his decision also helped him politically.
 - Link: [../?via=tutor#chlodwig-gruende](../?via=tutor#chlodwig-gruende)
 
 ### Exercise chlodwig-quelle
 
-- Task: What does Gregory's text tell us for sure about the time of Clovis?
+- Task: Almost 90 years after Clovis's baptism, Gregory, a bishop, tells what Clovis is said to have prayed in the battle. What can we take from his text for sure?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ How the baptism was later told and interpreted in the Church. – That can be said for sure. The text shows the view of a bishop.
   - ✗ The exact words Clovis said before the battle. – We do not know that. Gregory was not there and wrote almost 90 years later.
-  - ✗ The exact day on which Clovis was baptised. – Gregory names no year. Scholars name years between 497 and 508.
-- Solution: How the baptism was later told and interpreted in the Church.
-- Explanation: A source written on purpose says a lot about its author's aim, but not automatically how things really were.
+  - ✓ How a bishop later told and interpreted the road to the baptism. – That can be said for sure. The text shows the view of a bishop.
+  - ✗ The exact day on which Clovis was baptised. – We do not know the day. Scholars are not even sure of the year: they name years between 497 and 508.
+- Solution: How a bishop later told and interpreted the road to the baptism.
+- Explanation: An intentional source says a lot about what its author wanted to show. It does not simply tell us how things really were.
 - Link: [../?via=tutor#chlodwig-quelle](../?via=tutor#chlodwig-quelle)
 
 ### Exercise chlodwig-gregor
@@ -142,21 +158,21 @@ Gregory writes that Clovis prayed like this in the battle against the Alemanni, 
 - Task: Gregory of Tours was at Clovis's baptism in Reims and tells it as an eyewitness.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Gregory was born only decades after Clovis's death and wrote about 590.
+- Explanation: Gregory was not an eyewitness: he was born decades after Clovis's death and wrote about 590.
 - Link: [../?via=tutor#chlodwig-gregor](../?via=tutor#chlodwig-gregor)
 
 ### Exercise chlodwig-sicher
 
-- Task: What is certain about Clovis's baptism, what is Gregory's interpretation, and what is not recorded? Match.
+- Task: Gregory tells of Clovis's prayer, victory and baptism. What is certain, what is Gregory's interpretation, and what do we not know? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: Clovis became Catholic. – certain; The Christian God gave Clovis the victory. – Gregory's interpretation; The words of his prayer before the battle – not recorded
-- Explanation: It is certain that Clovis became Catholic. That God gave the victory is a bishop's interpretation. We do not know the wording.
+- Solution: Clovis became Catholic. – certain; The Christian God gave Clovis the victory. – Gregory's interpretation; The words of his prayer before the battle – unknown
+- Explanation: It is certain that Clovis became Catholic. That God gave him the victory is a bishop's interpretation. We do not know what Clovis really prayed.
 - Link: [../?via=tutor#chlodwig-sicher](../?via=tutor#chlodwig-sicher)
 
 ### Exercise chlodwig-kaertchen
 
-- Task: Gregory's text is a source. Match the questions of the card with the answers.
+- Task: Gregory's text about Clovis's prayer is a source. Match each question on the source card with its answer.
 - Answer format: match each item on the left with one on the right
-- Solution: Who? – Gregory, bishop of Tours; When? – about 590, around 80 years later; Why? – He wanted to show God's help for the orthodox king.
-- Explanation: The card helps you to ask who writes, when and with what aim.
+- Solution: Who? – Gregory, bishop of Tours; When? – about 590, almost 90 years after the baptism; Why? – He wanted to show that God helped the orthodox king.
+- Explanation: The card helps you to ask: who is writing, when and with what aim?
 - Link: [../?via=tutor#chlodwig-kaertchen](../?via=tutor#chlodwig-kaertchen)

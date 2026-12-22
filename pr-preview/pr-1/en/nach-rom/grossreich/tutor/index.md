@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Frankish Empire a
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,44 +41,60 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “From kingdom to large empire”
 
-How the Carolingians turned Clovis's kingdom into a large empire and how Roman, Christian and Germanic traditions came together.
+How the Carolingians turned Clovis's kingdom into a large empire and how Roman, Christian and Germanic roots came together.
 
-### Three traditions
+### Three roots
 
-After this page you can describe how the Frankish kingdom became a large empire and which three traditions it combined. The Franks came from a Germanic world, took over Roman institutions in Gaul and became Christians. The Frankish kingdom combined all three.
+After this page you can describe how the Frankish kingdom became a large empire. You can also explain which three **roots** it had. This means where the Franks got their customs, their law and their faith from.
 
-Three traditions in the Frankish kingdom:
-- Tradition | Example in the Frankish kingdom
-- Roman | Latin as the language of Church and administration; bishops' seats in Roman towns; Roman law for the Roman population
-- Christian | baptism of the king, bishops as advisers, monasteries and mission
-- Germanic | the king as war leader, followers, tribal law such as the Salic Law
+The Franks came from the Germanic world. In Gaul, roughly today's France and Belgium, they took over many things from the Romans because these worked well. They also became Christians.
 
-So the Franks were no longer Romans and no longer simple Germanic peoples. They were something new.
+What in the Frankish kingdom came from where? The table gives examples for each of the three roots.
+
+Three roots of the Frankish kingdom:
+- Root | Example in the Frankish kingdom
+- Roman | Latin as the language of Church and administration; bishops' seats (places from which a bishop leads the Church) in Roman towns; Roman law for the Roman population
+- Christian | baptism of the king; bishops as advisers; monasteries (houses for monks or nuns) and mission (winning people for the faith)
+- Germanic | the king as war leader; followers, that is, men who serve him and fight for him; the tribe's own law, such as the Salic Law
+
+Because the Franks combined all three roots, they were not Romans, but they were no longer the same as other Germanic peoples either. They were something new.
 
 - Exercise `gross-wurzeln` (below)
 
 ### From the Merovingians to the Carolingians
 
-After Clovis, his successors often divided the kingdom among their sons. There was a lot of quarrelling. In time the kings no longer ruled in the divided kingdoms. Their chief officials, the **mayors of the palace**, did. One of them, Charles Martel, defeated an Arab army from Spain at Tours and Poitiers in 732. His son Pippin wanted to be king himself.
+**The kings lose power.** After Clovis, the kings often divided the kingdom among their sons. That led to much quarrelling, and little by little the kings grew weaker. In the end their chief officials, the **mayors of the palace**, ruled the divided kingdoms.
 
-In 751 Pippin had himself raised to be king, with the pope's agreement. The pope needed protection from the Lombards in Italy. Saint **Boniface**, as missionary and bishop, had strengthened the Church in the Frankish kingdom and tied it closely to Rome. Pippin protected the pope and got his blessing. The new royal family is called the **Carolingians**, after Charles Martel and later Charlemagne.
+**A new family rises.** One of these mayors was Charles Martel. In 732, at Tours and Poitiers, he defeated an Arab army that had come from Spain. The victory won his family great respect.
+
+**Pippin wants to be king.** Charles Martel's son Pippin was mayor of the palace too. He ruled, but the king was a Merovingian. Pippin wanted the title to go with his power. Because the Merovingians were seen as the rightful kings, he needed a good justification. So he asked for the agreement of the **pope**, the bishop of Rome and head of the Church in the west.
+
+**The pope needs help.** The pope was threatened by the **Lombards**, a Germanic people who ruled in Italy. He was looking for a strong protector. The Franks were an obvious choice: the missionary and bishop **Boniface** had strengthened the Church in the Frankish kingdom and tied it closely to Rome.
+
+**Both sides gain.** In 751 Pippin had himself raised to be king, with the pope's agreement. Later he also received the pope's blessing and protected him from the Lombards. The new royal family is called the **Carolingians**, after Charles Martel and Charlemagne, Pippin's son.
 
 - **Mayor of the palace**: The chief official at the court of the Frankish kings. Later he held the real power.
 
 - **Carolingians**: The royal family of the Franks after the Merovingians, from Pippin into the 10th century.
 
+What is the pope said to have answered? The **Royal Frankish Annals** tell of it. Annals are reports that record year by year what happened.
+
+The question to the pope was: is it good for kings to have no power? The answer was, in short: whoever holds the power should also be called king.
+
 > The pope sent word to Pippin that it was better to call the man king who held the power than the one who stayed without royal power.
 >
 > – Royal Frankish Annals (revised version), Entry for the year 749, after 800
 
+Who tells this, when and why? The source card answers these questions. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose to pass something on to later readers).
+
 Source card for the Royal Frankish Annals:
 - Question | Answer
-- What? | An entry on the request to the pope whether Pippin may become king
+- What? | An entry about how the pope was asked whether Pippin should become king
 - Who? | An unknown clergyman at the court of the Carolingians
 - When? | after 800, more than 50 years after the events (revised version)
 - For whom? | For the court and the clergy of the kingdom
-- Why? | The text is meant to show that Pippin became king with the pope's blessing. It justifies the Carolingians.
-- Unintentional or intentional? | Intentional: written on purpose, later and from the point of view of the winners
+- Why? | The text is meant to show that Pippin became king rightly, because the pope agreed. In this way it justifies the Carolingians.
+- Unintentional or intentional? | Intentional (written to pass something on): later and from the point of view of the winners
 
 ### Practise
 
@@ -94,30 +112,34 @@ Source card for the Royal Frankish Annals:
 
 The key question was: **What was left of the Roman Empire when it fell apart in the west, and who carried it on?**
 
-Answer: a lot was left. Latin, towns, bishops and knowledge of administration lived on. The Franks carried it on and joined it with Germanic law and the Catholic faith. An empire like the Roman one did not appear again, but the Franks made themselves heirs of parts of it.
+Much of the Roman Empire was left, although the emperor in the west had gone. Latin, towns, bishops and the knowledge of how to run a country were still there.
+
+The Franks carried this heritage on because it helped them to rule. They joined it with their Germanic law and the Catholic faith. They did not rebuild the Roman Empire, but they took over parts of it.
 
 - Exercise `gross-urteil-belege` (below)
 
 - Exercise `gross-urteil-art` (below)
 
+- Exercise `gross-lage-750` (below)
+
 ### Exercise gross-wurzeln
 
-- Task: The Salic Law recorded how the Franks settled disputes. Which tradition does it belong to?
+- Task: In the Salic Law the Franks wrote down, in Latin, how they settled disputes by their own law. Which root does this law come from?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The Roman tradition – It is written in Latin, but it contains Frankish law.
-  - ✓ The Germanic tradition – It recorded the tribal law of the Franks, written down in Latin.
-  - ✗ The Christian tradition – It regulates compensation and disputes, not faith.
-- Solution: The Germanic tradition
-- Explanation: The example shows the mixture: Germanic law in Latin writing.
+  - ✗ The Roman root – The language is Roman, but the law in it is that of the Franks.
+  - ✓ The Germanic root – Yes. It is the Franks' own law, written down in Latin.
+  - ✗ The Christian root – It regulates compensation and disputes, not faith.
+- Solution: The Germanic root
+- Explanation: The example shows the mixture: Germanic law, written in the language of the Romans.
 - Link: [../?via=tutor#gross-wurzeln](../?via=tutor#gross-wurzeln)
 
 ### Exercise gross-wurzeln-zuordnen
 
-- Task: Match each example to the tradition it comes from.
+- Task: Match each example to the root it comes from.
 - Answer format: match each item on the left with one on the right
-- Solution: A bishop's seat in a Roman town – Roman; The mission of Boniface – Christian; King as war leader – Germanic
-- Explanation: Towns and Latin come from the Roman Empire, mission from Christianity, the war-king from the Germanic world.
+- Solution: Latin as the language of administration – Roman; The mission of Boniface – Christian; King as war leader – Germanic
+- Explanation: Latin comes from the Roman Empire and mission from Christianity. The king leading the army himself comes from the Germanic world.
 - Link: [../?via=tutor#gross-wurzeln-zuordnen](../?via=tutor#gross-wurzeln-zuordnen)
 
 ### Exercise gross-reihenfolge
@@ -125,54 +147,55 @@ Answer: a lot was left. Latin, towns, bishops and knowledge of administration li
 - Task: Put the development in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Clovis founds the Frankish kingdom, 2. Mayors of the palace run the government, 3. Pippin becomes king with the pope's agreement
-- Explanation: First Clovis (481), then the time of the mayors, then Pippin (751).
+- Explanation: First Clovis ruled (from 481). Later the kings grew weak and the mayors of the palace governed. In 751 the mayor Pippin became king himself.
 - Link: [../?via=tutor#gross-reihenfolge](../?via=tutor#gross-reihenfolge)
 
 ### Exercise gross-pippin
 
-- Task: Pippin already held the power. Why did he still ask for the pope's agreement?
+- Task: Pippin was already ruling as mayor of the palace. Why did he still ask for the pope's agreement when he wanted to be king?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The pope was then running the Frankish kingdom for the kings. – That was done by the mayors of the palace, not by the pope.
-  - ✓ It was meant to justify his claim to the royal title before the Franks. – Yes, the pope's agreement turned power into an accepted kingship.
+  - ✓ It was meant to justify his claim to the royal title before the Franks. – Yes. Because the pope agreed, the Franks could accept Pippin as king more easily.
   - ✗ The pope was to give him an army against the Merovingians. – The pope had no army. He himself needed protection from the Lombards.
-  - ✗ Only the pope was allowed to depose kings in Gaul at that time. – The pope had no such right. It was a means of justification.
+  - ✗ Only the pope was allowed to depose kings in Gaul at that time. – The pope had no such right. His agreement was meant to justify Pippin's step.
 - Solution: It was meant to justify his claim to the royal title before the Franks.
-- Explanation: Whoever founds a new rule needs agreement that convinces others.
+- Explanation: Whoever wants to become the new king must convince others that it is right. The pope's agreement helped Pippin to do that.
 - Link: [../?via=tutor#gross-pippin](../?via=tutor#gross-pippin)
 
 ### Exercise gross-quelle
 
-- Task: The annals tell that the pope approved of Pippin's kingship. Why is care needed?
+- Task: The Royal Frankish Annals report that the pope was in favour of Pippin becoming king. Why must we treat this report with care?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The text was revised later by supporters of the Carolingians. – Yes: the winners often write the history.
-  - ✗ Pippin wrote the text himself. – That is not recorded. A clergyman at the court wrote it.
-  - ✗ Annals contain only invented stories as a rule. – Annals contain much that is right, but they have an aim.
+  - ✗ The text comes from opponents of the Carolingians who wanted to harm Pippin. – No. It was written at the court of the Carolingians and justifies them.
+  - ✗ The text was written down in 749 by a messenger of the pope. – No. The entry belongs to the year 749, but this version was not written until after 800.
+  - ✓ The text was revised later by supporters of the Carolingians. – Yes. The supporters of the Carolingians wanted to show that Pippin became king rightly.
 - Solution: The text was revised later by supporters of the Carolingians.
-- Explanation: A source is useful when you know its aim.
+- Explanation: Even a source with an aim is useful when you know what that aim is.
 - Link: [../?via=tutor#gross-quelle](../?via=tutor#gross-quelle)
 
 ### Exercise gross-jahre
 
-- Task: Clovis became king in 481, Pippin in 751. How many years lay between the two accessions?
+- Task: Clovis became king in 481. How many years later did Pippin, the mayor of the palace, become king with the pope's agreement?
 - Answer format: type a number (years)
 - Solution: 270 years
-- Explanation: 751 minus 481 is 270 years. The Frankish kingdom had existed a long time when the Carolingians came.
+- Explanation: Pippin became king in 751. 751 minus 481 is 270 years. So the Frankish kingdom had existed for a long time when the Carolingians became kings.
 - Typical mistakes and what the app says:
-  - 1232: You added. You have to subtract 481 from 751.
+  - 268: You used the year under which the annals report the question to the pope. Pippin became king only after that.
+  - 251: You used Charles Martel's victory. The question is when Pippin became king.
 - Link: [../?via=tutor#gross-jahre](../?via=tutor#gross-jahre)
 
 ### Exercise gross-urteil-belege
 
-- Task: Which pieces of evidence support the answer “A lot was kept”? Choose all.
+- Task: Someone says about the time after 476, “Much of the Roman Empire was kept.” Which pieces of evidence support this? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Bishops kept sitting in the Roman towns. – Yes, they helped with administration.
-  - ✗ The Western Roman Empire went on unchanged. – No, the emperor in the west was gone.
-  - ✓ Latin stayed the language of the Church and of writing. – Yes, Clovis's court also used Roman scribes.
+  - ✓ Bishops kept sitting in the Roman towns. – Yes. The Roman towns remained seats of bishops.
+  - ✗ An emperor in the west went on appointing the officials. – No, after 476 there was no emperor in the west any more.
+  - ✓ Latin stayed the language of the Church and of writing. – Yes. Even the Franks' own law was written down in Latin.
 - Solution: Bishops kept sitting in the Roman towns.; Latin stayed the language of the Church and of writing.
-- Explanation: The evidence shows continuity next to the break.
+- Explanation: The evidence shows that some things ended and others carried on.
 - Link: [../?via=tutor#gross-urteil-belege](../?via=tutor#gross-urteil-belege)
 
 ### Exercise gross-urteil-art
@@ -180,9 +203,22 @@ Answer: a lot was left. Latin, towns, bishops and knowledge of administration li
 - Task: Which answer fits the key question best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The Roman Empire vanished completely in 476, and the Franks started from nothing. – Latin, Church and towns speak against this.
-  - ✗ The Roman Empire stayed whole because the Franks became Romans themselves. – The Franks stayed Franks and mixed Roman things with their own.
-  - ✓ The Roman Empire lived on in parts: the Franks carried it on and mixed in new things. – That is a reasoned answer with evidence.
-- Solution: The Roman Empire lived on in parts: the Franks carried it on and mixed in new things.
-- Explanation: A verdict gives its reasons.
+  - ✗ Nothing of the Roman Empire was left because the Franks kept only their own customs. – Latin, Church and towns speak against this.
+  - ✗ The Roman Empire lived on as a whole because the Franks in Gaul became Romans. – The Franks stayed Franks and mixed Roman things with their own.
+  - ✓ Parts of the Roman Empire lived on because the Franks took them over and added things of their own. – Yes. This answer fits what Latin, the Church and the towns show.
+- Solution: Parts of the Roman Empire lived on because the Franks took them over and added things of their own.
+- Explanation: A good verdict answers the key question and gives reasons that fit the evidence.
 - Link: [../?via=tutor#gross-urteil-art](../?via=tutor#gross-urteil-art)
+
+### Exercise gross-lage-750
+
+- Task: Describe in your own words what the situation of Pippin and of the pope was about 750, and what led the two of them to help each other.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Pippin ruled as mayor of the palace, but the king was a Merovingian. Source: [/nach-rom/grossreich/#erklaerung](../../../nach-rom/grossreich/#erklaerung)
+  - P2 (content) Pippin wanted to be king and needed the pope's agreement to justify this. Source: [/nach-rom/grossreich/#erklaerung](../../../nach-rom/grossreich/#erklaerung)
+  - P3 (content) The pope was threatened by the Lombards and was looking for a protector. Source: [/nach-rom/grossreich/#erklaerung](../../../nach-rom/grossreich/#erklaerung)
+  - P4 (content) You link situation and action with words such as “because” or “so”. Source: [/nach-rom/grossreich/#erklaerung](../../../nach-rom/grossreich/#erklaerung)
+- Model answer: Pippin was mayor of the palace and ruled the Frankish kingdom, but a Merovingian was still king. Pippin wanted to be king himself. Because the Merovingians were seen as the rightful kings, he needed a good justification. So he asked for the pope's agreement. The pope was threatened by the Lombards and needed protection. The Franks were strong, and their Church was closely tied to Rome. So the pope helped Pippin to become king, and Pippin later protected the pope.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#gross-lage-750](../?via=tutor#gross-lage-750)

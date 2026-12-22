@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Frankish Empire a
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,31 +41,49 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Christmas 800: Charlemagne becomes emperor”
 
-Why Charlemagne was crowned emperor by the pope in 800, and what this meant for emperor and pope; with two views of the same event.
+Why Pope Leo III crowned Charlemagne emperor in 800, what both gained from it, and how different sources report it.
 
 ### A Christmas in Rome
 
-After this page you can explain why Charlemagne was crowned emperor in 800 and what this meant for emperor and pope. An **emperor** is the highest ruler over several kingdoms. In the west the last emperor had been removed in 476. In the east, in Constantinople, a Roman emperor still ruled, but since 797 a woman, Irene, held the throne. Some Franks therefore said that the imperial throne was empty.
+After this page you can explain why Charlemagne was crowned emperor in 800 and what this meant for emperor and pope. An **emperor** is the highest ruler over several kingdoms.
 
-Pope Leo III had been attacked in Rome by opponents in 799. He fled to Charlemagne at Paderborn. Charlemagne came to Rome at the end of 800 and restored order.
+**The emperor in the east.** In the west the last emperor had been removed in 476. But in the east, in Constantinople, there were still Roman emperors. Their empire is also called Byzantium.
 
-Interactive: Map about 800: Charlemagne's empire with Italy, the papal territory, Byzantium. Places: Aachen, Paderborn, Rome, Constantinople.
+**A woman on the throne.** Since 797 a woman, Irene, had ruled there. Some Franks did not accept this and therefore said that the imperial throne was empty.
+
+**The pope in trouble.** Pope Leo III had enemies in Rome. In 799 they attacked him violently. He needed protection and fled to Charlemagne at Paderborn.
+
+**Charlemagne as protector.** Charlemagne was the most powerful king in the west, and Italy also belonged to his empire. At the end of 800 he came to Rome to decide who was right in the quarrel between the pope and his enemies.
+
+Who had power then, and where? The map shows it.
+
+Interactive: Map about 800: Charlemagne's empire with Italy, the territory of the pope, Byzantium. Places: Aachen, Paderborn, Rome, Constantinople.
 
 - Exercise `kaiser-wer` (below)
 
 ### Reports of the same coronation
 
-On 25 December 800 the pope put a crown on Charlemagne in St Peter's church in Rome. That is certain. How it is told differs. Here two voices speak. The voices are **invented**. They sum up how the sources present the coronation.
+On 25 December 800 the pope put a crown on Charlemagne in St Peter's church in Rome. That is certain. But it is told in different ways, because each author wanted to stress something different.
+
+First you read two short texts by two speakers. The speakers are **invented**. Their words help you to see quickly how two sources differ. The sources themselves follow afterwards.
 
 **Frankish court clergyman** (invented, based on the Royal Frankish Annals): “The Roman people cried: To Charlemagne, crowned by God, life and victory! That is how it is written in our annals.”
 
 **Roman clergyman** (invented, based on the Book of the Popes): “Our pope crowned Charlemagne with his own hands. That is how it is written in the book about his life.”
 
+The next picture is an account. An **account** is made later: someone who was not there reconstructs or imagines the earlier time, for example a researcher today or a painter centuries afterwards. How did this painter imagine the coronation?
+
 Picture: A pope places a crown on a kneeling ruler in a blue cloak, surrounded by bishops in red robes inside a church. Caption: Account: the coronation of Charlemagne in 800, painted in France around 1455 to 1460, more than 600 years later. The clothes and the church are those of the painter's time.
 
-> The pope put a crown on him, and the whole Roman people cried: To Charlemagne, Augustus (the name of the first Roman emperor, later a title of emperors), crowned by God, great and peace-bringing emperor of the Romans, life and victory! He was now called emperor and Augustus.
+**The Frankish source.** A **source** is evidence from an earlier time that we can learn something from. At Charlemagne's court people wrote down year by year what happened. These yearly reports are called the **Royal Frankish Annals**. They say about the coronation:
+
+> The pope put a crown on him, and the whole Roman people cried: To Charlemagne, Augustus, crowned by God, great and peace-bringing emperor of the Romans, life and victory! He was now called emperor and Augustus.
 >
 > – Royal Frankish Annals, Entry for the year 801 (the annals started the new year at Christmas; 800 by our count), shortly after 800
+
+“Augustus” was the name of the first Roman emperor. Later the name became a title for emperors.
+
+Who is reporting here, and what do they want to show? The source card answers this. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose for later readers).
 
 Source card for the Royal Frankish Annals (coronation):
 - Question | Answer
@@ -71,12 +91,16 @@ Source card for the Royal Frankish Annals (coronation):
 - Who? | An unknown clergyman at the court of the Franks
 - When? | shortly after 800
 - For whom? | For the Frankish court
-- Why? | The text shows: the people of Rome acclaimed Charlemagne as emperor, and God had crowned him.
+- Why? | The writer wanted to show: the people of Rome acclaimed Charlemagne as emperor, and God had crowned him.
 - Unintentional or intentional? | Intentional: written on purpose, from the Frankish point of view
+
+**The Roman source.** In Rome people kept the lives of the popes. This collection is called the **Book of the Popes** (in Latin Liber Pontificalis). It says:
 
 > The pope crowned Charlemagne with his own hand with a very precious crown.
 >
 > – Liber Pontificalis (Life of Leo III), Life of Pope Leo III, shortly after 800
+
+Who is reporting here, and what do they put in the foreground? The source card shows it.
 
 Source card for the Book of the Popes (Liber Pontificalis):
 - Question | Answer
@@ -84,14 +108,22 @@ Source card for the Book of the Popes (Liber Pontificalis):
 - Who? | Roman clergy who kept the lives of the popes
 - When? | shortly after 800
 - For whom? | For the Church of Rome
-- Why? | The text shows: the pope himself crowned Charlemagne with his own hands.
+- Why? | The writers wanted to show: the pope himself crowned Charlemagne with his own hands.
 - Unintentional or intentional? | Intentional: written on purpose, from the point of view of the Church of Rome
+
+**Einhard's view.** Einhard, a scholar at Charlemagne's court, tells something surprising about Charlemagne:
 
 > If he had known the pope's intention beforehand, he would not have gone into the church that day, although it was a high feast.
 >
 > – Einhard, The Life of Charlemagne, chapter 28, about 830
 
-Einhard claims that Charlemagne was surprised by the coronation. Perhaps Charlemagne did not want to look as if he owed the title to the pope. The pope gave Charlemagne the title and protection, and Charlemagne protected the Church. The coronation brought advantages for both sides.
+**Was Charlemagne really surprised?** Nobody knows for sure. Perhaps Charlemagne or Einhard wanted to avoid the impression that Charlemagne owed the title to the pope.
+
+**What did the pope gain?** He had been attacked and needed protection. By crowning him, he tied the most powerful king of the west to himself.
+
+**What did Charlemagne gain?** As emperor he stood above other kings. He now claimed the same rank as the ruler in Constantinople. At the same time he was the protector of the Church.
+
+**What did Constantinople say?** People there saw their state as the only Roman Empire. So at first they did not accept Charlemagne as emperor. That happened only in 812.
 
 ### Practise
 
@@ -109,21 +141,21 @@ Einhard claims that Charlemagne was surprised by the coronation. Perhaps Charlem
 
 ### Exercise kaiser-wer
 
-- Task: Who ruled as the only emperor about 800?
+- Task: Who held the title of emperor before Christmas 800?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Charlemagne, who had been called emperor since 768 – Charlemagne was king until 800, not emperor.
   - ✗ The pope, who as head of the Church was also emperor – The pope was head of the Church, not an emperor.
-  - ✓ The ruler in Constantinople – Yes, the Eastern Roman Empire went on.
-- Solution: The ruler in Constantinople
-- Explanation: Before the coronation there was no emperor in the west, only the one in Constantinople.
+  - ✓ Whoever ruled in Constantinople – Yes, the Eastern Roman Empire went on.
+- Solution: Whoever ruled in Constantinople
+- Explanation: Before the coronation there was no emperor in the west. The title existed only in Constantinople.
 - Link: [../?via=tutor#kaiser-wer](../?via=tutor#kaiser-wer)
 
 ### Exercise kaiser-sicht
 
 - Task: Which view belongs to which voice? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: Frankish court clergyman – The people and God made Charlemagne emperor.; Roman clergyman – The pope crowned Charlemagne with his own hand.; Einhard – Charlemagne would not have entered the church had he known.
+- Solution: Frankish court clergyman – He stresses: the people acclaimed Charlemagne as emperor, crowned by God.; Roman clergyman – He stresses: the pope crowned Charlemagne with his own hand.; Einhard – Charlemagne would not have entered the church if he had known what the pope intended.
 - Explanation: The same event, three views. Each source stresses something different.
 - Link: [../?via=tutor#kaiser-sicht](../?via=tutor#kaiser-sicht)
 
@@ -132,7 +164,7 @@ Einhard claims that Charlemagne was surprised by the coronation. Perhaps Charlem
 - Task: Put the events in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Pope Leo III is attacked in Rome, 2. Leo III seeks help from Charlemagne, 3. Charlemagne comes to Rome, 4. The pope crowns Charlemagne in St Peter's church
-- Explanation: 799 attack, flight to Charlemagne, end of 800 Charlemagne in Rome, Christmas 800 coronation.
+- Explanation: In 799 the pope was attacked and fled to Charlemagne. At the end of 800 Charlemagne came to Rome, and the coronation followed at Christmas 800.
 - Link: [../?via=tutor#kaiser-ablauf](../?via=tutor#kaiser-ablauf)
 
 ### Exercise kaiser-gewinn
@@ -140,12 +172,12 @@ Einhard claims that Charlemagne was surprised by the coronation. Perhaps Charlem
 - Task: What did the coronation bring for Charlemagne and for the pope? Choose all statements that apply.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Charlemagne now claimed a title like that of the emperor in Constantinople. – Yes. But Byzantium accepted him only in 812, and even then as a different kind of ruler.
+  - ✗ From then on the pope was allowed to rule the Frankish kingdom. – No, Charlemagne went on ruling the Frankish kingdom.
+  - ✓ Charlemagne now claimed a title like that of the emperor in Constantinople. – Yes. But Constantinople accepted Charlemagne as emperor only in 812.
+  - ✗ This also made Charlemagne ruler of Constantinople. – No, Irene went on ruling in Constantinople.
   - ✓ The pope gained a powerful protector. – Yes, Charlemagne protected Rome and the Church.
-  - ✗ The pope became emperor. – No, he only placed the crown.
-  - ✗ The Frankish empire became a Roman state with a senate. – The Frankish empire remained a Frankish empire.
 - Solution: Charlemagne now claimed a title like that of the emperor in Constantinople.; The pope gained a powerful protector.
-- Explanation: Both sides gained. A quarrel was also planted over who owed what to whom.
+- Explanation: Both sides had an advantage. At the same time a quarrel could arise: who owed their office to whom?
 - Link: [../?via=tutor#kaiser-gewinn](../?via=tutor#kaiser-gewinn)
 
 ### Exercise kaiser-irene
@@ -153,11 +185,11 @@ Einhard claims that Charlemagne was surprised by the coronation. Perhaps Charlem
 - Task: Why could Franks say in 800 that the imperial throne in Constantinople was empty?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A woman ruled there, and some Franks did not accept that. – Yes, this let people explain Charlemagne's title as filling a gap.
-  - ✗ The emperor in Constantinople had died in 800. – It was no death. Irene had ruled since 797.
+  - ✗ The emperor in Constantinople had died in 800. – Nobody had died in Constantinople then. Irene had ruled since 797.
   - ✗ The pope had deposed the emperor in the east. – The pope had no power to do so.
+  - ✓ A woman ruled there, and some Franks did not accept that. – Yes. That way people could say that Charlemagne was taking an empty place.
 - Solution: A woman ruled there, and some Franks did not accept that.
-- Explanation: The question of who was the rightful emperor was also a matter of point of view.
+- Explanation: People had different views on who was the rightful emperor.
 - Link: [../?via=tutor#kaiser-irene](../?via=tutor#kaiser-irene)
 
 ### Exercise kaiser-annalen
@@ -177,5 +209,5 @@ Einhard claims that Charlemagne was surprised by the coronation. Perhaps Charlem
   - ✓ Charlemagne did not want to look as if he owed the title to the pope. – Yes, Einhard wrote 30 years later and wanted to honour Charlemagne.
   - ✗ Einhard was in St Peter's and saw it himself. – That is not recorded. He wrote decades later.
 - Solution: Charlemagne did not want to look as if he owed the title to the pope.
-- Explanation: A source can shape a picture that is useful to its author.
+- Explanation: An author can tell an event in the way that serves his purpose.
 - Link: [../?via=tutor#kaiser-einhard](../?via=tutor#kaiser-einhard)

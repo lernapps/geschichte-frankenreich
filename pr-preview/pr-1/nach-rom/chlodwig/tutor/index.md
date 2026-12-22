@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Das Frankenrei
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,9 +45,11 @@ Wie Chlodwig die Franken zu einem Reich machte, sich taufen ließ und warum das 
 
 ### Ein kleines Reich wird größer
 
-Nach dieser Seite kannst du beschreiben, wie Chlodwig sein Reich vergrößerte und warum seine Taufe um 500 so wichtig war. Die **Franken** waren ein germanisches Volk am Rhein und in Nordgallien (heute Frankreich und Belgien). Chlodwig war König der Salischen Franken, also eines Teils der Franken. Er gehörte zur Familie der **Merowinger**, die nach einem Vorfahren Merowech heißt.
+Die **Franken** waren ein germanisches Volk. Sie lebten am Rhein und im Norden von **Gallien**. So hieß ein Land, das ungefähr dem heutigen Frankreich und Belgien entspricht. Ein Teil von ihnen hieß Salische Franken. Ihr König war **Chlodwig**. Er stammte aus der Familie der **Merowinger**, die nach einem Vorfahren namens Merowech heißt.
 
-Schalte die Stände der Karte um. Was kommt jedes Mal dazu?
+Nach dieser Seite kannst du beschreiben, wie Chlodwig sein Reich vergrößerte und warum seine Taufe um 500 so wichtig war.
+
+Wie wuchs Chlodwigs Reich? Das zeigt die Karte. Schalte zwischen den drei Jahren um: Was kommt jedes Mal dazu?
 
 Interaktiv: Karte in drei Ständen. 481: Reich Chlodwigs um Tournai, südlich davon das römische Restreich des Syagrius. Um 500: Chlodwig hat Nordgallien und Teile Alemanniens gewonnen; Reims, Soissons, Zülpich. 511: dazu Aquitanien; Paris, Vouillé, Toulouse.
 
@@ -53,30 +57,42 @@ Interaktiv: Karte in drei Ständen. 481: Reich Chlodwigs um Tournai, südlich da
 
 ### Die Taufe
 
-Die meisten Germanen im Römischen Reich waren Christen einer anderen Richtung, den **Arianern**. Die Bevölkerung Galliens war aber **katholisch**, wie die römische Kirche. Chlodwig ließ sich um 500 katholisch taufen, wahrscheinlich in Reims durch Bischof Remigius. Seine Frau Chrodechild, eine Burgunderin, war schon katholisch. Chlodwig sicherte sich so die Unterstützung der Bischöfe und der römischen Bevölkerung. Sie kannten sich mit Verwaltung und Schrift aus.
+**Zwei Arten von Christen.** Die meisten Germanen, die schon Christen waren, waren **Arianer**. Sie glaubten, dass Jesus unter Gott, dem Vater, steht. Die Menschen in Gallien waren dagegen meist **katholisch**: Sie glaubten wie die Kirche in Rom, dass Jesus dem Vater gleich ist.
 
-Wann genau die Taufe war, wissen wir nicht: Die Forschung nennt Jahre zwischen 497 und 508. Darum schreibt man „um 500“.
+**Kriege und Gegner.** Chlodwig vergrößerte sein Reich durch Kriege. 486 besiegte er den Römer Syagrius. Außerdem gewann er Land von den Alemannen, einem germanischen Volk. 507 besiegte er bei Vouillé die **Westgoten**. Dieses germanische Volk herrschte in Spanien und im Südwesten Galliens. Die Westgoten waren Arianer und Chlodwigs Gegner.
 
-- **Merowinger**: Die Königsfamilie der Franken von Chlodwig bis 751. Sie ist nach dem Ahnherrn Merowech benannt.
+**Die Taufe.** Um 500 ließ sich Chlodwig katholisch taufen, wahrscheinlich in Reims durch den Bischof Remigius. Ein **Bischof** leitet die Kirche einer Stadt und ihres Umlands. Chlodwigs Frau Chrodechild, eine Königstochter aus dem Volk der Burgunder, war schon katholisch. Sie wollte, dass auch ihr Mann an ihren Gott glaubte.
 
-Bild: Mittelalterliche Buchmalerei: Ein nackter gekrönter Mann steht im Taufbecken, ein Bischof mit Mitra und Stab segnet ihn, links stehen Männer in langen Gewändern, oben schwebt eine Taube. Bildunterschrift: Darstellung: Die Taufe Chlodwigs, gemalt im 14. Jahrhundert, rund 800 Jahre nach dem Ereignis.
+**Warum war das klug?** Chlodwig herrschte nun über viele Römer. Sie und ihre Bischöfe konnten einen König mit demselben Glauben leichter anerkennen. Die Bischöfe konnten ihrerseits auf einen König hoffen, der ihre Kirchen schützte. Ihre Hilfe war wertvoll, weil sie lesen, schreiben und verwalten konnten. Andere germanische Könige waren Arianer. Auch in ihren Reichen konnte der katholische Chlodwig deshalb bei Katholiken auf Unterstützung hoffen.
+
+**Wann war die Taufe?** Das wissen wir nicht genau. Die Forschung nennt Jahre zwischen 497 und 508. Darum schreibt man „um 500“.
+
+- **Merowinger**: Die Königsfamilie der Franken von Chlodwig bis 751. Sie ist nach ihrem Vorfahren Merowech benannt.
+
+Wie stellte man sich die Taufe später vor, und was erzählte man darüber? Das Bild und die Textstelle stammen beide aus einer Zeit lange nach Chlodwig. Der Bischof Gregor von Tours berichtet, was Chlodwig vor einer Schlacht gebetet haben soll.
+
+Bild: Mittelalterliche Buchmalerei: Ein nackter gekrönter Mann steht im Taufbecken, ein Bischof mit Mitra und Stab segnet ihn, links stehen Männer in langen Gewändern, oben schwebt eine Taube. Bildunterschrift: Späteres Bild: Die Taufe Chlodwigs, gemalt im 14. Jahrhundert, rund 800 Jahre nach dem Ereignis.
 
 > Jesus Christus, von dem Chrodechild sagt, du seist der Sohn des lebendigen Gottes: Wenn du mir den Sieg über diese Feinde gibst, will ich an dich glauben und mich in deinem Namen taufen lassen. Denn ich habe meine Götter gerufen, und sie haben mir nicht geholfen.
 >
 > – Gregor von Tours, Zehn Bücher Geschichten, Buch 2, Kapitel 30, um 590
 
+Wer erzählt das, wann und warum? Diese Fragen beantwortet das Quellenkärtchen. Die letzte Zeile fragt, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gedacht) oder eine **Tradition** (absichtlich für spätere Leser geschrieben).
+
 Quellenkärtchen zu Gregor von Tours:
 - Frage | Antwort
-- Was? | Zwei Stellen aus einer Geschichte der Franken: Chlodwigs Gebet vor der Schlacht und seine Taufe
+- Was? | Eine Stelle aus einer Geschichte der Franken: Chlodwigs Gebet in der Schlacht
 - Wer? | Gregor, Bischof von Tours in Gallien
 - Wann? | um 590, fast 90 Jahre nach Chlodwigs Taufe
 - Für wen? | Für Geistliche und gebildete Leser im Frankenreich
-- Warum? | Gregor wollte zeigen, dass Gott dem rechtgläubigen Chlodwig half. Er war selbst Bischof.
+- Warum? | Gregor war selbst katholischer Bischof. Er wollte zeigen, dass Gott dem rechtgläubigen Chlodwig half, also dem König mit dem richtigen Glauben.
 - Überrest oder Tradition? | Tradition: absichtlich geschrieben, lange nach den Ereignissen
 
 ### Was verrät uns Gregor?
 
-Gregor schreibt, Chlodwig habe im Kampf gegen die Alemannen, ein anderes germanisches Volk, so gebetet. Das Gebet richtet sich an Jesus Christus, von dem seine Frau Chrodechild ihm erzählt hatte. Er habe gesiegt und sich danach taufen lassen. Das ist eine Geschichte mit Absicht: Sie zeigt, dass der christliche Gott stärker ist als die alten Götter. Gregor war Bischof und schrieb fast 90 Jahre später. Sicher ist nur: Chlodwig wurde katholisch, und das war politisch klug. Ob er wirklich so gebetet hat, wissen wir nicht.
+Gregor erzählt: Im Kampf gegen die Alemannen, ein anderes germanisches Volk, drohte Chlodwig zu verlieren. In dieser Not betete er zu Jesus Christus, von dem ihm seine Frau Chrodechild erzählt hatte. Er siegte und ließ sich danach taufen.
+
+Gregor erzählt das mit einer Absicht: Die Geschichte soll zeigen, dass der christliche Gott stärker ist als die alten Götter. Außerdem war Gregor Bischof und schrieb fast 90 Jahre nach der Taufe. Ob Chlodwig wirklich so gebetet hat, wissen wir deshalb nicht. Sicher ist: Chlodwig wurde katholisch, und das war politisch klug.
 
 ### Üben
 
@@ -94,14 +110,14 @@ Gregor schreibt, Chlodwig habe im Kampf gegen die Alemannen, ein anderes germani
 
 ### Aufgabe chlodwig-zuwachs
 
-- Aufgabe: Was kam zwischen dem Stand um 500 und dem Stand 511 dazu?
+- Aufgabe: Welches Gebiet gewann Chlodwig zwischen um 500 und 511?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Land der Ostgoten – Die Ostgoten herrschten in Italien und blieben unabhängig.
+  - ✗ Das Land der Ostgoten – Die Ostgoten herrschten in Italien. Ihr Land gehörte nicht zu Chlodwigs Reich.
   - ✓ Aquitanien im Südwesten – Ja, nach dem Sieg über die Westgoten bei Vouillé.
   - ✗ Burgund im Südosten – Burgund kam erst später zum Frankenreich, unter Chlodwigs Söhnen.
 - Lösung: Aquitanien im Südwesten
-- Erklärung: Die Karte zeigt, dass das Reich nach Südwesten wuchs.
+- Erklärung: Nach dem Sieg über die Westgoten wuchs das Reich nach Südwesten.
 - Link: [../?via=tutor#chlodwig-zuwachs](../?via=tutor#chlodwig-zuwachs)
 
 ### Aufgabe chlodwig-reihenfolge
@@ -109,32 +125,32 @@ Gregor schreibt, Chlodwig habe im Kampf gegen die Alemannen, ein anderes germani
 - Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge, das Früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Chlodwig wird König der Salischen Franken, 2. Chlodwig besiegt den Römer Syagrius, 3. Chlodwig lässt sich katholisch taufen, 4. Chlodwig besiegt die Westgoten bei Vouillé
-- Erklärung: 481 König, 486 Syagrius, um 500 Taufe, 507 Vouillé.
+- Erklärung: 481 wurde Chlodwig König, 486 besiegte er Syagrius, um 500 ließ er sich taufen, 507 siegte er bei Vouillé.
 - Link: [../?via=tutor#chlodwig-reihenfolge](../?via=tutor#chlodwig-reihenfolge)
 
 ### Aufgabe chlodwig-gruende
 
-- Aufgabe: Warum war die Taufe für Chlodwig klug? Wähle alle Gründe.
+- Aufgabe: Was sprach für Chlodwig dafür, sich katholisch taufen zu lassen? Wähle alle Gründe.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die katholischen Bischöfe und die römische Bevölkerung Galliens unterstützten ihn. – Ja, sie waren für die Verwaltung wichtig.
-  - ✓ Seine Frau Chrodechild war schon katholisch. – Ja, sie drängte ihn laut Gregor zur Taufe.
-  - ✗ Die Westgoten, seine Gegner, waren schon katholisch. – Nein, die Westgoten waren Arianer. Das trennte sie von den Katholiken in Gallien.
-  - ✓ Andere Germanenkönige waren Arianer, er hob sich von ihnen ab. – Ja, so gewann er Verbündete im Kampf gegen sie.
-- Lösung: Die katholischen Bischöfe und die römische Bevölkerung Galliens unterstützten ihn.; Seine Frau Chrodechild war schon katholisch.; Andere Germanenkönige waren Arianer, er hob sich von ihnen ab.
-- Erklärung: Die Taufe sicherte Unterstützung. Sie war eine Entscheidung mit politischem Nutzen.
+  - ✓ Die katholischen Bischöfe und die Römer in Gallien konnten ihn so leichter unterstützen. – Ja. Ihre Hilfe war wichtig, weil sie lesen, schreiben und verwalten konnten.
+  - ✓ Seine Frau Chrodechild war schon katholisch. – Ja. Sie wollte, dass ihr Mann an ihren Gott glaubte.
+  - ✗ Die Westgoten, seine Gegner, waren schon katholisch. – Nein, die Westgoten waren Arianer. Ihr Glaube unterschied sie von den meisten Menschen in Gallien.
+  - ✓ Andere germanische Könige waren Arianer, er konnte sich von ihnen abheben. – Ja. So konnte er bei den Katholiken in ihren Reichen auf Unterstützung hoffen.
+- Lösung: Die katholischen Bischöfe und die Römer in Gallien konnten ihn so leichter unterstützen.; Seine Frau Chrodechild war schon katholisch.; Andere germanische Könige waren Arianer, er konnte sich von ihnen abheben.
+- Erklärung: Die Taufe brachte Chlodwig Unterstützung. Seine Entscheidung nützte ihm deshalb auch politisch.
 - Link: [../?via=tutor#chlodwig-gruende](../?via=tutor#chlodwig-gruende)
 
 ### Aufgabe chlodwig-quelle
 
-- Aufgabe: Was sagt Gregors Text sicher über die Zeit Chlodwigs aus?
+- Aufgabe: Gregor, ein Bischof, erzählt fast 90 Jahre nach Chlodwigs Taufe, was Chlodwig in der Schlacht gebetet haben soll. Was kann man seinem Text sicher entnehmen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wie man die Taufe später in der Kirche erzählte und deutete. – Das lässt sich sicher sagen. Der Text zeigt die Sicht eines Bischofs.
   - ✗ Genau die Worte, die Chlodwig vor der Schlacht sprach. – Das wissen wir nicht. Gregor war nicht dabei und schrieb fast 90 Jahre später.
-  - ✗ Den genauen Tag, an dem Chlodwig getauft wurde. – Gregor nennt kein Jahr. Die Forschung nennt Jahre zwischen 497 und 508.
-- Lösung: Wie man die Taufe später in der Kirche erzählte und deutete.
-- Erklärung: Eine Tradition sagt viel über die Absicht ihres Verfassers, aber nicht automatisch, wie es wirklich war.
+  - ✓ Wie ein Bischof später den Weg zur Taufe erzählte und deutete. – Das lässt sich sicher sagen. Der Text zeigt die Sicht eines Bischofs.
+  - ✗ Den genauen Tag, an dem Chlodwig getauft wurde. – Den Tag kennen wir nicht. Selbst beim Jahr ist sich die Forschung unsicher: Sie nennt Jahre zwischen 497 und 508.
+- Lösung: Wie ein Bischof später den Weg zur Taufe erzählte und deutete.
+- Erklärung: Eine Tradition verrät viel darüber, was ihr Verfasser zeigen wollte. Wie es wirklich war, verrät sie nicht ohne Weiteres.
 - Link: [../?via=tutor#chlodwig-quelle](../?via=tutor#chlodwig-quelle)
 
 ### Aufgabe chlodwig-gregor
@@ -142,21 +158,21 @@ Gregor schreibt, Chlodwig habe im Kampf gegen die Alemannen, ein anderes germani
 - Aufgabe: Gregor von Tours war bei der Taufe Chlodwigs in Reims dabei und erzählt sie als Augenzeuge.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Gregor wurde erst Jahrzehnte nach Chlodwigs Tod geboren und schrieb um 590.
+- Erklärung: Gregor war kein Augenzeuge: Er wurde erst Jahrzehnte nach Chlodwigs Tod geboren und schrieb um 590.
 - Link: [../?via=tutor#chlodwig-gregor](../?via=tutor#chlodwig-gregor)
 
 ### Aufgabe chlodwig-sicher
 
-- Aufgabe: Was ist bei der Taufe Chlodwigs sicher, was Gregors Deutung, was nicht überliefert? Ordne zu.
+- Aufgabe: Gregor erzählt von Chlodwigs Gebet, Sieg und Taufe. Was ist sicher, was ist Gregors Deutung, und was weiß man nicht? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Chlodwig wurde katholisch. – sicher; Der christliche Gott gab Chlodwig den Sieg. – Gregors Deutung; Die Worte seines Gebets vor der Schlacht – nicht überliefert
-- Erklärung: Sicher ist, dass Chlodwig katholisch wurde. Dass Gott den Sieg gab, ist die Deutung eines Bischofs. Den Wortlaut kennen wir nicht.
+- Lösung: Chlodwig wurde katholisch. – sicher; Der christliche Gott gab Chlodwig den Sieg. – Gregors Deutung; Die Worte seines Gebets vor der Schlacht – unbekannt
+- Erklärung: Sicher ist, dass Chlodwig katholisch wurde. Dass Gott ihm den Sieg gab, ist die Deutung eines Bischofs. Was Chlodwig wirklich betete, weiß man nicht.
 - Link: [../?via=tutor#chlodwig-sicher](../?via=tutor#chlodwig-sicher)
 
 ### Aufgabe chlodwig-kaertchen
 
-- Aufgabe: Gregors Text ist eine Quelle. Ordne die Fragen des Kärtchens den Antworten zu.
+- Aufgabe: Gregors Text über Chlodwigs Gebet ist eine Quelle. Ordne jeder Frage des Quellenkärtchens die passende Antwort zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Wer? – Gregor, Bischof von Tours; Wann? – um 590, etwa 80 Jahre später; Warum? – Er wollte die Hilfe Gottes für den rechtgläubigen König zeigen.
-- Erklärung: Das Kärtchen hilft zu fragen, wer schreibt, wann und mit welcher Absicht.
+- Lösung: Wer? – Gregor, Bischof von Tours; Wann? – um 590, fast 90 Jahre nach der Taufe; Warum? – Er wollte zeigen, dass Gott dem rechtgläubigen König half.
+- Erklärung: Das Kärtchen hilft dir zu fragen: Wer schreibt, wann und mit welcher Absicht?
 - Link: [../?via=tutor#chlodwig-kaertchen](../?via=tutor#chlodwig-kaertchen)

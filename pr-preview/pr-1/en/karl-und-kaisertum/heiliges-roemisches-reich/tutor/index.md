@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Frankish Empire a
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,29 +41,45 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “From Charlemagne to Otto: the Holy Roman Empire”
 
-How Charlemagne's empire was divided in 843 and how the Holy Roman Empire arose under Otto the Great in 962, why it was tied to the emperorship, and what it still means today.
+How Charlemagne's empire was divided, how the Holy Roman Empire arose under Otto the Great, what it had to do with the emperorship, and how Charlemagne is remembered today.
 
 ### An empire is divided
 
-After this page you can explain how the Holy Roman Empire arose under Otto the Great and why it was tied to the emperorship. After Charlemagne's son Louis, his sons quarrelled, among them Lothair. In 843 they divided the empire into three parts in the Treaty of Verdun. Switch between the stages of the map.
+After this page you can explain how the Holy Roman Empire arose under Otto the Great and why it was tied to the emperorship.
 
-Interactive: Map in two stages. 843: West Frankish kingdom, Middle kingdom and East Frankish kingdom. 962: West Frankish kingdom, Kingdom of Burgundy and the empire of Otto I with East Francia and Italy.
+**One heir.** When Charlemagne died, only one of his sons, Louis, was still alive. So Louis inherited the whole empire.
+
+**A quarrel over the inheritance.** It was the custom among the Franks for several sons to share the inheritance. Louis had several sons, among them Lothair. They quarrelled because each wanted as large a part as possible.
+
+**The division.** In 843 they reached an agreement in the Treaty of Verdun and divided the empire into three parts.
+
+What did the divided empire look like, and what had changed by 962? Switch between the two years on the map. In 962 there was also the Kingdom of **Burgundy**, a smaller kingdom of its own, between the large ones.
+
+Interactive: Two maps. 843: West Frankish kingdom, Middle kingdom and East Frankish kingdom. 962: West Frankish kingdom, Kingdom of Burgundy and the empire of Otto I with East Francia and Italy.
 
 - Exercise `hrr-teilung` (below)
 
 ### Otto becomes emperor
 
-In the East Frankish kingdom the Carolingians died out. From about 924 to 962 the west had no emperor. From 919 the dukes elected kings from Saxony. The second of them, Otto I, defeated the Hungarians at the Lechfeld in 955; they kept raiding the land. According to Widukind the army proclaimed him emperor there. In 962 the pope crowned him **emperor** in Rome. In doing so Otto took up where Charlemagne had left off and became protector of the Church.
+**The East Frankish kingdom.** There the Carolingians died out. So the dukes, the most powerful lords of the country, elected the king. From 919 the kings came from Saxony. From about 924 to 962 there was also no emperor in the west.
 
-This is how the empire arose that was later called the **Holy Roman Empire**. “Roman” because of the imperial title, which took up where ancient Rome had left off. “Holy” was added later, first under Emperor Frederick Barbarossa: the emperor stressed that his office came from God. The empire lasted until 1806.
+**Victory over the Hungarians.** The Hungarians kept raiding and plundering the land. The second king from Saxony, Otto I, defeated them at the Lechfeld in 955. The victory won him great respect. The monk Widukind reports that the army proclaimed Otto emperor there.
+
+**The coronation.** Later the pope was under pressure in Italy and called Otto to help. In 962 he crowned Otto **emperor** in Rome. In doing so Otto took up where Charlemagne had left off. As emperor he was also the protector of the Church.
+
+**The name.** This is how the empire arose that was later called the **Holy Roman Empire**. It was called “Roman” because of the imperial title, which took up where ancient Rome had left off. “Holy” was added later, first under Emperor Frederick I, called Barbarossa (“Redbeard”), who ruled in the 12th century. In this way he stressed that his office came from God. The empire lasted until 1806.
 
 - **Holy Roman Empire**: The empire of the emperors crowned by the pope in Rome, from Otto the Great in 962 to 1806.
 
-- **Emperor**: The highest ruler over several kingdoms. In the west, since Charlemagne, it was a ruler crowned by the pope.
+- **Emperor**: The highest ruler over several kingdoms. In the west, from Charlemagne on, the emperor was crowned by the pope.
+
+This is how Widukind tells what happened after the battle:
 
 > After the victory the army proclaimed the king father of the fatherland and emperor.
 >
 > – Widukind of Corvey, History of the Saxons, book 3, chapter 49, about 968
+
+Widukind's text is a source. A **source** is evidence from an earlier time that we can learn something from. Otto and his successors are called the **Ottonians**. Who was Widukind, and what was his attitude to them? The source card shows it. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose for later readers).
 
 Source card for Widukind of Corvey:
 - Question | Answer
@@ -88,26 +106,34 @@ Source card for Widukind of Corvey:
 
 The key question was: **Was Charlemagne really “the Great”, and why did he become emperor?**
 
-Answer: Charlemagne greatly enlarged the empire and ordered it with counts and royal envoys. For this many called him “the Great”. But he also fought wars by force, and sources such as Alcuin's letter show that this was criticised even then. He became emperor because the pope needed a protector and Charlemagne was powerful. This created the link between emperorship and Church.
+**What speaks for “the Great”.** Charlemagne greatly enlarged his empire. He organised it with counts and royal envoys. So many called him “the Great”.
+
+**What speaks against it.** He fought his wars with violence and forced people to be baptised. Alcuin's letter shows that this was criticised even then.
+
+**Why he became emperor.** The pope needed a protector, and Charlemagne was powerful enough for that. Charlemagne in turn gained a title that placed him above other kings. In this way emperorship and Church became linked.
 
 - Exercise `hrr-urteil-belege` (below)
 
 - Exercise `hrr-urteil-art` (below)
 
+- Exercise `hrr-kaiser-lage` (below)
+
 ### And today?
 
-Even today people remember Charlemagne: in Aachen the **Charlemagne Prize** has been awarded since 1950 for services to Europe. Sometimes Charlemagne is called the “father of Europe”. Ask yourself: who says this today, and what do they leave out? Think of Alcuin's letter: even then not everybody saw Charlemagne only as a hero.
+**Remembering Charlemagne.** In Aachen the **Charlemagne Prize** has been awarded since 1950. It honours people who have done great services to Europe. Sometimes Charlemagne is also called the “father of Europe”.
+
+**Ask yourself:** what about the name “father of Europe” fits Charlemagne, and what does the name leave out? Think of the wars against the Saxons and of Alcuin's letter.
 
 ### Exercise hrr-teilung
 
-- Task: Compare the stages 843 and 962 of the map. What is new?
+- Task: Compare the maps of 843 and 962. What is new?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In the east there is an empire that also includes northern Italy. – Yes: Otto's empire reaches across the Alps into Italy.
   - ✗ The West Frankish kingdom has won Italy. – The West Frankish kingdom stayed west of Burgundy.
+  - ✓ In the east there is an empire that also includes northern Italy. – Yes: Otto's empire reaches across the Alps into Italy.
   - ✗ The Middle kingdom still exists unchanged. – The Middle kingdom has broken up. Parts went to the east and to Burgundy.
 - Solution: In the east there is an empire that also includes northern Italy.
-- Explanation: Comparing two stages shows what is new.
+- Explanation: Comparing two maps shows what is new.
 - Link: [../?via=tutor#hrr-teilung](../?via=tutor#hrr-teilung)
 
 ### Exercise hrr-reihenfolge
@@ -123,9 +149,9 @@ Even today people remember Charlemagne: in Aachen the **Charlemagne Prize** has 
 - Task: A classmate says: “From Charlemagne to 962 there were emperors in the west without a break.” Is that true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ No, from about 924 to 962 the title was left empty for a long time. – Yes, Otto renewed the emperorship after a gap.
   - ✗ Yes, the title always passed straight to a successor. – That is not true, there was a gap.
   - ✗ No, after Charlemagne the title vanished and came back only in 1806. – In 1806 the empire ended. The title came back in 962 with Otto.
+  - ✓ No, from about 924 to 962 the title was left empty for a long time. – Yes, Otto renewed the emperorship after a gap.
 - Solution: No, from about 924 to 962 the title was left empty for a long time.
 - Explanation: The emperorship was not unbroken. Otto took up where Charlemagne left off after a gap.
 - Link: [../?via=tutor#hrr-abstand](../?via=tutor#hrr-abstand)
@@ -135,9 +161,9 @@ Even today people remember Charlemagne: in Aachen the **Charlemagne Prize** has 
 - Task: Why was the empire later called “Roman” and “Holy”?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ “Roman” because the emperor ruled from Rome, “holy” because the pope lived there. – The emperor did not rule from Rome.
   - ✓ “Roman” because of the imperial title, “holy” because the office came from God. – Yes, “holy” was added later and stresses the claim to an office from God.
-  - ✗ Because Rome was the capital and the pope lived there. – The emperor did not rule from Rome.
-  - ✗ Because the Romans had reconquered and consecrated the empire. – That did not happen. It was about the title.
+  - ✗ “Roman” because people there spoke Latin, “holy” because the pope ruled the empire. – No. It was about the imperial title, and the emperor ruled.
 - Solution: “Roman” because of the imperial title, “holy” because the office came from God.
 - Explanation: The name came later, but it shows the link between emperorship and Church.
 - Link: [../?via=tutor#hrr-warum-roemisch](../?via=tutor#hrr-warum-roemisch)
@@ -149,9 +175,9 @@ Even today people remember Charlemagne: in Aachen the **Charlemagne Prize** has 
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ As a monk he was with the army at the Lechfeld. – Nothing of this is known. He lived at Corvey.
   - ✗ He was an opponent of the Ottonians and wrote against them. – The opposite is true: he wrote favourably for them.
-  - ✓ He wrote 13 years later and wanted to praise the Ottonians. – Yes, the card says so. The passage is the account of a friend of the house.
+  - ✓ He wrote 13 years later and wanted to praise the Ottonians. – Yes, the card says so. Widukind wrote as a friend of Otto's family.
 - Solution: He wrote 13 years later and wanted to praise the Ottonians.
-- Explanation: Sources are often coloured by who writes them and for whom.
+- Explanation: What a source says often depends on who wrote it and for whom.
 - Link: [../?via=tutor#hrr-widukind](../?via=tutor#hrr-widukind)
 
 ### Exercise hrr-name
@@ -159,15 +185,15 @@ Even today people remember Charlemagne: in Aachen the **Charlemagne Prize** has 
 - Task: The name “Holy Roman Empire” already existed at Otto's coronation in 962.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: False: the name came into use only later. But the empire goes back to Otto.
+- Explanation: The name came into use only later. But the empire itself goes back to Otto.
 - Link: [../?via=tutor#hrr-name](../?via=tutor#hrr-name)
 
 ### Exercise hrr-urteil-belege
 
-- Task: Which pieces of evidence support the answer? Choose all.
+- Task: A verdict says: Charlemagne was great in many ways, but he fought wars by force, and he became emperor because the pope needed a protector. Which statements support parts of this verdict? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Charlemagne ruled only over present-day France. – His empire reached far beyond.
+  - ✗ Charlemagne enlarged his empire mainly by treaties, without war. – That is not true: he fought wars for almost his whole life.
   - ✓ In 800 the empire reached from the Spanish March to Italy and the Avars. – Yes, the map shows this.
   - ✓ Alcuin criticised forced baptisms. – Yes, this speaks against pure praise.
   - ✓ Charlemagne was crowned by the pope in 800. – Yes, this is the basis of the emperorship.
@@ -177,12 +203,25 @@ Even today people remember Charlemagne: in Aachen the **Charlemagne Prize** has 
 
 ### Exercise hrr-urteil-art
 
-- Task: Which answer is best?
+- Task: Which verdict on Charlemagne is best supported?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Charlemagne was great in many respects, but there was also force and criticism. – This answer weighs things up and gives reasons.
-  - ✗ Charlemagne was a hero with nothing to criticise. – This overlooks the criticism of his contemporaries.
-  - ✗ Charlemagne was a bad ruler because he fought wars. – This overlooks what he built.
-- Solution: Charlemagne was great in many respects, but there was also force and criticism.
-- Explanation: A verdict weighs things up.
+  - ✗ Charlemagne was great because he built up a lot. There was force, but at the time it troubled nobody. – Alcuin's letter shows that force was criticised even then.
+  - ✗ Charlemagne was not great because he used force. So what he built up does not count. – A verdict cannot simply leave out what he built.
+  - ✓ Charlemagne was great in many ways because he built up a lot. But he also used force, and this was criticised. – Yes. This verdict names both sides and gives reasons.
+- Solution: Charlemagne was great in many ways because he built up a lot. But he also used force, and this was criticised.
+- Explanation: A good verdict weighs things up: what speaks for it, what against it?
 - Link: [../?via=tutor#hrr-urteil-art](../?via=tutor#hrr-urteil-art)
+
+### Exercise hrr-kaiser-lage
+
+- Task: Describe in your own words the situation of Pope Leo III and of Charlemagne around the year 800, and what led the two of them to join forces.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The pope had been attacked in Rome and needed protection. Source: [/karl-und-kaisertum/kaiserkroenung/#einstieg](../../../karl-und-kaisertum/kaiserkroenung/#einstieg)
+  - P2 (content) Charlemagne ruled a large empire including Italy and could protect the pope. Source: [/karl-und-kaisertum/kaiserkroenung/#einstieg](../../../karl-und-kaisertum/kaiserkroenung/#einstieg)
+  - P3 (content) Through the coronation Charlemagne gained the title of emperor and with it a higher rank. Source: [/karl-und-kaisertum/kaiserkroenung/#quellen](../../../karl-und-kaisertum/kaiserkroenung/#quellen)
+  - P4 (form) You link situation and action with words such as “because” or “so”.
+- Model answer: In 799 opponents had attacked Pope Leo III in Rome. So he needed protection and fled to Charlemagne. Charlemagne was the most powerful king in the west, and Italy also belonged to his empire. So he was able to protect the pope. At Christmas 800 the pope crowned Charlemagne emperor. In this way he tied a strong protector to himself. Charlemagne gained a title that placed him above other kings and on a level with the ruler in Constantinople. Because both had an advantage, they joined forces.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#hrr-kaiser-lage](../?via=tutor#hrr-kaiser-lage)

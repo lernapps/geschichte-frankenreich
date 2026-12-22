@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Frankish Empire a
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,11 +41,19 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Ruling without a capital”
 
-How Charlemagne ruled a huge empire with a travelling court, palaces, counts and royal envoys, and how Einhard portrays him.
+How Charlemagne ruled his huge empire, why he needed palaces, counts and royal envoys, and what sources tell about him.
 
 ### Where does the king rule?
 
-After this page you can explain how Charlemagne ruled and administered his empire. Charlemagne's empire was huge, and for a long time it had no fixed capital (only later did he stay mostly in Aachen). The king travelled with his court from place to place. This is called a **travelling kingship**. He often stayed at **palaces** (Pfalzen), large royal estates with a hall, a church and farm buildings. The map shows some.
+After this page you can explain how Charlemagne ruled and administered his empire.
+
+**The problem.** Charlemagne's empire was huge. Journeys were long and the roads were bad. Nor were there officials in every town. So places far away were hard to rule.
+
+**The answer: travelling.** For a long time the empire had no fixed capital. The king moved with his court from place to place. In this way he could give judgment and orders himself, and people saw him. This is called a **travelling kingship**. Only later did Charlemagne stay mostly in Aachen.
+
+**Living on the road.** The king often stayed at **palaces** (Pfalzen). These were large royal estates with a hall, a church and farm buildings. They supplied the court with food. When the stores were used up, the court moved on.
+
+Where were such places? The map shows some where Charlemagne held court.
 
 Interactive: Map of Charlemagne's empire about 800 with the places Aachen, Ingelheim, Worms, Paderborn, Regensburg and Nijmegen.
 
@@ -51,27 +61,47 @@ Interactive: Map of Charlemagne's empire about 800 with the places Aachen, Ingel
 
 ### Counts and royal envoys
 
-But the king could not be everywhere. So Charlemagne appointed a **count** in each region. The count gave judgment, called men up for the army and collected dues. He usually came from the nobility and swore loyalty to the king.
+**Counts.** Even with all his travelling, the king could not be everywhere. But someone had to give judgment everywhere. So Charlemagne appointed a **count** in each region.
 
-To stop the counts from abusing their power, Charlemagne sent out **royal envoys**, usually in a pair: one layman and one clergyman. They checked courts and dues, heard complaints and brought the king's orders with them. These orders were written down as capitularies, divided into chapters. Charlemagne also supported monasteries and schools because he needed men who could read and write.
+The count gave judgment, called men up for the army and collected dues. The area of a count is called a **county**. Dues are what people had to hand over, for example part of their harvest.
+
+The count usually came from the nobility, that is, from the leading and powerful families. The office brought him power and respect. In return he swore loyalty to the king.
+
+**Royal envoys.** The counts worked far away from the king. So some could use their power for their own benefit. To stop this, Charlemagne sent out **royal envoys**, usually in a pair: one layman, who did not belong to the Church, and one clergyman, a man of the Church.
+
+The envoys checked how the count gave judgment and collected dues. They heard complaints and brought the king's orders with them.
+
+**Writing and reading.** The orders were written down and divided into chapters. They are called **capitularies**. For this Charlemagne needed men who could read and write. So he supported monasteries and schools.
 
 - **Palace (Pfalz)**: A large royal estate where the travelling king stopped with his court.
 
-- **Count**: A man whom the king set up in a region as judge and leader.
+- **Count**: A man whom the king appointed in a region as judge and leader.
 
-- **Royal envoy (missus)**: An envoy of the king who checked the counts. He travelled in a pair.
+- **Royal envoy**: In Latin “missus”, which means “one who is sent”: an envoy of the king who checked the counts. Royal envoys usually travelled in a pair.
+
+- **Travelling kingship**: A king rules by moving with his court from place to place.
+
+- **Capitularies**: Written orders of the king, divided into chapters.
 
 - Exercise `regieren-bote` (below)
 
 ### Source or account?
 
-What was Charlemagne like? Two kinds of evidence help: Einhard's life of Charlemagne and charters with Charlemagne's mark. There is also an account: Albrecht Dürer painted a picture of Charlemagne with a crown and orb in 1512/13. It was made almost 700 years after Charlemagne's death and shows how people then imagined him. It does not show what he really looked like.
+What was Charlemagne like as a person and as a ruler? Three **sources** tell us about this: Einhard's life of Charlemagne, a charter and a coin. A **source** is evidence from an earlier time that we can learn something from.
+
+Next to them you see an **account**. An **account** is made later: someone who was not there reconstructs or imagines the earlier time, for example a researcher today or a painter centuries afterwards.
+
+Albrecht Dürer painted Charlemagne in 1512/13, almost 700 years after Charlemagne's death. He painted him with a crown and an **orb**, a ball with a cross that stands for power. The picture shows how people then imagined Charlemagne, not what he really looked like.
 
 Picture: Portrait of a bearded ruler with crown, richly decorated golden cloak, sword and orb against a dark background. Caption: Account: Charlemagne, painted by Albrecht Dürer in 1512/13, almost 700 years after his death.
+
+**Einhard** was a scholar at Charlemagne's court. After Charlemagne's death he described his life:
 
 > He was strong and tall, with large and lively eyes. His voice was clear but did not quite suit his build. He also tried to learn to write and kept tablets under his pillow. But he started too late, and he had little success.
 >
 > – Einhard, The Life of Charlemagne, chapters 22 and 25, about 830
+
+How well did Einhard know Charlemagne, and why did he write? The source card shows it. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose for later readers).
 
 Source card for Einhard:
 - Question | Answer
@@ -79,29 +109,37 @@ Source card for Einhard:
 - Who? | Einhard, a scholar at the court who knew Charlemagne well
 - When? | about 830, around 15 years after Charlemagne's death
 - For whom? | For educated readers, mainly at the court of his successors
-- Why? | Einhard wanted to honour Charlemagne and followed the model of Roman emperors' biographies.
-- Unintentional or intentional? | Intentional: written on purpose, but by someone who was there
+- Why? | Einhard wanted to honour Charlemagne. He took the biographies of Roman emperors as his model.
+- Unintentional or intentional? | Intentional: written on purpose, but by someone who knew Charlemagne personally
+
+**A charter** is a written document that records, for example, an order. Charlemagne's charters carried his **monogram**, a sign made of the letters of his name.
 
 Picture: Parchment written in brown ink, with an interlaced monogram and a cross at the bottom centre. Caption: Source: charter of Charlemagne from 797 with the ruler's monogram. Charlemagne drew the stroke in the middle himself.
 
+What was this charter for? The source card explains it.
+
 Source card for the charter of 797:
 - Question | Answer
-- What? | A charter of Charlemagne with his monogram, with which he authenticated it
+- What? | A charter of Charlemagne with his monogram, with which he showed that it was genuine
 - Who? | Charlemagne himself drew the stroke in the middle, the scribe wrote the rest
 - When? | 31 March 797
 - For whom? | For those who read the charter and acted on it
 - Why? | The charter was meant to prove: the king ordered this.
 - Unintentional or intentional? | Unintentional: a legal document for the everyday running of the empire
 
+**A coin** passed through many hands. So it was a good way of showing who ruled.
+
 Picture: Silver coin showing the head of a man with a laurel wreath in profile, surrounded by Latin letters. Caption: Source: silver denarius of Charlemagne. The legend KAROLVS IMP AVG calls him emperor (imperator augustus).
+
+What does the coin reveal, and whom was it made for? The source card tells you.
 
 Source card for the denarius:
 - Question | Answer
 - What? | A silver coin with Charlemagne's head and the imperial title
-- Who? | The mint at Mainz on behalf of the emperor
+- Who? | The mint at Mainz, the workshop that made coins there, on behalf of the emperor
 - When? | 812 to 814, after the imperial coronation
 - For whom? | For everybody who paid with it
-- Why? | The coin shows the ruler and his title and made known who ruled.
+- Why? | The coin was meant to show everybody who ruled and what title he had.
 - Unintentional or intentional? | Unintentional: a coin for everyday use, not for later readers
 
 ### Practise
@@ -125,11 +163,11 @@ Source card for the denarius:
 - Task: Why did the king travel around with his court?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ He had to hide from enemies at changing places. – The sources do not report that. The king wanted to be seen.
-  - ✗ He wanted to see many parts of his empire for pleasure. – Travelling was work: courts, assemblies, war.
-  - ✓ That way he could give judgment and orders himself everywhere. – Yes: without officials and good roads, the king's presence was the best means.
+  - ✗ He had to be elected king again in every region. – No, he was already king. He travelled in order to rule.
+  - ✗ The counts were only allowed to give judgment when the king was present. – No, the counts gave judgment without the king too.
+  - ✓ That way he could give judgment and orders himself everywhere. – Yes. Without many officials and good roads, it was best if the king was there himself.
 - Solution: That way he could give judgment and orders himself everywhere.
-- Explanation: Whoever is far away rules with difficulty. So the king came to the people.
+- Explanation: Ruling from far away was hard. So the king came to the people.
 - Link: [../?via=tutor#regieren-warum](../?via=tutor#regieren-warum)
 
 ### Exercise regieren-bote
@@ -137,9 +175,9 @@ Source card for the denarius:
 - Task: Why did Charlemagne send royal envoys?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They checked the counts and brought the king's orders. – Yes, so the king stayed informed even at a distance.
-  - ✗ They recruited a new army for the king. – That was the counts' task, not the envoys'.
-  - ✗ They brought taxes for the pope to Rome. – The envoys worked for the king.
+  - ✗ They raised a new army for the king. – That was the counts' task, not the envoys'.
+  - ✓ They checked the counts and brought the king's orders. – Yes, so the king also learned what was happening far away from him.
+  - ✗ They collected the dues in place of the counts. – No, the counts collected the dues. The envoys checked how they did it.
 - Solution: They checked the counts and brought the king's orders.
 - Explanation: Royal envoys were the king's eyes and ears.
 - Link: [../?via=tutor#regieren-bote](../?via=tutor#regieren-bote)
@@ -149,7 +187,7 @@ Source card for the denarius:
 - Task: Who does what? Match.
 - Answer format: match each item on the left with one on the right
 - Solution: King – travels from palace to palace and gives judgment; Count – gives judgment in his region and calls men up for the army; Royal envoy – checks the counts and brings orders; Margrave – defends a border area
-- Explanation: The king gives orders, the count carries them out locally, the envoy checks, the margrave defends the border.
+- Explanation: The king gives orders. The count carries them out in his region, and the envoy checks him. The margrave defends the border.
 - Link: [../?via=tutor#regieren-aemter](../?via=tutor#regieren-aemter)
 
 ### Exercise regieren-bote-ablauf
@@ -157,7 +195,7 @@ Source card for the denarius:
 - Task: This is how a royal envoy works. Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The king sends out two royal envoys, 2. The envoys travel to a county, 3. They check the count's court and dues, 4. They report to the king what they have found
-- Explanation: This is how you can proceed when you cannot see the whole empire yourself.
+- Explanation: This is how the king learned what happened in regions he could not visit himself.
 - Link: [../?via=tutor#regieren-bote-ablauf](../?via=tutor#regieren-bote-ablauf)
 
 ### Exercise regieren-bote-graf
@@ -174,10 +212,10 @@ Source card for the denarius:
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Many later books write it in the same way. – Later books often rest on Einhard. They are not a second piece of evidence.
-  - ✓ It names a weakness of Charlemagne although Einhard wants to honour him. – Yes: what does not fit the hero image is not easily invented.
+  - ✓ It names a weakness of Charlemagne although Einhard wants to honour him. – Yes. Someone who wants to honour a person is unlikely to make up a weakness.
   - ✗ Einhard knew Charlemagne, so he cannot be wrong. – Even a witness can be wrong or leave things out.
 - Solution: It names a weakness of Charlemagne although Einhard wants to honour him.
-- Explanation: You check sources for aim and for what does not fit the picture.
+- Explanation: With a source you ask: what did the author want? And what does it contain that does not fit this aim?
 - Link: [../?via=tutor#regieren-schreiben](../?via=tutor#regieren-schreiben)
 
 ### Exercise regieren-monogramm
@@ -186,22 +224,22 @@ Source card for the denarius:
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ It shows how well Charlemagne could handle a pen. – Charlemagne wrote badly. That is why he drew only the stroke.
-  - ✗ It served as decoration on the walls of the palace. – It was a mark of authentication on parchment.
+  - ✗ It was meant to make the charter more beautiful so that people kept it. – It was a mark on parchment showing that the charter was genuine.
   - ✓ It was meant to show that the king had ordered the charter. – Yes, it took the place of a signature.
 - Solution: It was meant to show that the king had ordered the charter.
-- Explanation: The monogram is a surviving trace: a mark in everyday administration.
+- Explanation: The monogram is an unintentional source: a mark from everyday administration, not made for later readers.
 - Link: [../?via=tutor#regieren-monogramm](../?via=tutor#regieren-monogramm)
 
 ### Exercise regieren-darstellung
 
-- Task: Dürer's picture of Charlemagne from 1512/13 is …
+- Task: Albrecht Dürer painted Charlemagne with a crown and orb. What can we learn from this picture?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ a source for Charlemagne's looks, because it shows him. – Dürer never saw Charlemagne.
-  - ✗ a surviving trace from Charlemagne's time, because it is so famous. – It comes from about 1513. Being famous does not make a picture a source.
-  - ✓ an account, because it was made around 700 years later. – It shows how people later imagined Charlemagne, not what he looked like.
-- Solution: an account, because it was made around 700 years later.
-- Explanation: An account is made later.
+  - ✗ What Charlemagne looked like, because Dürer was a very exact painter. – Dürer never saw Charlemagne.
+  - ✓ How people imagined Charlemagne long after his death. – Yes. Dürer's picture is an account, not a source for Charlemagne's looks.
+  - ✗ Which crown Charlemagne wore, because rulers passed their crowns on. – The picture was made far too late to prove that.
+- Solution: How people imagined Charlemagne long after his death.
+- Explanation: An account tells you how later people imagine the past.
 - Link: [../?via=tutor#regieren-darstellung](../?via=tutor#regieren-darstellung)
 
 ### Exercise regieren-reisen
@@ -210,7 +248,7 @@ Source card for the denarius:
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The palaces supplied food for the court. – Yes, you moved on when the stores were used up.
-  - ✗ The king was never allowed to stay at one place for more than a week. – There was no such rule. He stayed as long as was needed.
+  - ✗ Each palace belonged to a count whom the king had to visit. – The palaces were royal estates, not estates of the counts.
   - ✓ The empire had no fixed officials in every town. – Yes, the king had to come himself.
 - Solution: The palaces supplied food for the court.; The empire had no fixed officials in every town.
 - Explanation: The court lived off the estates of the empire. The empire was huge and the administration thin.

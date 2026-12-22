@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Das Frankenrei
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,11 +41,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Regieren ohne Hauptstadt“
 
-Wie Karl der Große mit Reisekönigtum, Pfalzen, Grafen und Königsboten ein riesiges Reich regierte und wie ihn Einhard darstellt.
+Wie Karl der Große sein riesiges Reich regierte, wozu er Pfalzen, Grafen und Königsboten brauchte und was Quellen über ihn berichten.
 
 ### Wo regiert der König?
 
-Nach dieser Seite kannst du erklären, wie Karl sein Reich regierte und verwaltete. Karls Reich war riesig, und lange gab es keine feste Hauptstadt (erst später hielt er sich meist in Aachen auf). Der König reiste mit seinem Hof von Ort zu Ort. Man nennt das **Reisekönigtum**. Er hielt sich oft auf **Pfalzen** auf, großen Königshöfen mit Saal, Kirche und Wirtschaftsgebäuden. Die Karte zeigt einige.
+Nach dieser Seite kannst du erklären, wie Karl sein Reich regierte und verwaltete.
+
+**Das Problem.** Karls Reich war riesig. Die Wege waren lang und die Straßen schlecht. Es gab auch nicht in jeder Stadt Beamte. Wer weit weg war, ließ sich deshalb schwer regieren.
+
+**Die Lösung: reisen.** Lange hatte das Reich keine feste Hauptstadt. Der König zog mit seinem Hof von Ort zu Ort. So konnte er selbst Recht sprechen und Befehle geben, und die Menschen sahen ihn. Man nennt das **Reisekönigtum**. Erst später blieb Karl meist in Aachen.
+
+**Unterwegs wohnen.** Der König hielt sich oft auf **Pfalzen** auf. Das waren große Königshöfe mit Saal, Kirche und Wirtschaftsgebäuden. Sie versorgten den Hof mit Essen. Waren die Vorräte aufgebraucht, zog der Hof weiter.
+
+Wo lagen solche Orte? Die Karte zeigt einige, an denen Karl Hof hielt.
 
 Interaktiv: Karte des Reiches Karls um 800 mit den Orten Aachen, Ingelheim, Worms, Paderborn, Regensburg und Nimwegen.
 
@@ -51,27 +61,47 @@ Interaktiv: Karte des Reiches Karls um 800 mit den Orten Aachen, Ingelheim, Worm
 
 ### Grafen und Königsboten
 
-Doch der König konnte nicht überall sein. Darum setzte Karl in jeder Gegend einen **Grafen** ein. Der Graf sprach Recht, rief Männer zum Heer und trieb Abgaben ein. Er kam meist aus dem Adel und schwor dem König Treue.
+**Grafen.** Trotz aller Reisen konnte der König nicht überall sein. Recht sprechen musste aber überall jemand. Deshalb setzte Karl in jeder Gegend einen **Grafen** ein.
 
-Damit die Grafen ihre Macht nicht missbrauchten, schickte Karl **Königsboten** los, meist zu zweit: einen Weltlichen und einen Geistlichen. Sie prüften Gericht und Abgaben, hörten Klagen und brachten Befehle des Königs mit. Diese Befehle wurden als Kapitularien aufgeschrieben, in Kapitel eingeteilt. Außerdem förderte Karl Klöster und Schulen, weil er Männer brauchte, die lesen und schreiben konnten.
+Der Graf sprach Recht, rief Männer zum Heer und trieb Abgaben ein. Das Gebiet eines Grafen heißt **Grafschaft**. Abgaben sind das, was die Menschen abliefern mussten, zum Beispiel einen Teil der Ernte.
+
+Meist kam der Graf aus dem Adel, also aus den vornehmen und mächtigen Familien. Das Amt brachte ihm Macht und Ansehen. Dafür schwor er dem König Treue.
+
+**Königsboten.** Die Grafen arbeiteten weit weg vom König. Manche konnten ihre Macht deshalb zum eigenen Vorteil nutzen. Um das zu verhindern, schickte Karl **Königsboten** los, meist zu zweit: einen Weltlichen, der nicht zur Kirche gehörte, und einen Geistlichen, also einen Mann der Kirche.
+
+Die Boten prüften, wie der Graf Recht sprach und Abgaben einzog. Sie hörten Klagen und brachten Befehle des Königs mit.
+
+**Schreiben und Lesen.** Die Befehle wurden aufgeschrieben und in Kapitel eingeteilt. Man nennt sie **Kapitularien**. Dafür brauchte Karl Männer, die lesen und schreiben konnten. Deshalb förderte er Klöster und Schulen.
 
 - **Pfalz**: Ein großer Königshof, auf dem der reisende König mit seinem Hof Station machte.
 
 - **Graf**: Ein Mann, den der König in einer Gegend als Richter und Anführer einsetzte.
 
-- **Königsbote**: Ein Gesandter des Königs, der die Grafen prüfte. Er reiste zu zweit.
+- **Königsbote**: Ein Gesandter des Königs, der die Grafen prüfte. Königsboten reisten meist zu zweit.
+
+- **Reisekönigtum**: Ein König regiert, indem er mit seinem Hof von Ort zu Ort zieht.
+
+- **Kapitularien**: Aufgeschriebene Befehle des Königs, in Kapitel eingeteilt.
 
 - Aufgabe `regieren-bote` (unten)
 
 ### Quelle oder Darstellung?
 
-Wie war Karl selbst? Zwei Sorten Zeugnisse helfen: Einhards Lebensbeschreibung und Urkunden mit Karls Zeichen. Dazu kommt eine Darstellung: Albrecht Dürer malte 1512/13 ein Bild Karls mit Krone und Reichsapfel. Es entstand fast 700 Jahre nach Karls Tod und zeigt, wie man sich Karl dann vorstellte. Wie Karl wirklich aussah, zeigt es nicht.
+Wie war Karl als Mensch und als Herrscher? Darüber geben drei **Quellen** Auskunft: Einhards Lebensbeschreibung, eine Urkunde und eine Münze. Eine **Quelle** ist ein Zeugnis aus früherer Zeit, aus dem wir etwas erfahren.
+
+Daneben siehst du eine **Darstellung**. Eine **Darstellung** entsteht später: Jemand, der nicht dabei war, rekonstruiert die frühere Zeit oder stellt sie sich vor, zum Beispiel Forschende von heute oder ein Maler Jahrhunderte danach.
+
+Albrecht Dürer malte Karl 1512/13, fast 700 Jahre nach Karls Tod. Er malte ihn mit Krone und **Reichsapfel**, einer Kugel mit Kreuz als Zeichen der Herrschaft. Das Bild zeigt, wie man sich Karl damals vorstellte, nicht wie er wirklich aussah.
 
 Bild: Ganzfigurenporträt eines bärtigen Herrschers mit Krone, prunkvollem Goldmantel, Schwert und Reichsapfel vor dunklem Hintergrund. Bildunterschrift: Darstellung: Karl der Große, gemalt von Albrecht Dürer 1512/13, fast 700 Jahre nach seinem Tod.
+
+**Einhard** war ein Gelehrter an Karls Hof. Nach Karls Tod beschrieb er dessen Leben:
 
 > Er war kräftig und hoch gewachsen, die Augen groß und lebhaft. Seine Stimme war hell, passte aber nicht ganz zu seiner Gestalt. Er bemühte sich auch, das Schreiben zu lernen, und hatte Täfelchen unter dem Kopfkissen. Doch er fing zu spät an, und es gelang ihm wenig.
 >
 > – Einhard, Das Leben Karls des Großen, Kapitel 22 und 25, um 830
+
+Wie gut kannte Einhard Karl, und wozu schrieb er? Das zeigt das Quellenkärtchen. Die letzte Zeile fragt, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gedacht) oder eine **Tradition** (absichtlich für spätere Leser geschrieben).
 
 Quellenkärtchen zu Einhard:
 - Frage | Antwort
@@ -79,29 +109,37 @@ Quellenkärtchen zu Einhard:
 - Wer? | Einhard, ein Gelehrter am Hof, der Karl gut kannte
 - Wann? | um 830, etwa 15 Jahre nach Karls Tod
 - Für wen? | Für gebildete Leser, vor allem am Hof seiner Nachfolger
-- Warum? | Einhard wollte Karl ehren und sich dabei an römischen Kaiserbiografien orientieren.
-- Überrest oder Tradition? | Tradition: absichtlich geschrieben, aber von einem, der dabei war
+- Warum? | Einhard wollte Karl ehren. Als Vorbild nahm er die Lebensbeschreibungen römischer Kaiser.
+- Überrest oder Tradition? | Tradition: absichtlich geschrieben, aber von einem, der Karl persönlich kannte
+
+**Eine Urkunde** ist ein Schriftstück, das zum Beispiel eine Anordnung festhält. Karls Urkunden trugen sein **Monogramm**, ein Zeichen aus den Buchstaben seines Namens.
 
 Bild: Beschriftetes Pergament mit brauner Tinte, unten in der Mitte ein verschlungenes Monogramm und ein Kreuz. Bildunterschrift: Quelle: Urkunde Karls des Großen von 797 mit dem Monogramm des Herrschers. Den Strich in der Mitte zog Karl selbst.
 
+Wozu diente diese Urkunde? Das Quellenkärtchen erklärt es.
+
 Quellenkärtchen zur Urkunde von 797:
 - Frage | Antwort
-- Was? | Eine Urkunde Karls mit seinem Monogramm, mit dem er sie beglaubigte
+- Was? | Eine Urkunde Karls mit seinem Monogramm, mit dem er zeigte, dass sie echt ist
 - Wer? | Karl selbst zog den Strich in der Mitte, der Schreiber schrieb den Rest
 - Wann? | 31. März 797
 - Für wen? | Für die, die die Urkunde lasen und danach handelten
 - Warum? | Die Urkunde sollte beweisen: Der König hat es angeordnet.
 - Überrest oder Tradition? | Überrest: ein Rechtsdokument für den Alltag des Reiches
 
+**Eine Münze** ging durch viele Hände. Deshalb eignete sie sich, um zu zeigen, wer herrschte.
+
 Bild: Silbermünze mit dem Kopf eines Mannes mit Lorbeerkranz im Profil, ringsum lateinische Buchstaben. Bildunterschrift: Quelle: Silberdenar Karls des Großen. Die Umschrift KAROLVS IMP AVG nennt ihn Kaiser (imperator augustus).
+
+Was verrät die Münze, und für wen war sie gemacht? Das steht auf dem Quellenkärtchen.
 
 Quellenkärtchen zum Denar:
 - Frage | Antwort
 - Was? | Eine Silbermünze mit Karls Kopf und dem Kaisertitel
-- Wer? | Die Münzstätte Mainz im Auftrag des Kaisers
+- Wer? | Die Münzstätte in Mainz, also die Werkstatt, die dort Münzen prägte, im Auftrag des Kaisers
 - Wann? | 812 bis 814, nach der Kaiserkrönung
 - Für wen? | Für alle, die damit zahlten
-- Warum? | Die Münze zeigt den Herrscher und seinen Titel und sollte in Umlauf bringen, wer regiert.
+- Warum? | Die Münze sollte allen zeigen, wer regiert und welchen Titel er hat.
 - Überrest oder Tradition? | Überrest: eine Münze für den Alltag, nicht für spätere Leser
 
 ### Üben
@@ -125,11 +163,11 @@ Quellenkärtchen zum Denar:
 - Aufgabe: Warum reiste der König mit seinem Hof umher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er musste sich an wechselnden Orten vor Feinden verstecken. – Davon berichten die Quellen nicht. Der König wollte gesehen werden.
-  - ✗ Er wollte viele Gegenden seines Reiches zum Vergnügen sehen. – Das Reisen war Arbeit: Gericht, Versammlungen, Krieg.
-  - ✓ Er konnte so überall selbst Recht sprechen und Befehle geben. – Ja, die Anwesenheit des Königs war das beste Mittel.
+  - ✗ Er musste sich in jeder Gegend neu zum König wählen lassen. – Nein, er war schon König. Er reiste, um zu regieren.
+  - ✗ Die Grafen durften nur Recht sprechen, wenn der König dabei war. – Nein, die Grafen sprachen auch ohne den König Recht.
+  - ✓ Er konnte so überall selbst Recht sprechen und Befehle geben. – Ja. Ohne viele Beamte und gute Straßen war es am besten, wenn der König selbst da war.
 - Lösung: Er konnte so überall selbst Recht sprechen und Befehle geben.
-- Erklärung: Wer weit weg ist, regiert schwer. Der König kam darum zu den Menschen.
+- Erklärung: Aus der Ferne regierte es sich schwer. Deshalb kam der König zu den Menschen.
 - Link: [../?via=tutor#regieren-warum](../?via=tutor#regieren-warum)
 
 ### Aufgabe regieren-bote
@@ -137,9 +175,9 @@ Quellenkärtchen zum Denar:
 - Aufgabe: Wozu schickte Karl Königsboten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie prüften die Grafen und brachten Befehle des Königs. – Ja, so blieb der König auch in der Ferne im Bild.
-  - ✗ Sie warben für den König ein neues Heer an. – Das war Sache der Grafen, nicht der Boten.
-  - ✗ Sie brachten Steuern für den Papst nach Rom. – Die Boten arbeiteten für den König.
+  - ✗ Sie stellten für den König ein neues Heer auf. – Das war Sache der Grafen, nicht der Boten.
+  - ✓ Sie prüften die Grafen und brachten Befehle des Königs. – Ja, so erfuhr der König auch, was weit weg von ihm geschah.
+  - ✗ Sie zogen an Stelle der Grafen die Abgaben ein. – Nein, die Grafen zogen die Abgaben ein. Die Boten kontrollierten sie dabei.
 - Lösung: Sie prüften die Grafen und brachten Befehle des Königs.
 - Erklärung: Königsboten waren die Augen und Ohren des Königs.
 - Link: [../?via=tutor#regieren-bote](../?via=tutor#regieren-bote)
@@ -149,7 +187,7 @@ Quellenkärtchen zum Denar:
 - Aufgabe: Wer macht was? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: König – reist von Pfalz zu Pfalz und spricht Recht; Graf – spricht Recht in seiner Gegend und ruft Männer zum Heer; Königsbote – prüft die Grafen und bringt Befehle; Markgraf – schützt ein Grenzgebiet
-- Erklärung: Der König gibt Befehle, der Graf führt sie vor Ort aus, der Bote prüft, der Markgraf schützt die Grenze.
+- Erklärung: Der König gibt Befehle. Der Graf führt sie in seiner Gegend aus, und der Bote prüft ihn dabei. Der Markgraf schützt die Grenze.
 - Link: [../?via=tutor#regieren-aemter](../?via=tutor#regieren-aemter)
 
 ### Aufgabe regieren-bote-ablauf
@@ -157,7 +195,7 @@ Quellenkärtchen zum Denar:
 - Aufgabe: So arbeitet ein Königsbote. Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der König sendet zwei Königsboten aus, 2. Die Boten reisen in eine Grafschaft, 3. Sie prüfen Gericht und Abgaben des Grafen, 4. Sie berichten dem König, was sie gefunden haben
-- Erklärung: So kann man vorgehen, wenn man das Reich nicht selbst überall sieht.
+- Erklärung: So erfuhr der König, was in Gegenden geschah, die er nicht selbst besuchen konnte.
 - Link: [../?via=tutor#regieren-bote-ablauf](../?via=tutor#regieren-bote-ablauf)
 
 ### Aufgabe regieren-bote-graf
@@ -174,10 +212,10 @@ Quellenkärtchen zum Denar:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Viele spätere Bücher schreiben es genauso. – Spätere Bücher stützen sich oft auf Einhard.
-  - ✓ Sie nennt eine Schwäche Karls, obwohl Einhard ihn ehren will. – Ja, so etwas erfindet man nicht leicht.
+  - ✓ Sie nennt eine Schwäche Karls, obwohl Einhard ihn ehren will. – Ja. Wer jemanden ehren will, erfindet kaum eine Schwäche.
   - ✗ Einhard kannte Karl, also kann er sich nicht irren. – Auch Augenzeugen irren sich.
 - Lösung: Sie nennt eine Schwäche Karls, obwohl Einhard ihn ehren will.
-- Erklärung: Quellen prüft man auf Absicht und auf das, was nicht ins Bild passt.
+- Erklärung: Bei einer Quelle fragst du: Was wollte der Verfasser? Und was steht darin, das nicht zu dieser Absicht passt?
 - Link: [../?via=tutor#regieren-schreiben](../?via=tutor#regieren-schreiben)
 
 ### Aufgabe regieren-monogramm
@@ -186,22 +224,22 @@ Quellenkärtchen zum Denar:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Es zeigt, wie gut Karl mit der Feder umgehen konnte. – Karl schrieb schlecht. Darum zog er nur den Strich.
-  - ✗ Es diente als Schmuck an den Wänden der Pfalz. – Es war ein Beglaubigungszeichen auf Pergament.
+  - ✗ Es sollte die Urkunde schöner machen, damit man sie aufhob. – Es war ein Zeichen auf Pergament, dass die Urkunde echt ist.
   - ✓ Es sollte zeigen, dass der König die Urkunde angeordnet hat. – Ja, es ersetzte die Unterschrift.
 - Lösung: Es sollte zeigen, dass der König die Urkunde angeordnet hat.
-- Erklärung: Das Monogramm ist ein Überrest: ein Zeichen im Alltag der Verwaltung.
+- Erklärung: Das Monogramm ist ein Überrest: ein Zeichen aus dem Alltag der Verwaltung, nicht für spätere Leser gemacht.
 - Link: [../?via=tutor#regieren-monogramm](../?via=tutor#regieren-monogramm)
 
 ### Aufgabe regieren-darstellung
 
-- Aufgabe: Dürers Bild von Karl von 1512/13 ist …
+- Aufgabe: Albrecht Dürer hat Karl den Großen mit Krone und Reichsapfel gemalt. Was können wir aus diesem Bild erfahren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ eine Quelle für Karls Aussehen, weil es ihn zeigt. – Dürer hat Karl nie gesehen.
-  - ✗ ein Überrest aus Karls Zeit, weil es so berühmt ist. – Es stammt von etwa 1513. Berühmt zu sein macht kein Bild zur Quelle.
-  - ✓ eine Darstellung, weil es rund 700 Jahre später entstand. – Es zeigt, wie man sich Karl später vorstellte, nicht wie er aussah.
-- Lösung: eine Darstellung, weil es rund 700 Jahre später entstand.
-- Erklärung: Eine Darstellung wird später gemacht.
+  - ✗ Wie Karl aussah, weil Dürer ein sehr genauer Maler war. – Dürer hat Karl nie gesehen.
+  - ✓ Wie man sich Karl lange nach seinem Tod vorstellte. – Ja. Dürers Bild ist eine Darstellung, keine Quelle für Karls Aussehen.
+  - ✗ Welche Krone Karl trug, weil Herrscher ihre Kronen vererbten. – Das Bild entstand viel zu spät, um das zu belegen.
+- Lösung: Wie man sich Karl lange nach seinem Tod vorstellte.
+- Erklärung: Aus einer Darstellung erfährst du, wie sich spätere Menschen die Vergangenheit vorstellen.
 - Link: [../?via=tutor#regieren-darstellung](../?via=tutor#regieren-darstellung)
 
 ### Aufgabe regieren-reisen
@@ -210,7 +248,7 @@ Quellenkärtchen zum Denar:
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Pfalzen lieferten Essen für den Hof. – Ja, man zog weiter, wenn die Vorräte aufgebraucht waren.
-  - ✗ Der König durfte nie länger als eine Woche an einem Ort bleiben. – Eine solche Regel gab es nicht.
+  - ✗ Jede Pfalz gehörte einem Grafen, den der König besuchen musste. – Die Pfalzen waren Königshöfe, keine Höfe der Grafen.
   - ✓ Das Reich hatte keine festen Beamten in jeder Stadt. – Ja, der König musste selbst kommen.
 - Lösung: Die Pfalzen lieferten Essen für den Hof.; Das Reich hatte keine festen Beamten in jeder Stadt.
 - Erklärung: Der Hof ernährte sich von den Gütern des Reiches. Das Reich war riesig, die Verwaltung dünn.
