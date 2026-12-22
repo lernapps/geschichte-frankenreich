@@ -94,7 +94,7 @@ Source card for the Royal Frankish Annals:
 - When? | after 800, more than 50 years after the events (revised version)
 - For whom? | For the court and the clergy of the kingdom
 - Why? | The text is meant to show that Pippin became king rightly, because the pope agreed. In this way it justifies the Carolingians.
-- Unintentional or intentional? | Intentional (written to pass something on): later and from the point of view of the winners
+- Unintentional or intentional? | Intentional: written on purpose, later and from the point of view of the winners
 
 ### Practise
 
@@ -155,8 +155,8 @@ The Franks carried this heritage on because it helped them to rule. They joined 
 - Task: Pippin was already ruling as mayor of the palace. Why did he still ask for the pope's agreement when he wanted to be king?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The pope was then running the Frankish kingdom for the kings. – That was done by the mayors of the palace, not by the pope.
   - ✓ It was meant to justify his claim to the royal title before the Franks. – Yes. Because the pope agreed, the Franks could accept Pippin as king more easily.
+  - ✗ The pope was then running the Frankish kingdom for the kings. – That was done by the mayors of the palace, not by the pope.
   - ✗ The pope was to give him an army against the Merovingians. – The pope had no army. He himself needed protection from the Lombards.
   - ✗ Only the pope was allowed to depose kings in Gaul at that time. – The pope had no such right. His agreement was meant to justify Pippin's step.
 - Solution: It was meant to justify his claim to the royal title before the Franks.

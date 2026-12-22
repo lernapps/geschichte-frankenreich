@@ -51,7 +51,7 @@ After this page you can explain how the Holy Roman Empire arose under Otto the G
 
 **A quarrel over the inheritance.** It was the custom among the Franks for several sons to share the inheritance. Louis had several sons, among them Lothair. They quarrelled because each wanted as large a part as possible.
 
-**The division.** In 843 they reached an agreement in the Treaty of Verdun and divided the empire into three parts.
+**The division.** In 843 they reached an agreement in the Treaty of Verdun and divided the empire into three parts. Lothair got the middle part, the Middle kingdom. It later broke up.
 
 What did the divided empire look like, and what had changed by 962? Switch between the two years on the map. In 962 there was also the Kingdom of **Burgundy**, a smaller kingdom of its own, between the large ones.
 
@@ -129,8 +129,8 @@ The key question was: **Was Charlemagne really “the Great”, and why did he b
 - Task: Compare the maps of 843 and 962. What is new?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The West Frankish kingdom has won Italy. – The West Frankish kingdom stayed west of Burgundy.
   - ✓ In the east there is an empire that also includes northern Italy. – Yes: Otto's empire reaches across the Alps into Italy.
+  - ✗ The West Frankish kingdom has won Italy. – The West Frankish kingdom stayed west of Burgundy.
   - ✗ The Middle kingdom still exists unchanged. – The Middle kingdom has broken up. Parts went to the east and to Burgundy.
 - Solution: In the east there is an empire that also includes northern Italy.
 - Explanation: Comparing two maps shows what is new.
@@ -173,9 +173,9 @@ The key question was: **Was Charlemagne really “the Great”, and why did he b
 - Task: Widukind writes that the army proclaimed Otto emperor in 955. What should you bear in mind?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ He wrote 13 years later and wanted to praise the Ottonians. – Yes, the card says so. Widukind wrote as a friend of Otto's family.
   - ✗ As a monk he was with the army at the Lechfeld. – Nothing of this is known. He lived at Corvey.
   - ✗ He was an opponent of the Ottonians and wrote against them. – The opposite is true: he wrote favourably for them.
-  - ✓ He wrote 13 years later and wanted to praise the Ottonians. – Yes, the card says so. Widukind wrote as a friend of Otto's family.
 - Solution: He wrote 13 years later and wanted to praise the Ottonians.
 - Explanation: What a source says often depends on who wrote it and for whom.
 - Link: [../?via=tutor#hrr-widukind](../?via=tutor#hrr-widukind)

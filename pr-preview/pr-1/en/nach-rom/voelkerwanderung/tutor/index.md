@@ -49,9 +49,17 @@ Many groups looked for new homes inside the Roman Empire and founded kingdoms of
 
 After this page you can explain how the Migration Period helped to end the **Western Roman Empire**. That is the name for the western part of the Roman Empire, which had its own emperor. You can also give reasons why the start of the Middle Ages cannot be pinned to one year.
 
-Who ruled in Europe about 375, about 450 and about 500? The map answers this. Switch between the three times. Watch where the Roman Empire stays and which new kingdoms appear.
+Who ruled in Europe about 375, about 450 and about 500? The map answers this.
 
-Interactive: Map of Europe in three stages. About 375: Roman Empire from Britain to what is now Turkey; Germanic peoples and Goths in the north, Huns in the east. About 450: smaller Western Roman Empire, kingdoms of the Visigoths, Vandals, Burgundians, Franks and Anglo-Saxons, Hunnic empire in Pannonia, Eastern Roman Empire. About 500: no emperor in the west; Ostrogoths in Italy, Visigoths in Spain, Vandals in North Africa, Burgundians, Franks, Anglo-Saxons, Eastern Roman Empire.
+**How to read the map.** Above the map are three buttons: “About 375”, “About 450” and “About 500”. Tap a button and the map shows that time. With a keyboard you switch with the arrow keys.
+
+Each patterned patch is an area. The borders are only approximate. The names are in the map and in the list below it. On small screens the map shows only letters, one or two for each area. Colour and pattern help you to tell areas apart. The name says which area is meant. Dots are towns. Their names are below the map, on large screens also next to the dot.
+
+A thick border and the word “new” show what did not exist under this name at the button before. A sentence below the map sums up the time.
+
+**Your task:** where does the Roman Empire stay, and which new kingdoms appear?
+
+Interactive: Map of Europe in three stages. About 375: Roman Empire from Britain to what is now Turkey; Germanic peoples and Goths in the north, Huns in the east. About 450: smaller Western Roman Empire, kingdoms of the Visigoths, Vandals, Burgundians, Franks and Anglo-Saxons, Hunnic Empire, Eastern Roman Empire. About 500: no emperor in the west; Ostrogoths in Italy, Visigoths in Spain, Vandals in North Africa, Burgundians, Franks, Anglo-Saxons, Eastern Roman Empire.
 
 - Exercise `voelker-karte` (below)
 
@@ -94,7 +102,7 @@ Source card for Marcellinus Comes:
 - When? | about 518, around 40 years after the events
 - For whom? | For readers in the Eastern Roman Empire
 - Why? | He wanted to put the history of the empire in order as seen from Constantinople. For him, the empire in the east was the real Roman Empire.
-- Unintentional or intentional? | Intentional (written to pass something on): later and from the point of view of the east
+- Unintentional or intentional? | Intentional: written on purpose, later and from the point of view of the east
 
 The last row of the card asks what the source was made for. An **unintentional** source was not meant for later readers, for example a letter or a coin. An **intentional** source was written on purpose to pass something on to later readers, for example a chronicle.
 
@@ -119,8 +127,8 @@ So Marcellinus wrote about 40 years later and far away, in Constantinople. In It
 - Task: What does the map show in the west when you compare “About 375” with “About 500”?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The Germanic peoples have conquered the empire as far as Constantinople. – The east stays Eastern Roman.
   - ✓ Several Germanic kings rule instead of one emperor. – Yes: one empire in the west became many kingdoms.
+  - ✗ The Germanic peoples have conquered the empire as far as Constantinople. – The east stays Eastern Roman.
   - ✗ The Roman Empire has kept its size in the west. – The map shows the opposite: there is no Roman Empire left in the west.
 - Solution: Several Germanic kings rule instead of one emperor.
 - Explanation: The map shows what changed: many kingdoms arose in the west. The empire in the east lived on.

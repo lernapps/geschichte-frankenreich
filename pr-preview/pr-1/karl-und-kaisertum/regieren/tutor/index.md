@@ -53,7 +53,7 @@ Nach dieser Seite kannst du erklären, wie Karl sein Reich regierte und verwalte
 
 **Unterwegs wohnen.** Der König hielt sich oft auf **Pfalzen** auf. Das waren große Königshöfe mit Saal, Kirche und Wirtschaftsgebäuden. Sie versorgten den Hof mit Essen. Waren die Vorräte aufgebraucht, zog der Hof weiter.
 
-Wo lagen solche Orte? Die Karte zeigt einige, an denen Karl Hof hielt.
+Wo lagen solche Orte? Suche die Punkte auf der Karte: Liegen diese Orte eher im Norden oder im Süden von Karls Reich?
 
 Interaktiv: Karte des Reiches Karls um 800 mit den Orten Aachen, Ingelheim, Worms, Paderborn, Regensburg und Nimwegen.
 
@@ -69,7 +69,9 @@ Meist kam der Graf aus dem Adel, also aus den vornehmen und mächtigen Familien.
 
 **Königsboten.** Die Grafen arbeiteten weit weg vom König. Manche konnten ihre Macht deshalb zum eigenen Vorteil nutzen. Um das zu verhindern, schickte Karl **Königsboten** los, meist zu zweit: einen Weltlichen, der nicht zur Kirche gehörte, und einen Geistlichen, also einen Mann der Kirche.
 
-Die Boten prüften, wie der Graf Recht sprach und Abgaben einzog. Sie hörten Klagen und brachten Befehle des Königs mit.
+Die Boten prüften, wie der Graf Recht sprach und Abgaben einzog. Sie hörten Klagen und brachten Befehle des Königs mit. Danach berichteten sie dem König.
+
+**Markgrafen.** An den Grenzen setzte Karl **Markgrafen** ein. Ein Markgraf verteidigte ein Grenzgebiet, eine **Mark**.
 
 **Schreiben und Lesen.** Die Befehle wurden aufgeschrieben und in Kapitel eingeteilt. Man nennt sie **Kapitularien**. Dafür brauchte Karl Männer, die lesen und schreiben konnten. Deshalb förderte er Klöster und Schulen.
 
@@ -112,6 +114,8 @@ Quellenkärtchen zu Einhard:
 - Warum? | Einhard wollte Karl ehren. Als Vorbild nahm er die Lebensbeschreibungen römischer Kaiser.
 - Überrest oder Tradition? | Tradition: absichtlich geschrieben, aber von einem, der Karl persönlich kannte
 
+Einhard will Karl ehren und nennt trotzdem eine Schwäche. Was nicht zur Absicht eines Verfassers passt, ist eher glaubwürdig. Denn er hatte keinen Grund, es zu erfinden.
+
 **Eine Urkunde** ist ein Schriftstück, das zum Beispiel eine Anordnung festhält. Karls Urkunden trugen sein **Monogramm**, ein Zeichen aus den Buchstaben seines Namens.
 
 Bild: Beschriftetes Pergament mit brauner Tinte, unten in der Mitte ein verschlungenes Monogramm und ein Kreuz. Bildunterschrift: Quelle: Urkunde Karls des Großen von 797 mit dem Monogramm des Herrschers. Den Strich in der Mitte zog Karl selbst.
@@ -129,7 +133,9 @@ Quellenkärtchen zur Urkunde von 797:
 
 **Eine Münze** ging durch viele Hände. Deshalb eignete sie sich, um zu zeigen, wer herrschte.
 
-Bild: Silbermünze mit dem Kopf eines Mannes mit Lorbeerkranz im Profil, ringsum lateinische Buchstaben. Bildunterschrift: Quelle: Silberdenar Karls des Großen. Die Umschrift KAROLVS IMP AVG nennt ihn Kaiser (imperator augustus).
+**Quelle: ein Silberdenar Karls.** Ein Denar ist eine kleine Silbermünze. Auf dieser sieht man den Kopf eines Mannes von der Seite. Er trägt einen Kranz aus Lorbeerblättern. Ringsum steht in lateinischen Buchstaben **KAROLVS IMP AVG**. KAROLVS heißt Karl (das V steht für U). IMP AVG ist die Abkürzung für „imperator augustus“, einen Titel der römischen Kaiser. Die Münze nennt Karl also Kaiser.
+
+[Die Münze auf Wikimedia Commons ansehen](https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg) (externe Seite)
 
 Was verrät die Münze, und für wen war sie gemacht? Das steht auf dem Quellenkärtchen.
 
@@ -163,9 +169,9 @@ Quellenkärtchen zum Denar:
 - Aufgabe: Warum reiste der König mit seinem Hof umher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er musste sich in jeder Gegend neu zum König wählen lassen. – Nein, er war schon König. Er reiste, um zu regieren.
-  - ✗ Die Grafen durften nur Recht sprechen, wenn der König dabei war. – Nein, die Grafen sprachen auch ohne den König Recht.
   - ✓ Er konnte so überall selbst Recht sprechen und Befehle geben. – Ja. Ohne viele Beamte und gute Straßen war es am besten, wenn der König selbst da war.
+  - ✗ Er musste sich in jeder Gegend neu zum König wählen lassen. – Nein, er war schon König. Er reiste, um zu regieren.
+  - ✗ Er suchte noch nach einem Ort, den er zur Hauptstadt machen konnte. – Nein, er reiste, um zu regieren. Erst später blieb er meist in Aachen.
 - Lösung: Er konnte so überall selbst Recht sprechen und Befehle geben.
 - Erklärung: Aus der Ferne regierte es sich schwer. Deshalb kam der König zu den Menschen.
 - Link: [../?via=tutor#regieren-warum](../?via=tutor#regieren-warum)
@@ -223,9 +229,9 @@ Quellenkärtchen zum Denar:
 - Aufgabe: Karl zog den Strich in der Mitte seines Monogramms selbst. Wofür war das Monogramm in Urkunden gedacht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Es sollte zeigen, dass der König die Urkunde angeordnet hat. – Ja, es ersetzte die Unterschrift.
   - ✗ Es zeigt, wie gut Karl mit der Feder umgehen konnte. – Karl schrieb schlecht. Darum zog er nur den Strich.
   - ✗ Es sollte die Urkunde schöner machen, damit man sie aufhob. – Es war ein Zeichen auf Pergament, dass die Urkunde echt ist.
-  - ✓ Es sollte zeigen, dass der König die Urkunde angeordnet hat. – Ja, es ersetzte die Unterschrift.
 - Lösung: Es sollte zeigen, dass der König die Urkunde angeordnet hat.
 - Erklärung: Das Monogramm ist ein Überrest: ein Zeichen aus dem Alltag der Verwaltung, nicht für spätere Leser gemacht.
 - Link: [../?via=tutor#regieren-monogramm](../?via=tutor#regieren-monogramm)

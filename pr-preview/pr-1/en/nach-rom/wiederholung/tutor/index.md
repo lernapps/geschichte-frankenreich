@@ -49,6 +49,10 @@ A reminder of periods, the limes and early Christianity before we turn to the Mi
 
 When does this chapter take place? The timeline answers: at the start of the Middle Ages. The times of Egypt, Greece and Rome come before it. There are separate learning apps about them.
 
+**How to read the timeline.** The top bar shows history in four periods, that is, long stretches of time. The sign ≈ means: prehistory was much longer than there is room for here. The short, thick line below shows when this chapter takes place.
+
+In the box “Close-up” you see this time enlarged. The numbers there belong to the list below it. At the bottom are earlier times. There is nothing to click here, you only read the timeline.
+
 Interactive: Timeline with four periods. The section from 375 to 751 at the start of the Middle Ages is marked. Marked: 476 (end of the Western Roman Empire) and about 500 (baptism of Clovis). Before it: Egypt, Greece and Rome.
 
 To understand this chapter, you need three things. Can you do them already?

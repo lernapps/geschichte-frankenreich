@@ -51,7 +51,7 @@ After this page you can describe how Clovis enlarged his kingdom and why his bap
 
 How did Clovis's kingdom grow? The map shows this. Switch between the three dates: what is added each time?
 
-Interactive: Map in three stages. 481: kingdom of Clovis around Tournai, south of it the Roman remnant of Syagrius. About 500: Clovis has won northern Gaul and parts of Alemannia; Reims, Soissons, Zülpich. 511: Aquitaine added; Paris, Vouillé, Toulouse.
+Interactive: Map in three stages. 481: kingdom of Clovis, south of it the Roman remnant of Syagrius. About 500: Clovis has won northern Gaul and parts of Alemannia; place: Reims. 511: Aquitaine added; Paris, Vouillé.
 
 - Exercise `chlodwig-zuwachs` (below)
 
@@ -86,11 +86,13 @@ Source card for Gregory of Tours:
 - When? | about 590, almost 90 years after Clovis's baptism
 - For whom? | For clergy and educated readers in the Frankish kingdom
 - Why? | Gregory was a Catholic bishop himself. He wanted to show that God helped the orthodox Clovis, the king with the right faith.
-- Unintentional or intentional? | Intentional (written to pass something on): long after the events
+- Unintentional or intentional? | Intentional: written on purpose, long after the events
 
 ### What does Gregory tell us?
 
 Gregory tells the story: in the battle against the Alemanni, another Germanic people, Clovis was about to lose. In this danger he prayed to Jesus Christ, of whom his wife Chrodechild had told him. He won and had himself baptised afterwards.
+
+That God gave Clovis the victory is Gregory's **interpretation**: this is how he explains what happened.
 
 Gregory tells this with a purpose: the story is meant to show that the Christian God is stronger than the old gods. Gregory was also a bishop and wrote almost 90 years after the baptism. So we do not know whether Clovis really prayed like this. This much is certain: Clovis became Catholic, and it was a clever political move.
 
@@ -113,8 +115,8 @@ Gregory tells this with a purpose: the story is meant to show that the Christian
 - Task: Which area did Clovis win between about 500 and 511?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The land of the Ostrogoths – The Ostrogoths ruled in Italy. Their land was not part of Clovis's kingdom.
   - ✓ Aquitaine in the south-west – Yes, after the victory over the Visigoths at Vouillé.
+  - ✗ The land of the Ostrogoths – The Ostrogoths ruled in Italy. Their land was not part of Clovis's kingdom.
   - ✗ Burgundy in the south-east – Burgundy joined the Frankish kingdom only later, under Clovis's sons.
 - Solution: Aquitaine in the south-west
 - Explanation: After the victory over the Visigoths, the kingdom grew to the south-west.

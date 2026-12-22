@@ -49,9 +49,17 @@ Im Römischen Reich suchten viele Gruppen neue Wohnorte und gründeten eigene Re
 
 Nach dieser Seite kannst du erklären, wie die Völkerwanderung zum Ende des **Weströmischen Reiches** beitrug. So heißt der westliche Teil des Römischen Reiches, der einen eigenen Kaiser hatte. Du kannst auch begründen, warum man den Beginn des Mittelalters nicht an einem Jahr festmachen kann.
 
-Wer herrschte um 375, um 450 und um 500 in Europa? Darauf antwortet die Karte. Schalte zwischen den drei Zeiten um. Achte darauf, wo das Römische Reich bleibt und welche neuen Reiche entstehen.
+Wer herrschte um 375, um 450 und um 500 in Europa? Darauf antwortet die Karte.
 
-Interaktiv: Karte Europas in drei Ständen. Um 375: Römisches Reich von Britannien bis in die heutige Türkei; im Norden Germanen und Goten, im Osten Hunnen. Um 450: Weströmisches Reich kleiner, Reiche der Westgoten, Vandalen, Burgunder, Franken und Angelsachsen, Hunnenreich in Pannonien, Oströmisches Reich. Um 500: kein Kaiser im Westen; Ostgoten in Italien, Westgoten in Spanien, Vandalen in Nordafrika, Burgunder, Franken, Angelsachsen, Oströmisches Reich.
+**So liest du die Karte.** Über der Karte stehen drei Knöpfe: „Um 375“, „Um 450“ und „Um 500“. Tippe auf einen Knopf, dann zeigt die Karte diese Zeit. Mit der Tastatur wechselst du mit den Pfeiltasten.
+
+Jede gemusterte Fläche ist ein Gebiet. Die Grenzen sind nur ungefähr. Die Namen stehen in der Karte und in der Liste darunter. Auf kleinen Bildschirmen stehen in der Karte nur Kürzel, also ein oder zwei Buchstaben. Farbe und Muster helfen dir beim Unterscheiden. Welches Gebiet gemeint ist, sagt der Name. Punkte sind Städte. Ihre Namen stehen unter der Karte, auf großen Bildschirmen auch neben dem Punkt.
+
+Ein dicker Rand und das Wort „neu“ zeigen, was es unter diesem Namen beim Knopf davor noch nicht gab. Unter der Karte fasst ein Satz die Zeit zusammen.
+
+**Deine Aufgabe:** Wo bleibt das Römische Reich, und welche neuen Reiche entstehen?
+
+Interaktiv: Karte Europas in drei Ständen. Um 375: Römisches Reich von Britannien bis in die heutige Türkei; im Norden Germanen und Goten, im Osten Hunnen. Um 450: Weströmisches Reich kleiner, Reiche der Westgoten, Vandalen, Burgunder, Franken und Angelsachsen, Hunnenreich, Oströmisches Reich. Um 500: kein Kaiser im Westen; Ostgoten in Italien, Westgoten in Spanien, Vandalen in Nordafrika, Burgunder, Franken, Angelsachsen, Oströmisches Reich.
 
 - Aufgabe `voelker-karte` (unten)
 
@@ -119,8 +127,8 @@ Marcellinus schrieb also rund 40 Jahre später und weit weg, in Konstantinopel. 
 - Aufgabe: Was zeigt die Karte beim Vergleich von „Um 375“ und „Um 500“ im Westen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Germanen haben das Reich bis Konstantinopel erobert. – Der Osten bleibt oströmisch.
   - ✓ Mehrere germanische Könige herrschen statt eines Kaisers. – Ja: Im Westen wurden aus einem Reich viele.
+  - ✗ Die Germanen haben das Reich bis Konstantinopel erobert. – Der Osten bleibt oströmisch.
   - ✗ Das Römische Reich hat im Westen seine Größe behalten. – Die Karte zeigt das Gegenteil: Um 500 gibt es im Westen kein Römisches Reich mehr.
 - Lösung: Mehrere germanische Könige herrschen statt eines Kaisers.
 - Erklärung: Die Karte zeigt, was sich änderte: Im Westen entstanden viele Reiche. Das Reich im Osten blieb bestehen.

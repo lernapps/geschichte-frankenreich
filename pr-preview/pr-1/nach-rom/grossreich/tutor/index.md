@@ -155,8 +155,8 @@ Die Franken führten dieses Erbe weiter, weil es ihnen beim Regieren half. Sie v
 - Aufgabe: Pippin regierte schon als Hausmeier. Warum holte er trotzdem die Zustimmung des Papstes, als er König werden wollte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Papst verwaltete damals das Frankenreich für die Könige. – Das taten die Hausmeier, nicht der Papst.
   - ✓ Sie sollte seinen Anspruch auf den Königstitel vor den Franken rechtfertigen. – Ja. Weil der Papst zustimmte, konnten die Franken Pippin leichter als König anerkennen.
+  - ✗ Der Papst verwaltete damals das Frankenreich für die Könige. – Das taten die Hausmeier, nicht der Papst.
   - ✗ Der Papst sollte ihm ein Heer gegen die Merowinger stellen. – Der Papst hatte kein Heer. Er brauchte selbst Schutz vor den Langobarden.
   - ✗ Nur der Papst durfte damals in Gallien Könige absetzen. – Ein solches Recht hatte der Papst nicht. Seine Zustimmung sollte Pippins Schritt rechtfertigen.
 - Lösung: Sie sollte seinen Anspruch auf den Königstitel vor den Franken rechtfertigen.

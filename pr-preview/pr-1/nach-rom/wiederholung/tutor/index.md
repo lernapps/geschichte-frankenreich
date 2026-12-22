@@ -49,6 +49,10 @@ Wiederholung zu Epochen, Limes und frühem Christentum, bevor es um Völkerwande
 
 In welcher Zeit spielt dieses Kapitel? Darauf antwortet der Zeitstrahl: am Anfang des Mittelalters. Die Zeiten von Ägypten, Griechenland und Rom liegen davor. Über sie gibt es eigene Lern-Apps.
 
+**So liest du den Zeitstrahl.** Der obere Balken zeigt die Geschichte in vier Epochen, also großen Zeitabschnitten. Das Zeichen ≈ heißt: Die Urgeschichte war viel länger, als hier Platz ist. Der kurze, dicke Strich darunter zeigt, wann dieses Kapitel spielt.
+
+Im Kasten „Ausschnitt“ siehst du diese Zeit vergrößert. Die Nummern dort gehören zur Liste darunter. Ganz unten stehen frühere Zeiten. Anklicken kannst du hier nichts, du liest den Zeitstrahl nur.
+
 Interaktiv: Zeitstrahl mit vier Epochen. Hervorgehoben ist der Abschnitt von 375 bis 751 am Anfang des Mittelalters. Eingetragen sind 476 (Ende des Weströmischen Reiches) und um 500 (Taufe Chlodwigs). Davor: Ägypten, Griechenland und Rom.
 
 Um das Kapitel zu verstehen, brauchst du drei Dinge. Kannst du sie schon?

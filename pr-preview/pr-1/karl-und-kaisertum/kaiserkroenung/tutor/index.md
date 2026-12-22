@@ -55,9 +55,9 @@ Nach dieser Seite kannst du erklären, warum Karl im Jahr 800 zum Kaiser gekrön
 
 **Karl als Beschützer.** Karl war der mächtigste König im Westen, und auch Italien gehörte zu seinem Reich. Ende 800 kam er nach Rom, um zu entscheiden, wer im Streit zwischen dem Papst und seinen Feinden recht hatte.
 
-Wer hatte damals Macht, und wo? Die Karte zeigt es.
+Wer hatte damals Macht, und wo? Suche auf der Karte das Gebiet des Papstes und das Oströmische Reich: Wo liegen sie?
 
-Interaktiv: Karte um 800: das Reich Karls mit Italien, das Gebiet des Papstes, Byzanz. Orte: Aachen, Paderborn, Rom, Konstantinopel.
+Interaktiv: Karte um 800: das Reich Karls mit Italien, das Gebiet des Papstes, Byzanz. Orte: Paderborn, Rom, Konstantinopel.
 
 - Aufgabe `kaiser-wer` (unten)
 
@@ -185,9 +185,9 @@ Quellenkärtchen zum Papstbuch (Liber Pontificalis):
 - Aufgabe: Warum konnten Franken im Jahr 800 sagen, der Kaiserthron in Konstantinopel sei frei?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Dort herrschte eine Frau, und manche Franken erkannten das nicht an. – Ja. So ließ sich sagen, dass Karl einen freien Platz einnahm.
   - ✗ Der Kaiser in Konstantinopel war im Jahr 800 gestorben. – In Konstantinopel war damals niemand gestorben. Irene herrschte seit 797.
   - ✗ Der Papst hatte den Kaiser im Osten abgesetzt. – Der Papst hatte dazu keine Macht.
-  - ✓ Dort herrschte eine Frau, und manche Franken erkannten das nicht an. – Ja. So ließ sich sagen, dass Karl einen freien Platz einnahm.
 - Lösung: Dort herrschte eine Frau, und manche Franken erkannten das nicht an.
 - Erklärung: Wer der rechtmäßige Kaiser war, sahen die Menschen verschieden.
 - Link: [../?via=tutor#kaiser-irene](../?via=tutor#kaiser-irene)

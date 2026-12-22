@@ -51,7 +51,7 @@ Nach dieser Seite kannst du beschreiben, wie Chlodwig sein Reich vergrößerte u
 
 Wie wuchs Chlodwigs Reich? Das zeigt die Karte. Schalte zwischen den drei Jahren um: Was kommt jedes Mal dazu?
 
-Interaktiv: Karte in drei Ständen. 481: Reich Chlodwigs um Tournai, südlich davon das römische Restreich des Syagrius. Um 500: Chlodwig hat Nordgallien und Teile Alemanniens gewonnen; Reims, Soissons, Zülpich. 511: dazu Aquitanien; Paris, Vouillé, Toulouse.
+Interaktiv: Karte in drei Ständen. 481: Reich Chlodwigs, südlich davon das römische Restreich des Syagrius. Um 500: Chlodwig hat Nordgallien und Teile Alemanniens gewonnen; Ort: Reims. 511: dazu Aquitanien; Paris, Vouillé.
 
 - Aufgabe `chlodwig-zuwachs` (unten)
 
@@ -92,6 +92,8 @@ Quellenkärtchen zu Gregor von Tours:
 
 Gregor erzählt: Im Kampf gegen die Alemannen, ein anderes germanisches Volk, drohte Chlodwig zu verlieren. In dieser Not betete er zu Jesus Christus, von dem ihm seine Frau Chrodechild erzählt hatte. Er siegte und ließ sich danach taufen.
 
+Dass Gott Chlodwig den Sieg gab, ist Gregors **Deutung**: So erklärt er, was geschah.
+
 Gregor erzählt das mit einer Absicht: Die Geschichte soll zeigen, dass der christliche Gott stärker ist als die alten Götter. Außerdem war Gregor Bischof und schrieb fast 90 Jahre nach der Taufe. Ob Chlodwig wirklich so gebetet hat, wissen wir deshalb nicht. Sicher ist: Chlodwig wurde katholisch, und das war politisch klug.
 
 ### Üben
@@ -113,8 +115,8 @@ Gregor erzählt das mit einer Absicht: Die Geschichte soll zeigen, dass der chri
 - Aufgabe: Welches Gebiet gewann Chlodwig zwischen um 500 und 511?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Land der Ostgoten – Die Ostgoten herrschten in Italien. Ihr Land gehörte nicht zu Chlodwigs Reich.
   - ✓ Aquitanien im Südwesten – Ja, nach dem Sieg über die Westgoten bei Vouillé.
+  - ✗ Das Land der Ostgoten – Die Ostgoten herrschten in Italien. Ihr Land gehörte nicht zu Chlodwigs Reich.
   - ✗ Burgund im Südosten – Burgund kam erst später zum Frankenreich, unter Chlodwigs Söhnen.
 - Lösung: Aquitanien im Südwesten
 - Erklärung: Nach dem Sieg über die Westgoten wuchs das Reich nach Südwesten.

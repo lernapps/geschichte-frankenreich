@@ -55,9 +55,9 @@ After this page you can explain why Charlemagne was crowned emperor in 800 and w
 
 **Charlemagne as protector.** Charlemagne was the most powerful king in the west, and Italy also belonged to his empire. At the end of 800 he came to Rome to decide who was right in the quarrel between the pope and his enemies.
 
-Who had power then, and where? The map shows it.
+Who had power then, and where? Find the territory of the pope and the Eastern Roman Empire on the map: where are they?
 
-Interactive: Map about 800: Charlemagne's empire with Italy, the territory of the pope, Byzantium. Places: Aachen, Paderborn, Rome, Constantinople.
+Interactive: Map about 800: Charlemagne's empire with Italy, the territory of the pope, Byzantium. Places: Paderborn, Rome, Constantinople.
 
 - Exercise `kaiser-wer` (below)
 
@@ -185,9 +185,9 @@ Source card for the Book of the Popes (Liber Pontificalis):
 - Task: Why could Franks say in 800 that the imperial throne in Constantinople was empty?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ A woman ruled there, and some Franks did not accept that. – Yes. That way people could say that Charlemagne was taking an empty place.
   - ✗ The emperor in Constantinople had died in 800. – Nobody had died in Constantinople then. Irene had ruled since 797.
   - ✗ The pope had deposed the emperor in the east. – The pope had no power to do so.
-  - ✓ A woman ruled there, and some Franks did not accept that. – Yes. That way people could say that Charlemagne was taking an empty place.
 - Solution: A woman ruled there, and some Franks did not accept that.
 - Explanation: People had different views on who was the rightful emperor.
 - Link: [../?via=tutor#kaiser-irene](../?via=tutor#kaiser-irene)

@@ -49,7 +49,7 @@ Wie Karl der Große sein Reich durch Kriege vergrößerte, warum er gegen Langob
 
 **Karl der Große** (lateinisch Carolus Magnus) war ein König der Franken. Er wurde 768 König und starb 814.
 
-Wann war das, verglichen mit den alten Ägyptern, Griechen und Römern? Das zeigt der Zeitstrahl.
+Suche auf dem Zeitstrahl das Jahr 800: In welcher Epoche wurde Karl zum Kaiser gekrönt?
 
 Interaktiv: Zeitstrahl mit vier Epochen. Hervorgehoben ist der Abschnitt von 768 bis 962 im Mittelalter. Eingetragen: 800 Kaiserkrönung Karls.
 
@@ -57,7 +57,7 @@ Nach dieser Seite kannst du beschreiben, wie Karl sein Reich vergrößerte und w
 
 Karl stammte aus der Familie der **Karolinger**. Fast sein ganzes Leben lang führte er Krieg. Dadurch wurde sein Reich immer größer.
 
-Welche Gebiete kamen dazu? Das zeigt die Karte. Schalte zwischen den Jahren 768, 774 und 800 um. Gleiche Farbe und gleiches Muster bedeuten: Das gehört zum selben Reich. Ein dicker Rand zeigt, was neu ist.
+Welche Gebiete kamen dazu? Schalte auf der Karte zwischen 768, 774 und 800 um. Achte darauf, welche Gebiete dasselbe blaue Muster wie das Frankenreich bekommen.
 
 Interaktiv: Drei Karten. 768: Frankenreich; Sachsen, Bayern, Langobardenreich und Gebiet des Papstes sind selbstständig. 774: Italien ist fränkisch. 800: Sachsen, Bayern, Awarenmark und Spanische Mark sind dazugekommen.
 

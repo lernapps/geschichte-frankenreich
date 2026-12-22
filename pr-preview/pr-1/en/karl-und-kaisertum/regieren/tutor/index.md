@@ -53,7 +53,7 @@ After this page you can explain how Charlemagne ruled and administered his empir
 
 **Living on the road.** The king often stayed at **palaces** (Pfalzen). These were large royal estates with a hall, a church and farm buildings. They supplied the court with food. When the stores were used up, the court moved on.
 
-Where were such places? The map shows some where Charlemagne held court.
+Where were such places? Find the dots on the map: are these places more in the north or in the south of Charlemagne's empire?
 
 Interactive: Map of Charlemagne's empire about 800 with the places Aachen, Ingelheim, Worms, Paderborn, Regensburg and Nijmegen.
 
@@ -69,7 +69,9 @@ The count usually came from the nobility, that is, from the leading and powerful
 
 **Royal envoys.** The counts worked far away from the king. So some could use their power for their own benefit. To stop this, Charlemagne sent out **royal envoys**, usually in a pair: one layman, who did not belong to the Church, and one clergyman, a man of the Church.
 
-The envoys checked how the count gave judgment and collected dues. They heard complaints and brought the king's orders with them.
+The envoys checked how the count gave judgment and collected dues. They heard complaints and brought the king's orders with them. Afterwards they reported to the king.
+
+**Margraves.** On the borders Charlemagne appointed **margraves**. A margrave defended a border area, a **march**.
 
 **Writing and reading.** The orders were written down and divided into chapters. They are called **capitularies**. For this Charlemagne needed men who could read and write. So he supported monasteries and schools.
 
@@ -77,7 +79,7 @@ The envoys checked how the count gave judgment and collected dues. They heard co
 
 - **Count**: A man whom the king appointed in a region as judge and leader.
 
-- **Royal envoy**: In Latin “missus”, which means “one who is sent”: an envoy of the king who checked the counts. Royal envoys usually travelled in a pair.
+- **Royal envoy**: An envoy of the king who checked the counts. Royal envoys usually travelled in a pair.
 
 - **Travelling kingship**: A king rules by moving with his court from place to place.
 
@@ -112,6 +114,8 @@ Source card for Einhard:
 - Why? | Einhard wanted to honour Charlemagne. He took the biographies of Roman emperors as his model.
 - Unintentional or intentional? | Intentional: written on purpose, but by someone who knew Charlemagne personally
 
+Einhard wants to honour Charlemagne and still names a weakness. What does not fit an author's aim is more believable, because he had no reason to make it up.
+
 **A charter** is a written document that records, for example, an order. Charlemagne's charters carried his **monogram**, a sign made of the letters of his name.
 
 Picture: Parchment written in brown ink, with an interlaced monogram and a cross at the bottom centre. Caption: Source: charter of Charlemagne from 797 with the ruler's monogram. Charlemagne drew the stroke in the middle himself.
@@ -129,7 +133,9 @@ Source card for the charter of 797:
 
 **A coin** passed through many hands. So it was a good way of showing who ruled.
 
-Picture: Silver coin showing the head of a man with a laurel wreath in profile, surrounded by Latin letters. Caption: Source: silver denarius of Charlemagne. The legend KAROLVS IMP AVG calls him emperor (imperator augustus).
+**Source: a silver denarius of Charlemagne.** A denarius is a small silver coin. This one shows the head of a man from the side. He wears a wreath of laurel leaves. Around it, in Latin letters, is **KAROLVS IMP AVG**. KAROLVS means Charles (the V stands for U). IMP AVG is short for “imperator augustus”, a title of the Roman emperors. So the coin calls Charlemagne emperor.
+
+[See the coin on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg) (external site)
 
 What does the coin reveal, and whom was it made for? The source card tells you.
 
@@ -163,9 +169,9 @@ Source card for the denarius:
 - Task: Why did the king travel around with his court?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ He had to be elected king again in every region. – No, he was already king. He travelled in order to rule.
-  - ✗ The counts were only allowed to give judgment when the king was present. – No, the counts gave judgment without the king too.
   - ✓ That way he could give judgment and orders himself everywhere. – Yes. Without many officials and good roads, it was best if the king was there himself.
+  - ✗ He had to be elected king again in every region. – No, he was already king. He travelled in order to rule.
+  - ✗ He was still looking for a place to make his capital. – No, he travelled in order to rule. Only later did he stay mostly in Aachen.
 - Solution: That way he could give judgment and orders himself everywhere.
 - Explanation: Ruling from far away was hard. So the king came to the people.
 - Link: [../?via=tutor#regieren-warum](../?via=tutor#regieren-warum)
@@ -223,9 +229,9 @@ Source card for the denarius:
 - Task: Charlemagne drew the stroke in the middle of his monogram himself. What was the monogram in charters for?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It was meant to show that the king had ordered the charter. – Yes, it took the place of a signature.
   - ✗ It shows how well Charlemagne could handle a pen. – Charlemagne wrote badly. That is why he drew only the stroke.
   - ✗ It was meant to make the charter more beautiful so that people kept it. – It was a mark on parchment showing that the charter was genuine.
-  - ✓ It was meant to show that the king had ordered the charter. – Yes, it took the place of a signature.
 - Solution: It was meant to show that the king had ordered the charter.
 - Explanation: The monogram is an unintentional source: a mark from everyday administration, not made for later readers.
 - Link: [../?via=tutor#regieren-monogramm](../?via=tutor#regieren-monogramm)

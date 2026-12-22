@@ -51,7 +51,7 @@ Nach dieser Seite kannst du erklären, wie unter Otto dem Großen das Heilige R�
 
 **Streit ums Erbe.** Bei den Franken war es üblich, dass mehrere Söhne das Erbe teilten. Ludwig hatte mehrere Söhne, unter ihnen Lothar. Sie stritten, weil jeder einen möglichst großen Teil wollte.
 
-**Die Teilung.** 843 einigten sie sich im Vertrag von Verdun und teilten das Reich in drei Teile.
+**Die Teilung.** 843 einigten sie sich im Vertrag von Verdun und teilten das Reich in drei Teile. Lothar bekam den mittleren Teil, das Mittelreich. Es zerfiel später.
 
 Wie sah das geteilte Reich aus, und was hatte sich bis 962 verändert? Schalte dazu auf der Karte zwischen den beiden Jahren um. 962 lag zwischen den großen Reichen auch das Königreich **Burgund**, ein kleineres eigenes Königreich.
 
@@ -129,8 +129,8 @@ Die Leitfrage lautete: **War Karl wirklich „der Große“, und warum wurde er 
 - Aufgabe: Vergleiche die Karten von 843 und 962. Was ist neu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Westfrankenreich hat Italien gewonnen. – Das Westfrankenreich blieb westlich von Burgund.
   - ✓ Im Osten gibt es ein Reich, das auch Oberitalien umfasst. – Ja: Ottos Reich reicht über die Alpen nach Italien.
+  - ✗ Das Westfrankenreich hat Italien gewonnen. – Das Westfrankenreich blieb westlich von Burgund.
   - ✗ Das Mittelreich besteht noch unverändert. – Das Mittelreich ist zerfallen. Teile gingen an den Osten und an Burgund.
 - Lösung: Im Osten gibt es ein Reich, das auch Oberitalien umfasst.
 - Erklärung: Der Vergleich zweier Karten zeigt, was neu ist.
@@ -173,9 +173,9 @@ Die Leitfrage lautete: **War Karl wirklich „der Große“, und warum wurde er 
 - Aufgabe: Widukind schreibt, das Heer habe Otto 955 zum Kaiser ausgerufen. Was ist dabei zu beachten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Er schrieb 13 Jahre später und wollte die Ottonen rühmen. – Ja, das steht auf dem Kärtchen. Widukind schrieb wie ein Freund der Familie Ottos.
   - ✗ Er war als Mönch beim Heer auf dem Lechfeld dabei. – Davon ist nichts bekannt. Er lebte in Corvey.
   - ✗ Er war ein Gegner der Ottonen und schrieb gegen sie. – Das Gegenteil trifft zu: Er schrieb wohlwollend für sie.
-  - ✓ Er schrieb 13 Jahre später und wollte die Ottonen rühmen. – Ja, das steht auf dem Kärtchen. Widukind schrieb wie ein Freund der Familie Ottos.
 - Lösung: Er schrieb 13 Jahre später und wollte die Ottonen rühmen.
 - Erklärung: Was in einer Quelle steht, hängt oft davon ab, wer sie schrieb und für wen.
 - Link: [../?via=tutor#hrr-widukind](../?via=tutor#hrr-widukind)

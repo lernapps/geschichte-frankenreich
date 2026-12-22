@@ -49,7 +49,7 @@ How Charlemagne enlarged his empire by wars, why he fought the Lombards, Saxons,
 
 **Charlemagne** (Latin Carolus Magnus, “Charles the Great”) was a king of the Franks. He became king in 768 and died in 814.
 
-When was that, compared with the ancient Egyptians, Greeks and Romans? The timeline shows it.
+Find the year 800 on the timeline: in which period was Charlemagne crowned emperor?
 
 Interactive: Timeline with four periods. The section from 768 to 962 in the Middle Ages is marked. Marked: 800 coronation of Charlemagne as emperor.
 
@@ -57,7 +57,7 @@ After this page you can describe how Charlemagne enlarged his empire and why he 
 
 Charlemagne came from the family of the **Carolingians**. He fought wars for almost his whole life. As a result his empire grew bigger and bigger.
 
-Which areas were added? The map shows it. Switch between the years 768, 774 and 800. The same colour and pattern mean: this belongs to the same empire. A thick border shows what is new.
+Which areas were added? Switch between 768, 774 and 800 on the map. Watch which areas get the same blue pattern as the Frankish kingdom.
 
 Interactive: Three maps. 768: Frankish kingdom; Saxony, Bavaria, the Lombard kingdom and the territory of the pope are independent. 774: Italy is Frankish. 800: Saxony, Bavaria, the Avar March and the Spanish March have been added.
 
