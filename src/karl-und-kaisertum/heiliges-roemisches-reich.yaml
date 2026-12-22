@@ -1,0 +1,506 @@
+title:
+  de: "Von Karl zu Otto: das Heilige Römische Reich"
+  en: "From Charlemagne to Otto: the Holy Roman Empire"
+description:
+  de: "Wie das Reich Karls geteilt wurde, wie unter Otto dem Großen das Heilige Römische Reich entstand, was es mit dem Kaisertum zu tun hatte und was von Karl bis heute bleibt."
+  en: "How Charlemagne's empire was divided, how the Holy Roman Empire arose under Otto the Great, what it had to do with the emperorship, and how Charlemagne is remembered today."
+competencies:
+  - heiliges-roemisches-reich
+scope:
+  de: |
+    Von Karls Söhnen lebte bei seinem Tod nur noch Ludwig, deshalb erbte er das ganze Reich. Ludwigs Söhne stritten um das Erbe und teilten das Reich 843 im Vertrag von Verdun in Westfrankenreich, Mittelreich und Ostfrankenreich. Lothar bekam das Mittelreich, das später zerfiel. Im Osten starben die Karolinger aus, die Herzöge wählten den König, ab 919 kamen die Könige aus Sachsen. Von etwa 924 bis 962 gab es im Westen keinen Kaiser. Otto I. besiegte 955 die Ungarn, die immer wieder raubend einfielen, auf dem Lechfeld. Widukind von Corvey schreibt um 968, das Heer habe Otto dort zum Kaiser ausgerufen; er wollte die Sachsen und ihre Könige rühmen. Später rief der bedrängte Papst Otto nach Italien und krönte ihn 962 in Rom zum Kaiser. Damit knüpfte Otto an Karl an und wurde Schutzherr der Kirche. Das Reich hieß später Heiliges Römisches Reich: „römisch“ wegen des Kaisertitels, „heilig“, zuerst unter Friedrich Barbarossa, weil das Amt von Gott komme. Es bestand bis 1806. Urteil zur Leitfrage: Für „den Großen“ spricht, dass Karl das Reich stark vergrößerte und mit Grafen und Königsboten ordnete; dagegen sprechen Gewalt und Zwangstaufen, die Alkuin kritisierte. Ein gutes Urteil wägt beides ab. Kaiser wurde Karl, weil Papst Leo III., 799 in Rom angegriffen, Schutz brauchte und zu Karl floh, und Karl mit seinem großen Reich samt Italien ihn schützen konnte. Der Papst gewann einen Beschützer, Karl einen Titel, der ihn über andere Könige und auf eine Stufe mit dem Herrscher in Konstantinopel stellte. Heute ehrt der Karlspreis in Aachen seit 1950 Verdienste um Europa, und Karl heißt manchmal „Vater Europas“; dabei sollte man fragen, was dieses Bild weglässt.
+  en: |
+    When Charlemagne died, only his son Louis was still alive, so he inherited the whole empire. Louis's sons quarrelled over the inheritance and in 843, in the Treaty of Verdun, divided the empire into the West Frankish, Middle and East Frankish kingdoms. Lothair got the Middle kingdom, which later broke up. In the east the Carolingians died out, the dukes elected the king, and from 919 the kings came from Saxony. From about 924 to 962 there was no emperor in the west. In 955 Otto I defeated the Hungarians, who had raided the land again and again, at the Lechfeld. Around 968 Widukind of Corvey writes that the army proclaimed Otto emperor there; he wanted to praise the Saxons and their kings. Later the pope, under pressure, called Otto to Italy and in 962 crowned him emperor in Rome. In this way Otto took up Charlemagne's example and became protector of the church. The empire was later called the Holy Roman Empire: "Roman" because of the imperial title, "Holy", first under Frederick Barbarossa, because the office came from God. It lasted until 1806. Judgement on the key question: in favour of "the Great", Charlemagne greatly enlarged the empire and organised it with counts and royal envoys; against it stand violence and forced baptism, which Alcuin criticised. A good judgement weighs both. Charlemagne became emperor because Pope Leo III, attacked in Rome in 799, needed protection and fled to him, and Charlemagne with his large empire including Italy could protect him. The pope gained a protector, Charlemagne a title that placed him above other kings and level with the ruler in Constantinople. Today the Charlemagne Prize in Aachen has honoured services to Europe since 1950, and Charlemagne is sometimes called the "father of Europe"; one should ask what this picture leaves out.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Reich wird geteilt
+      en: An empire is divided
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du erklären, wie unter Otto dem Großen das Heilige Römische Reich entstand und warum es mit dem Kaisertum verbunden war.
+
+            **Ein Erbe.** Von Karls Söhnen lebte bei seinem Tod nur noch Ludwig. Deshalb erbte Ludwig das ganze Reich.
+
+            **Streit ums Erbe.** Bei den Franken war es üblich, dass mehrere Söhne das Erbe teilten. Ludwig hatte mehrere Söhne, unter ihnen Lothar. Sie stritten, weil jeder einen möglichst großen Teil wollte.
+
+            **Die Teilung.** 843 einigten sie sich im Vertrag von Verdun und teilten das Reich in drei Teile. Lothar bekam den mittleren Teil, das Mittelreich. Es zerfiel später.
+
+            Wie sah das geteilte Reich aus, und was hatte sich bis 962 verändert? Schalte dazu auf der Karte zwischen den beiden Jahren um. 962 lag zwischen den großen Reichen auch das Königreich **Burgund**, ein kleineres eigenes Königreich.
+          en: |
+            After this page you can explain how the Holy Roman Empire arose under Otto the Great and why it was tied to the emperorship.
+
+            **One heir.** When Charlemagne died, only one of his sons, Louis, was still alive. So Louis inherited the whole empire.
+
+            **A quarrel over the inheritance.** It was the custom among the Franks for several sons to share the inheritance. Louis had several sons, among them Lothair. They quarrelled because each wanted as large a part as possible.
+
+            **The division.** In 843 they reached an agreement in the Treaty of Verdun and divided the empire into three parts. Lothair got the middle part, the Middle kingdom. It later broke up.
+
+            What did the divided empire look like, and what had changed by 962? Switch between the two years on the map. In 962 there was also the Kingdom of **Burgundy**, a smaller kingdom of its own, between the large ones.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: europa-grundkarte
+          gebiete:
+            data: europa-gebiete
+          orte:
+            data: europa-orte
+          start: "843"
+          staende:
+            - id: "843"
+              name:
+                de: "843"
+                en: "843"
+              gebiete:
+                - westfranken
+                - mittelreich
+                - ostfranken
+                - papst
+              orte:
+                - verdun
+              satz:
+                de: "843: Das Reich ist in drei Teile geteilt: das Westfrankenreich, das Mittelreich und das Ostfrankenreich. Der Papst hat sein eigenes Gebiet um Rom."
+                en: "843: The empire is divided into three parts: the West Frankish kingdom, the Middle kingdom and the East Frankish kingdom. The pope has a territory of his own around Rome."
+              ausschnitt:
+                west: -6
+                ost: 22
+                sued: 40
+                nord: 56
+            - id: "962"
+              name:
+                de: "962"
+                en: "962"
+              gebiete:
+                - westfranken
+                - hrr962
+                - burgund962
+                - papst
+              orte:
+                - rom
+                - lechfeld
+              satz:
+                de: "962: Otto I. ist Kaiser. Sein Reich umfasst das Ostfrankenreich und Oberitalien; Rom gehört zum Gebiet des Papstes. Daraus wird das Heilige Römische Reich."
+                en: "962: Otto I is emperor. His empire includes the East Frankish kingdom and northern Italy; Rome belongs to the pope's territory. This becomes the Holy Roman Empire."
+              ausschnitt:
+                west: -6
+                ost: 22
+                sued: 40
+                nord: 56
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte:
+              de: Karte Europas mit der Teilung von 843 und dem Reich Ottos von 962.
+              en: "Map of Europe with the division of 843 and Otto's empire of 962."
+        nojs:
+          de: "Zwei Karten. 843: Westfrankenreich, Mittelreich und Ostfrankenreich. 962: Westfrankenreich, Königreich Burgund und das Reich Ottos I. mit Ostfranken und Italien."
+          en: "Two maps. 843: West Frankish kingdom, Middle kingdom and East Frankish kingdom. 962: West Frankish kingdom, Kingdom of Burgundy and the empire of Otto I with East Francia and Italy."
+      - id: hrr-teilung
+        type: single-choice
+        text:
+          de: "Vergleiche die Karten von 843 und 962. Was ist neu?"
+          en: "Compare the maps of 843 and 962. What is new?"
+        options:
+          - text:
+              de: "Im Osten gibt es ein Reich, das auch Oberitalien umfasst."
+              en: In the east there is an empire that also includes northern Italy.
+            correct: true
+            info:
+              de: "Ja: Ottos Reich reicht über die Alpen nach Italien."
+              en: "Yes: Otto's empire reaches across the Alps into Italy."
+          - text:
+              de: Das Westfrankenreich hat Italien gewonnen.
+              en: The West Frankish kingdom has won Italy.
+            correct: false
+            info:
+              de: Das Westfrankenreich blieb westlich von Burgund.
+              en: The West Frankish kingdom stayed west of Burgundy.
+          - text:
+              de: Das Mittelreich besteht noch unverändert.
+              en: The Middle kingdom still exists unchanged.
+            correct: false
+            info:
+              de: Das Mittelreich ist zerfallen. Teile gingen an den Osten und an Burgund.
+              en: The Middle kingdom has broken up. Parts went to the east and to Burgundy.
+        explanation:
+          de: "Der Vergleich zweier Karten zeigt, was neu ist."
+          en: "Comparing two maps shows what is new."
+  - type: section
+    id: erklaerung
+    title:
+      de: Otto wird Kaiser
+      en: Otto becomes emperor
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das Ostfrankenreich.** Dort starben die Karolinger aus. Deshalb wählten die Herzöge, die mächtigsten Herren des Landes, den König. Ab 919 kamen die Könige aus Sachsen. Von etwa 924 bis 962 gab es im Westen auch keinen Kaiser.
+
+            **Der Sieg über die Ungarn.** Die Ungarn fielen immer wieder ins Land ein und raubten es aus. Der zweite König aus Sachsen, Otto I., besiegte sie 955 auf dem Lechfeld. Der Sieg brachte ihm großes Ansehen. Der Mönch Widukind berichtet, das Heer habe Otto dort zum Kaiser ausgerufen.
+
+            **Die Krönung.** Später wurde der Papst in Italien bedrängt und rief Otto zu Hilfe. 962 krönte er Otto in Rom zum **Kaiser**. Damit knüpfte Otto an Karl den Großen an. Als Kaiser war er zugleich der Schutzherr der Kirche.
+
+            **Der Name.** So entstand das Reich, das später **Heiliges Römisches Reich** hieß. „Römisch“ hieß es wegen des Kaisertitels, der an das alte Rom anknüpfte. „Heilig“ kam später dazu, zuerst unter Kaiser Friedrich I., genannt Barbarossa („Rotbart“), der im 12. Jahrhundert regierte. Er betonte so, dass sein Amt von Gott kommt. Das Reich bestand bis 1806.
+          en: |
+            **The East Frankish kingdom.** There the Carolingians died out. So the dukes, the most powerful lords of the country, elected the king. From 919 the kings came from Saxony. From about 924 to 962 there was also no emperor in the west.
+
+            **Victory over the Hungarians.** The Hungarians kept raiding and plundering the land. The second king from Saxony, Otto I, defeated them at the Lechfeld in 955. The victory won him great respect. The monk Widukind reports that the army proclaimed Otto emperor there.
+
+            **The coronation.** Later the pope was under pressure in Italy and called Otto to help. In 962 he crowned Otto **emperor** in Rome. In doing so Otto took up where Charlemagne had left off. As emperor he was also the protector of the Church.
+
+            **The name.** This is how the empire arose that was later called the **Holy Roman Empire**. It was called “Roman” because of the imperial title, which took up where ancient Rome had left off. “Holy” was added later, first under Emperor Frederick I, called Barbarossa (“Redbeard”), who ruled in the 12th century. In this way he stressed that his office came from God. The empire lasted until 1806.
+      - type: definition
+        term:
+          de: Heiliges Römisches Reich
+          en: Holy Roman Empire
+        explanation:
+          de: "Das Reich der Kaiser, die vom Papst in Rom gekrönt wurden, seit Otto dem Großen 962 bis 1806."
+          en: "The empire of the emperors crowned by the pope in Rome, from Otto the Great in 962 to 1806."
+      - type: definition
+        term:
+          de: Kaiser
+          en: Emperor
+        explanation:
+          de: "Der oberste Herrscher über mehrere Reiche. Seit Karl dem Großen wurde der Kaiser im Westen vom Papst gekrönt."
+          en: "The highest ruler over several kingdoms. In the west, from Charlemagne on, the emperor was crowned by the pope."
+      - type: text
+        text:
+          de: "Was nach der Schlacht geschah, erzählt Widukind so:"
+          en: "This is how Widukind tells what happened after the battle:"
+      - type: quote
+        text:
+          de: Das Heer rief den König nach dem Sieg zum Vater des Vaterlandes und zum Kaiser aus.
+          en: After the victory the army proclaimed the king father of the fatherland and emperor.
+        origin:
+          author:
+            de: Widukind von Corvey
+            en: Widukind of Corvey
+          work:
+            de: "Sachsengeschichte, Buch 3, Kapitel 49"
+            en: "History of the Saxons, book 3, chapter 49"
+          year:
+            de: um 968
+            en: about 968
+        source:
+          de: "eigene Übersetzung aus dem Lateinischen, sinngemäß und gekürzt"
+          en: "own translation from the Latin, by sense and shortened"
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: "Widukinds Text ist eine Quelle. Eine **Quelle** ist ein Zeugnis aus früherer Zeit, aus dem wir etwas erfahren. Otto und seine Nachfolger nennt man die **Ottonen**. Wer war Widukind, und wie stand er zu ihnen? Das zeigt das Quellenkärtchen. Die letzte Zeile fragt, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gedacht) oder eine **Tradition** (absichtlich für spätere Leser geschrieben)."
+          en: "Widukind's text is a source. A **source** is evidence from an earlier time that we can learn something from. Otto and his successors are called the **Ottonians**. Who was Widukind, and what was his attitude to them? The source card shows it. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose for later readers)."
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Widukind von Corvey
+          en: Source card for Widukind of Corvey
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: "Ein Satz aus der Sachsengeschichte: Das Heer ruft Otto nach dem Sieg zum Kaiser aus"
+              en: "A sentence from the history of the Saxons: the army proclaims Otto emperor after the victory"
+          - - de: Wer?
+              en: Who?
+            - de: "Widukind, Mönch im Kloster Corvey"
+              en: "Widukind, monk in the monastery of Corvey"
+          - - de: Wann?
+              en: When?
+            - de: "um 968, etwa 13 Jahre nach der Schlacht"
+              en: "about 968, around 13 years after the battle"
+          - - de: Für wen?
+              en: For whom?
+            - de: "Für die Ottonen, vor allem Ottos Tochter Mathilde"
+              en: "For the Ottonians, above all Otto's daughter Matilda"
+          - - de: Warum?
+              en: Why?
+            - de: Widukind wollte den Ruhm der Sachsen und ihrer Könige zeigen.
+              en: Widukind wanted to show the glory of the Saxons and their kings.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: absichtlich geschrieben, wohlwollend gegenüber den Ottonen"
+              en: "Intentional: written on purpose, favourable to the Ottonians"
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: hrr-reihenfolge
+        type: ordering
+        text:
+          de: "Bringe die Ereignisse in die richtige Reihenfolge, das Früheste zuerst."
+          en: "Put the events in the right order, the earliest first."
+        items:
+          - de: Karl der Große wird zum Kaiser gekrönt
+            en: Charlemagne is crowned emperor
+          - de: Die Söhne Ludwigs teilen das Reich
+            en: The sons of Louis divide the empire
+          - de: Otto I. besiegt die Ungarn auf dem Lechfeld
+            en: Otto I defeats the Hungarians at the Lechfeld
+          - de: Der Papst krönt Otto I. zum Kaiser
+            en: The pope crowns Otto I as emperor
+        explanation:
+          de: "800 Karl, 843 Teilung, 955 Lechfeld, 962 Kaiserkrönung Ottos."
+          en: "800 Charlemagne, 843 division, 955 Lechfeld, 962 Otto's imperial coronation."
+      - id: hrr-abstand
+        type: single-choice
+        text:
+          de: "Eine Mitschülerin sagt: „Von Karl bis 962 gab es im Westen ununterbrochen Kaiser.“ Stimmt das?"
+          en: "A classmate says: “From Charlemagne to 962 there were emperors in the west without a break.” Is that true?"
+        options:
+          - text:
+              de: "Ja, der Titel ging immer sofort an einen Nachfolger."
+              en: "Yes, the title always passed straight to a successor."
+            correct: false
+            info:
+              de: "Das stimmt nicht, es gab eine Lücke."
+              en: "That is not true, there was a gap."
+          - text:
+              de: "Nein, nach Karl verschwand der Titel und kam erst 1806 wieder."
+              en: "No, after Charlemagne the title vanished and came back only in 1806."
+            correct: false
+            info:
+              de: 1806 endete das Reich. Der Titel kam schon 962 durch Otto wieder.
+              en: In 1806 the empire ended. The title came back in 962 with Otto.
+          - text:
+              de: "Nein, von etwa 924 bis 962 war der Titel lange nicht besetzt."
+              en: "No, from about 924 to 962 the title was left empty for a long time."
+            correct: true
+            info:
+              de: "Ja, Otto erneuerte das Kaisertum nach einer Lücke."
+              en: "Yes, Otto renewed the emperorship after a gap."
+        explanation:
+          de: Das Kaisertum war nicht ununterbrochen. Otto knüpfte nach einer Lücke an Karl an.
+          en: The emperorship was not unbroken. Otto took up where Charlemagne left off after a gap.
+      - id: hrr-warum-roemisch
+        type: single-choice
+        text:
+          de: Warum hieß das Reich später „Römisch“ und „Heilig“?
+          en: Why was the empire later called “Roman” and “Holy”?
+        options:
+          - text:
+              de: "„Römisch“, weil der Kaiser von Rom aus regierte, „heilig“, weil der Papst dort wohnte."
+              en: "“Roman” because the emperor ruled from Rome, “holy” because the pope lived there."
+            correct: false
+            info:
+              de: Der Kaiser regierte nicht von Rom aus.
+              en: The emperor did not rule from Rome.
+          - text:
+              de: "„Römisch“ wegen des Kaisertitels, „heilig“, weil das Amt von Gott kam."
+              en: "“Roman” because of the imperial title, “holy” because the office came from God."
+            correct: true
+            info:
+              de: "Ja, „heilig“ kam erst später dazu und betont den Anspruch auf ein Amt von Gott."
+              en: "Yes, “holy” was added later and stresses the claim to an office from God."
+          - text:
+              de: "„Römisch“, weil die Menschen dort Latein sprachen, „heilig“, weil der Papst das Reich regierte."
+              en: "“Roman” because people there spoke Latin, “holy” because the pope ruled the empire."
+            correct: false
+            info:
+              de: "Nein. Es ging um den Kaisertitel, und regiert hat der Kaiser."
+              en: "No. It was about the imperial title, and the emperor ruled."
+        explanation:
+          de: "Der Name kam später, aber er zeigt die Verbindung von Kaisertum und Kirche."
+          en: "The name came later, but it shows the link between emperorship and Church."
+      - id: hrr-widukind
+        type: single-choice
+        text:
+          de: "Widukind schreibt, das Heer habe Otto 955 zum Kaiser ausgerufen. Was ist dabei zu beachten?"
+          en: Widukind writes that the army proclaimed Otto emperor in 955. What should you bear in mind?
+        options:
+          - text:
+              de: Er schrieb 13 Jahre später und wollte die Ottonen rühmen.
+              en: He wrote 13 years later and wanted to praise the Ottonians.
+            correct: true
+            info:
+              de: "Ja, das steht auf dem Kärtchen. Widukind schrieb wie ein Freund der Familie Ottos."
+              en: "Yes, the card says so. Widukind wrote as a friend of Otto's family."
+          - text:
+              de: Er war als Mönch beim Heer auf dem Lechfeld dabei.
+              en: As a monk he was with the army at the Lechfeld.
+            correct: false
+            info:
+              de: Davon ist nichts bekannt. Er lebte in Corvey.
+              en: Nothing of this is known. He lived at Corvey.
+          - text:
+              de: Er war ein Gegner der Ottonen und schrieb gegen sie.
+              en: He was an opponent of the Ottonians and wrote against them.
+            correct: false
+            info:
+              de: "Das Gegenteil trifft zu: Er schrieb wohlwollend für sie."
+              en: "The opposite is true: he wrote favourably for them."
+        explanation:
+          de: "Was in einer Quelle steht, hängt oft davon ab, wer sie schrieb und für wen."
+          en: "What a source says often depends on who wrote it and for whom."
+      - id: hrr-name
+        type: true-false
+        text:
+          de: Den Namen „Heiliges Römisches Reich“ gab es schon bei Ottos Krönung 962.
+          en: "The name “Holy Roman Empire” already existed at Otto's coronation in 962."
+        answer: false
+        explanation:
+          de: "Der Name kam erst später auf. Das Reich selbst geht aber auf Otto zurück."
+          en: "The name came into use only later. But the empire itself goes back to Otto."
+  - type: section
+    id: urteil
+    title:
+      de: Urteil zur Leitfrage
+      en: Verdict on the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Leitfrage lautete: **War Karl wirklich „der Große“, und warum wurde er Kaiser?**
+
+            **Was für „groß“ spricht.** Karl vergrößerte sein Reich stark. Er ordnete es mit Grafen und Königsboten. Deshalb nannten ihn viele „den Großen“.
+
+            **Was dagegen spricht.** Er führte seine Kriege mit Gewalt und zwang Menschen zur Taufe. Alkuins Brief zeigt, dass das schon damals kritisiert wurde.
+
+            **Warum er Kaiser wurde.** Der Papst brauchte einen Beschützer, und Karl war mächtig genug dafür. Karl wiederum gewann einen Titel, der ihn über andere Könige stellte. So wurden Kaisertum und Kirche miteinander verbunden.
+          en: |
+            The key question was: **Was Charlemagne really “the Great”, and why did he become emperor?**
+
+            **What speaks for “the Great”.** Charlemagne greatly enlarged his empire. He organised it with counts and royal envoys. So many called him “the Great”.
+
+            **What speaks against it.** He fought his wars with violence and forced people to be baptised. Alcuin's letter shows that this was criticised even then.
+
+            **Why he became emperor.** The pope needed a protector, and Charlemagne was powerful enough for that. Charlemagne in turn gained a title that placed him above other kings. In this way emperorship and Church became linked.
+      - id: hrr-urteil-belege
+        type: multiple-choice
+        text:
+          de: "Ein Urteil sagt: Karl war in vieler Hinsicht groß, führte aber Kriege mit Zwang, und er wurde Kaiser, weil der Papst einen Beschützer brauchte. Welche Aussagen belegen Teile dieses Urteils? Wähle alle."
+          en: "A verdict says: Charlemagne was great in many ways, but he fought wars by force, and he became emperor because the pope needed a protector. Which statements support parts of this verdict? Choose all."
+        options:
+          - text:
+              de: "Karl vergrößerte sein Reich vor allem durch Verträge, ohne Krieg."
+              en: "Charlemagne enlarged his empire mainly by treaties, without war."
+            correct: false
+            info:
+              de: "Das stimmt nicht: Er führte fast sein ganzes Leben Krieg."
+              en: "That is not true: he fought wars for almost his whole life."
+          - text:
+              de: Das Reich reichte 800 von der Spanischen Mark bis nach Italien und zu den Awaren.
+              en: In 800 the empire reached from the Spanish March to Italy and the Avars.
+            correct: true
+            info:
+              de: "Ja, das zeigt die Karte."
+              en: "Yes, the map shows this."
+          - text:
+              de: Alkuin kritisierte Zwangstaufen.
+              en: Alcuin criticised forced baptisms.
+            correct: true
+            info:
+              de: "Ja, das spricht gegen reines Lob."
+              en: "Yes, this speaks against pure praise."
+          - text:
+              de: Karl wurde im Jahr 800 vom Papst gekrönt.
+              en: Charlemagne was crowned by the pope in 800.
+            correct: true
+            info:
+              de: "Ja, das ist die Grundlage des Kaisertums."
+              en: "Yes, this is the basis of the emperorship."
+        explanation:
+          de: "Gute Urteile stützen sich auf mehrere Belege, auch auf solche, die nicht ins Bild passen."
+          en: "Good verdicts rest on several pieces of evidence, also on those that do not fit the picture."
+      - id: hrr-urteil-art
+        type: single-choice
+        text:
+          de: "Welches Urteil über Karl ist am besten begründet?"
+          en: "Which verdict on Charlemagne is best supported?"
+        options:
+          - text:
+              de: "Karl war groß, weil er viel aufbaute. Zwang gab es zwar, aber damals störte er niemanden."
+              en: "Charlemagne was great because he built up a lot. There was force, but at the time it troubled nobody."
+            correct: false
+            info:
+              de: "Alkuins Brief zeigt: Schon damals wurde Zwang kritisiert."
+              en: "Alcuin's letter shows that force was criticised even then."
+          - text:
+              de: "Karl war nicht groß, weil er Zwang nutzte. Was er aufbaute, zählt deshalb nicht."
+              en: "Charlemagne was not great because he used force. So what he built up does not count."
+            correct: false
+            info:
+              de: "Ein Urteil darf das Aufgebaute nicht einfach weglassen."
+              en: "A verdict cannot simply leave out what he built."
+          - text:
+              de: "Karl war in vielem groß, weil er viel aufbaute. Er nutzte aber auch Zwang, und das wurde kritisiert."
+              en: "Charlemagne was great in many ways because he built up a lot. But he also used force, and this was criticised."
+            correct: true
+            info:
+              de: "Ja. Dieses Urteil nennt beide Seiten und begründet sie."
+              en: "Yes. This verdict names both sides and gives reasons."
+        explanation:
+          de: "Ein gutes Urteil wägt ab: Was spricht dafür, was dagegen?"
+          en: "A good verdict weighs things up: what speaks for it, what against it?"
+      - type: open-task
+        id: hrr-kaiser-lage
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage von Papst Leo III. und von Karl dem Großen um das Jahr 800 war und was die beiden dazu brachte, sich miteinander zu verbünden."
+          en: "Describe in your own words the situation of Pope Leo III and of Charlemagne around the year 800, and what led the two of them to join forces."
+        points:
+          - text:
+              de: Der Papst war in Rom angegriffen worden und brauchte Schutz.
+              en: The pope had been attacked in Rome and needed protection.
+            source: /karl-und-kaisertum/kaiserkroenung/#einstieg
+          - text:
+              de: Karl herrschte über ein großes Reich mit Italien und konnte den Papst schützen.
+              en: Charlemagne ruled a large empire including Italy and could protect the pope.
+            source: /karl-und-kaisertum/kaiserkroenung/#einstieg
+          - text:
+              de: Durch die Krönung bekam Karl den Kaisertitel und damit einen höheren Rang.
+              en: Through the coronation Charlemagne gained the title of emperor and with it a higher rank.
+            source: /karl-und-kaisertum/kaiserkroenung/#quellen
+          - text:
+              de: "Du verbindest Lage und Handeln mit Wörtern wie „weil“ oder „deshalb“."
+              en: "You link situation and action with words such as “because” or “so”."
+            kind: form
+        solution:
+          de: |
+            Papst Leo III. war 799 in Rom von Gegnern angegriffen worden. Deshalb brauchte er Schutz und floh zu Karl. Karl war der mächtigste König im Westen, und auch Italien gehörte zu seinem Reich. Deshalb konnte er den Papst schützen.
+
+            An Weihnachten 800 krönte der Papst Karl zum Kaiser. So band er einen starken Beschützer an sich. Karl gewann einen Titel, der ihn über andere Könige stellte und auf eine Stufe mit dem Herrscher in Konstantinopel. Weil beide einen Vorteil hatten, verbündeten sie sich.
+          en: |
+            In 799 opponents had attacked Pope Leo III in Rome. So he needed protection and fled to Charlemagne. Charlemagne was the most powerful king in the west, and Italy also belonged to his empire. So he was able to protect the pope.
+
+            At Christmas 800 the pope crowned Charlemagne emperor. In this way he tied a strong protector to himself. Charlemagne gained a title that placed him above other kings and on a level with the ruler in Constantinople. Because both had an advantage, they joined forces.
+  - type: section
+    id: gegenwart
+    title:
+      de: "Und heute?"
+      en: "And today?"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Erinnerung an Karl.** In Aachen wird seit 1950 der **Karlspreis** verliehen. Er ehrt Menschen, die sich um Europa verdient gemacht haben. Manchmal nennt man Karl auch „Vater Europas“.
+
+            **Frage dich:** Was an dem Namen „Vater Europas“ passt zu Karl, und was verschweigt der Name? Denk an die Kriege gegen die Sachsen und an Alkuins Brief.
+          en: |
+            **Remembering Charlemagne.** In Aachen the **Charlemagne Prize** has been awarded since 1950. It honours people who have done great services to Europe. Sometimes Charlemagne is also called the “father of Europe”.
+
+            **Ask yourself:** what about the name “father of Europe” fits Charlemagne, and what does the name leave out? Think of the wars against the Saxons and of Alcuin's letter.

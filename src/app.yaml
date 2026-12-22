@@ -1,0 +1,38 @@
+format: 2
+strand: geschichte/mittelalter
+title:
+  de: Das Frankenreich und Karl der Große
+  en: The Frankish Empire and Charlemagne
+intro:
+  de: "Nach dem Ende des Weströmischen Reiches entstanden in seinen Gebieten neue Reiche. Eines davon war das Reich der Franken. Unter Karl dem Großen wurde es so mächtig, dass der Papst Karl im Jahr 800 zum Kaiser krönte. Hier liest du Quellen und vergleichst Karten. Dabei fragst du: Wer schreibt hier, wann und warum?"
+  en: "After the end of the Western Roman Empire, new kingdoms arose in its lands. One of them was the kingdom of the Franks. Under Charlemagne it grew so powerful that the pope crowned Charlemagne emperor in 800. Here you read sources and compare maps. As you do, you ask: who is writing here, when and why?"
+languages:
+  - de
+  - en
+chapters:
+  - nach-rom
+  - karl-und-kaisertum
+sources:
+  - title:
+      de: "Küsten der Karten: Natural Earth (gemeinfrei) über world-atlas (ISC)"
+      en: "Coastlines of the maps: Natural Earth (public domain) via world-atlas (ISC)"
+    url: "https://www.naturalearthdata.com/"
+  - title:
+      de: "Lernlandkarte Geschichte: Mittelalter"
+      en: "Learning map History: Middle Ages"
+    url: "https://lernapps.net/apps/map/geschichte/"
+scope:
+  text:
+    de: |
+      Die App erklärt auf einfache Weise, was nach dem Ende des Weströmischen Reiches kam: die Völkerwanderung, Chlodwig und die Taufe der Franken, den Weg zum Großreich unter den Karolingern, Karls Eroberungen und seine Herrschaft, die Kaiserkrönung 800 und die Entstehung des Heiligen Römischen Reiches unter Otto dem Großen. Die Lernenden vergleichen Karten, ordnen Quellen ein (wer, wann, warum) und unterscheiden Überrest, Tradition und spätere Darstellung. Jedes Kapitel hat eine Leitfrage und endet mit einem begründeten Urteil.
+    en: |
+      The app explains in a simple way what came after the end of the Western Roman Empire: the Migration Period, Clovis and the baptism of the Franks, the growth into a large empire under the Carolingians, Charlemagne's conquests and rule, the imperial coronation of 800 and the rise of the Holy Roman Empire under Otto the Great. Learners compare maps, assess sources (who, when, why) and tell apart relics, traditions and later representations. Each chapter has a key question and ends with a reasoned judgement.
+  out:
+    - de: "Ägypten, Griechenland und die Geschichte Roms bis zum Ende des Weströmischen Reiches, außer dem, was die Wiederholung nennt"
+      en: "Egypt, Greece and the history of Rome up to the end of the Western Roman Empire, beyond what the recap page mentions"
+    - de: "Die Entstehung und Ausbreitung des Islam"
+      en: "The rise and spread of Islam"
+    - de: "Das Lehnswesen"
+      en: "The feudal system"
+    - de: "Der Streit zwischen Kaiser und Papst im späteren Mittelalter"
+      en: "The conflict between emperor and pope later in the Middle Ages"

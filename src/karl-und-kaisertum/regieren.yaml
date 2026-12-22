@@ -1,0 +1,623 @@
+title:
+  de: Regieren ohne Hauptstadt
+  en: Ruling without a capital
+description:
+  de: "Wie Karl der Große sein riesiges Reich regierte, wozu er Pfalzen, Grafen und Königsboten brauchte und was Quellen über ihn berichten."
+  en: "How Charlemagne ruled his huge empire, why he needed palaces, counts and royal envoys, and what sources tell about him."
+competencies:
+  - karl-der-grosse
+scope:
+  de: |
+    Karls Reich war riesig, die Wege waren lang und Beamte gab es nicht überall. Lange hatte das Reich keine feste Hauptstadt: Der König reiste mit seinem Hof, um selbst Recht zu sprechen, Befehle zu geben und gesehen zu werden (Reisekönigtum). Er wohnte oft auf Pfalzen, großen Königshöfen, die den Hof versorgten; später blieb er meist in Aachen. In den Gegenden sprachen Grafen Recht, riefen zum Heer und zogen Abgaben ein; sie kamen meist aus dem Adel und schworen Treue. Königsboten, meist ein Weltlicher und ein Geistlicher, prüften die Grafen, hörten Klagen und brachten Befehle; danach berichteten sie dem König. Markgrafen verteidigten die Marken, Grenzgebiete. Die Befehle hießen Kapitularien; dafür förderte Karl Klöster und Schulen. Eine Quelle ist ein Zeugnis aus früherer Zeit, aus dem wir etwas erfahren. Einhard, der Karl kannte, beschreibt um 830 sein Aussehen und dass er spät und mit wenig Erfolg schreiben lernte; er wollte Karl ehren, was diese Schwäche glaubwürdiger macht, denn er hatte keinen Grund, sie zu erfinden. In der Urkunde von 797 zog Karl selbst den Strich im Monogramm, als Zeichen, dass der König sie angeordnet hat. Ein Silberdenar (812 bis 814) nennt ihn Kaiser. Dürers Bild von 1512/13 ist dagegen eine Darstellung, also später entstanden: Es zeigt, wie man sich Karl später vorstellte, nicht wie er aussah.
+  en: |
+    Charlemagne's empire was huge, journeys were long and there were not officials everywhere. For a long time the empire had no fixed capital: the king travelled with his court to judge cases himself, give orders and be seen (itinerant kingship). He often stayed at palaces, large royal estates that supplied the court; later he mostly stayed in Aachen. In the regions, counts judged cases, called men to the army and collected dues; they mostly came from the nobility and swore loyalty. Royal envoys, usually one layman and one cleric, checked the counts, heard complaints and brought orders; afterwards they reported to the king. Margraves defended the marches, border areas. The orders were called capitularies; for this Charlemagne supported monasteries and schools. A source is evidence from an earlier time that we can learn something from. Einhard, who knew Charlemagne, describes around 830 what he looked like and that he learned to write late and with little success; he wanted to honour Charlemagne, which makes this weakness more believable, because he had no reason to make it up. In the charter of 797 Charlemagne himself drew the stroke in the monogram, as a sign that the king had ordered it. A silver denarius (812 to 814) calls him emperor. Dürer's painting of 1512/13, by contrast, is an account, made later: it shows how people later imagined Charlemagne, not what he looked like.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wo regiert der König?
+      en: Where does the king rule?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dieser Seite kannst du erklären, wie Karl sein Reich regierte und verwaltete.
+
+            **Das Problem.** Karls Reich war riesig. Die Wege waren lang und die Straßen schlecht. Es gab auch nicht in jeder Stadt Beamte. Wer weit weg war, ließ sich deshalb schwer regieren.
+
+            **Die Lösung: reisen.** Lange hatte das Reich keine feste Hauptstadt. Der König zog mit seinem Hof von Ort zu Ort. So konnte er selbst Recht sprechen und Befehle geben, und die Menschen sahen ihn. Man nennt das **Reisekönigtum**. Erst später blieb Karl meist in Aachen.
+
+            **Unterwegs wohnen.** Der König hielt sich oft auf **Pfalzen** auf. Das waren große Königshöfe mit Saal, Kirche und Wirtschaftsgebäuden. Sie versorgten den Hof mit Essen. Waren die Vorräte aufgebraucht, zog der Hof weiter.
+
+            Wo lagen solche Orte? Suche die Punkte auf der Karte: Liegen diese Orte eher im Norden oder im Süden von Karls Reich?
+          en: |
+            After this page you can explain how Charlemagne ruled and administered his empire.
+
+            **The problem.** Charlemagne's empire was huge. Journeys were long and the roads were bad. Nor were there officials in every town. So places far away were hard to rule.
+
+            **The answer: travelling.** For a long time the empire had no fixed capital. The king moved with his court from place to place. In this way he could give judgment and orders himself, and people saw him. This is called a **travelling kingship**. Only later did Charlemagne stay mostly in Aachen.
+
+            **Living on the road.** The king often stayed at **palaces** (Pfalzen). These were large royal estates with a hall, a church and farm buildings. They supplied the court with food. When the stores were used up, the court moved on.
+
+            Where were such places? Find the dots on the map: are these places more in the north or in the south of Charlemagne's empire?
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: europa-grundkarte
+          gebiete:
+            data: europa-gebiete
+          orte:
+            data: europa-orte
+          start: pfalzen
+          staende:
+            - id: pfalzen
+              name:
+                de: "Orte, an denen Karl Hof hielt"
+                en: Places where Charlemagne held court
+              gebiete:
+                - frk768
+                - sachsen-fr
+                - bayern-fr
+                - italien774
+                - awarenmark
+                - spanische-mark
+              orte:
+                - aachen
+                - ingelheim
+                - worms
+                - paderborn
+                - regensburg
+                - nimwegen
+              satz:
+                de: "Einige Pfalzen und Orte Karls: Aachen, Ingelheim, Worms, Paderborn, Regensburg und Nimwegen. Das Beispiel zeigt keine bestimmte Reise."
+                en: "Some of Charlemagne's palaces and places: Aachen, Ingelheim, Worms, Paderborn, Regensburg and Nijmegen. The example does not show one particular journey."
+              ausschnitt:
+                west: -2
+                ost: 20
+                sued: 44
+                nord: 55
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: neu
+              en: new
+            neuLegende:
+              de: neu
+              en: new
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte:
+              de: Karte mit einigen Pfalzen Karls des Großen.
+              en: Map with some palaces of Charlemagne.
+        nojs:
+          de: "Karte des Reiches Karls um 800 mit den Orten Aachen, Ingelheim, Worms, Paderborn, Regensburg und Nimwegen."
+          en: "Map of Charlemagne's empire about 800 with the places Aachen, Ingelheim, Worms, Paderborn, Regensburg and Nijmegen."
+      - id: regieren-warum
+        type: single-choice
+        text:
+          de: Warum reiste der König mit seinem Hof umher?
+          en: Why did the king travel around with his court?
+        options:
+          - text:
+              de: Er konnte so überall selbst Recht sprechen und Befehle geben.
+              en: That way he could give judgment and orders himself everywhere.
+            correct: true
+            info:
+              de: "Ja. Ohne viele Beamte und gute Straßen war es am besten, wenn der König selbst da war."
+              en: "Yes. Without many officials and good roads, it was best if the king was there himself."
+          - text:
+              de: "Er musste sich in jeder Gegend neu zum König wählen lassen."
+              en: "He had to be elected king again in every region."
+            correct: false
+            info:
+              de: "Nein, er war schon König. Er reiste, um zu regieren."
+              en: "No, he was already king. He travelled in order to rule."
+          - text:
+              de: "Er suchte noch nach einem Ort, den er zur Hauptstadt machen konnte."
+              en: "He was still looking for a place to make his capital."
+            correct: false
+            info:
+              de: "Nein, er reiste, um zu regieren. Erst später blieb er meist in Aachen."
+              en: "No, he travelled in order to rule. Only later did he stay mostly in Aachen."
+        explanation:
+          de: "Aus der Ferne regierte es sich schwer. Deshalb kam der König zu den Menschen."
+          en: "Ruling from far away was hard. So the king came to the people."
+  - type: section
+    id: erklaerung
+    title:
+      de: Grafen und Königsboten
+      en: Counts and royal envoys
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Grafen.** Trotz aller Reisen konnte der König nicht überall sein. Recht sprechen musste aber überall jemand. Deshalb setzte Karl in jeder Gegend einen **Grafen** ein.
+
+            Der Graf sprach Recht, rief Männer zum Heer und trieb Abgaben ein. Das Gebiet eines Grafen heißt **Grafschaft**. Abgaben sind das, was die Menschen abliefern mussten, zum Beispiel einen Teil der Ernte.
+
+            Meist kam der Graf aus dem Adel, also aus den vornehmen und mächtigen Familien. Das Amt brachte ihm Macht und Ansehen. Dafür schwor er dem König Treue.
+
+            **Königsboten.** Die Grafen arbeiteten weit weg vom König. Manche konnten ihre Macht deshalb zum eigenen Vorteil nutzen. Um das zu verhindern, schickte Karl **Königsboten** los, meist zu zweit: einen Weltlichen, der nicht zur Kirche gehörte, und einen Geistlichen, also einen Mann der Kirche.
+
+            Die Boten prüften, wie der Graf Recht sprach und Abgaben einzog. Sie hörten Klagen und brachten Befehle des Königs mit. Danach berichteten sie dem König.
+
+            **Markgrafen.** An den Grenzen setzte Karl **Markgrafen** ein. Ein Markgraf verteidigte ein Grenzgebiet, eine **Mark**.
+
+            **Schreiben und Lesen.** Die Befehle wurden aufgeschrieben und in Kapitel eingeteilt. Man nennt sie **Kapitularien**. Dafür brauchte Karl Männer, die lesen und schreiben konnten. Deshalb förderte er Klöster und Schulen.
+          en: |
+            **Counts.** Even with all his travelling, the king could not be everywhere. But someone had to give judgment everywhere. So Charlemagne appointed a **count** in each region.
+
+            The count gave judgment, called men up for the army and collected dues. The area of a count is called a **county**. Dues are what people had to hand over, for example part of their harvest.
+
+            The count usually came from the nobility, that is, from the leading and powerful families. The office brought him power and respect. In return he swore loyalty to the king.
+
+            **Royal envoys.** The counts worked far away from the king. So some could use their power for their own benefit. To stop this, Charlemagne sent out **royal envoys**, usually in a pair: one layman, who did not belong to the Church, and one clergyman, a man of the Church.
+
+            The envoys checked how the count gave judgment and collected dues. They heard complaints and brought the king's orders with them. Afterwards they reported to the king.
+
+            **Margraves.** On the borders Charlemagne appointed **margraves**. A margrave defended a border area, a **march**.
+
+            **Writing and reading.** The orders were written down and divided into chapters. They are called **capitularies**. For this Charlemagne needed men who could read and write. So he supported monasteries and schools.
+      - type: definition
+        term:
+          de: Pfalz
+          en: Palace (Pfalz)
+        explanation:
+          de: "Ein großer Königshof, auf dem der reisende König mit seinem Hof Station machte."
+          en: A large royal estate where the travelling king stopped with his court.
+      - type: definition
+        term:
+          de: Graf
+          en: Count
+        explanation:
+          de: "Ein Mann, den der König in einer Gegend als Richter und Anführer einsetzte."
+          en: "A man whom the king appointed in a region as judge and leader."
+      - type: definition
+        term:
+          de: Königsbote
+          en: Royal envoy
+        explanation:
+          de: "Ein Gesandter des Königs, der die Grafen prüfte. Königsboten reisten meist zu zweit."
+          en: "An envoy of the king who checked the counts. Royal envoys usually travelled in a pair."
+      - type: definition
+        term:
+          de: Reisekönigtum
+          en: Travelling kingship
+        explanation:
+          de: "Ein König regiert, indem er mit seinem Hof von Ort zu Ort zieht."
+          en: "A king rules by moving with his court from place to place."
+      - type: definition
+        term:
+          de: Kapitularien
+          en: Capitularies
+        explanation:
+          de: "Aufgeschriebene Befehle des Königs, in Kapitel eingeteilt."
+          en: "Written orders of the king, divided into chapters."
+      - id: regieren-bote
+        type: single-choice
+        text:
+          de: Wozu schickte Karl Königsboten?
+          en: Why did Charlemagne send royal envoys?
+        options:
+          - text:
+              de: "Sie stellten für den König ein neues Heer auf."
+              en: "They raised a new army for the king."
+            correct: false
+            info:
+              de: "Das war Sache der Grafen, nicht der Boten."
+              en: "That was the counts' task, not the envoys'."
+          - text:
+              de: Sie prüften die Grafen und brachten Befehle des Königs.
+              en: "They checked the counts and brought the king's orders."
+            correct: true
+            info:
+              de: "Ja, so erfuhr der König auch, was weit weg von ihm geschah."
+              en: "Yes, so the king also learned what was happening far away from him."
+          - text:
+              de: "Sie zogen an Stelle der Grafen die Abgaben ein."
+              en: "They collected the dues in place of the counts."
+            correct: false
+            info:
+              de: "Nein, die Grafen zogen die Abgaben ein. Die Boten kontrollierten sie dabei."
+              en: "No, the counts collected the dues. The envoys checked how they did it."
+        explanation:
+          de: Königsboten waren die Augen und Ohren des Königs.
+          en: "Royal envoys were the king's eyes and ears."
+  - type: section
+    id: quelle
+    title:
+      de: Quelle oder Darstellung?
+      en: Source or account?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wie war Karl als Mensch und als Herrscher? Darüber geben drei **Quellen** Auskunft: Einhards Lebensbeschreibung, eine Urkunde und eine Münze. Eine **Quelle** ist ein Zeugnis aus früherer Zeit, aus dem wir etwas erfahren.
+
+            Daneben siehst du eine **Darstellung**. Eine **Darstellung** entsteht später: Jemand, der nicht dabei war, rekonstruiert die frühere Zeit oder stellt sie sich vor, zum Beispiel Forschende von heute oder ein Maler Jahrhunderte danach.
+
+            Albrecht Dürer malte Karl 1512/13, fast 700 Jahre nach Karls Tod. Er malte ihn mit Krone und **Reichsapfel**, einer Kugel mit Kreuz als Zeichen der Herrschaft. Das Bild zeigt, wie man sich Karl damals vorstellte, nicht wie er wirklich aussah.
+          en: |
+            What was Charlemagne like as a person and as a ruler? Three **sources** tell us about this: Einhard's life of Charlemagne, a charter and a coin. A **source** is evidence from an earlier time that we can learn something from.
+
+            Next to them you see an **account**. An **account** is made later: someone who was not there reconstructs or imagines the earlier time, for example a researcher today or a painter centuries afterwards.
+
+            Albrecht Dürer painted Charlemagne in 1512/13, almost 700 years after Charlemagne's death. He painted him with a crown and an **orb**, a ball with a cross that stands for power. The picture shows how people then imagined Charlemagne, not what he really looked like.
+      - type: figure
+        image: images/karl-duerer-bildnis.jpg
+        alt:
+          de: Ganzfigurenporträt eines bärtigen Herrschers mit Krone, prunkvollem Goldmantel, Schwert und Reichsapfel vor dunklem Hintergrund.
+          en: Portrait of a bearded ruler with crown, richly decorated golden cloak, sword and orb against a dark background.
+        caption:
+          de: "Darstellung: Karl der Große, gemalt von Albrecht Dürer 1512/13, fast 700 Jahre nach seinem Tod."
+          en: "Account: Charlemagne, painted by Albrecht Dürer in 1512/13, almost 700 years after his death."
+        source: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Emperor_Charlemagne_-_WGA06998.jpg
+        author: Albrecht Dürer
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "**Einhard** war ein Gelehrter an Karls Hof. Nach Karls Tod beschrieb er dessen Leben:"
+          en: "**Einhard** was a scholar at Charlemagne's court. After Charlemagne's death he described his life:"
+      - type: quote
+        text:
+          de: "Er war kräftig und hoch gewachsen, die Augen groß und lebhaft. Seine Stimme war hell, passte aber nicht ganz zu seiner Gestalt. Er bemühte sich auch, das Schreiben zu lernen, und hatte Täfelchen unter dem Kopfkissen. Doch er fing zu spät an, und es gelang ihm wenig."
+          en: "He was strong and tall, with large and lively eyes. His voice was clear but did not quite suit his build. He also tried to learn to write and kept tablets under his pillow. But he started too late, and he had little success."
+        origin:
+          author:
+            de: Einhard
+            en: Einhard
+          work:
+            de: "Das Leben Karls des Großen, Kapitel 22 und 25"
+            en: "The Life of Charlemagne, chapters 22 and 25"
+          year:
+            de: um 830
+            en: about 830
+        source:
+          de: "Nacherzählung nach dem lateinischen Original, eigene Übersetzung, stark gekürzt"
+          en: "retelling after the Latin original, own translation, much shortened"
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: "Wie gut kannte Einhard Karl, und wozu schrieb er? Das zeigt das Quellenkärtchen. Die letzte Zeile fragt, ob die Quelle ein **Überrest** ist (nicht für spätere Leser gedacht) oder eine **Tradition** (absichtlich für spätere Leser geschrieben)."
+          en: "How well did Einhard know Charlemagne, and why did he write? The source card shows it. The last row asks whether the source is **unintentional** (not meant for later readers) or **intentional** (written on purpose for later readers)."
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Einhard
+          en: Source card for Einhard
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Abschnitt aus der Lebensbeschreibung Karls des Großen (Aussehen und Schreiben)
+              en: A section from the life of Charlemagne (his looks and his writing)
+          - - de: Wer?
+              en: Who?
+            - de: "Einhard, ein Gelehrter am Hof, der Karl gut kannte"
+              en: "Einhard, a scholar at the court who knew Charlemagne well"
+          - - de: Wann?
+              en: When?
+            - de: "um 830, etwa 15 Jahre nach Karls Tod"
+              en: "about 830, around 15 years after Charlemagne's death"
+          - - de: Für wen?
+              en: For whom?
+            - de: "Für gebildete Leser, vor allem am Hof seiner Nachfolger"
+              en: "For educated readers, mainly at the court of his successors"
+          - - de: Warum?
+              en: Why?
+            - de: "Einhard wollte Karl ehren. Als Vorbild nahm er die Lebensbeschreibungen römischer Kaiser."
+              en: "Einhard wanted to honour Charlemagne. He took the biographies of Roman emperors as his model."
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: absichtlich geschrieben, aber von einem, der Karl persönlich kannte"
+              en: "Intentional: written on purpose, but by someone who knew Charlemagne personally"
+      - type: text
+        text:
+          de: "Einhard will Karl ehren und nennt trotzdem eine Schwäche. Was nicht zur Absicht eines Verfassers passt, ist eher glaubwürdig. Denn er hatte keinen Grund, es zu erfinden."
+          en: "Einhard wants to honour Charlemagne and still names a weakness. What does not fit an author's aim is more believable, because he had no reason to make it up."
+      - type: text
+        text:
+          de: "**Eine Urkunde** ist ein Schriftstück, das zum Beispiel eine Anordnung festhält. Karls Urkunden trugen sein **Monogramm**, ein Zeichen aus den Buchstaben seines Namens."
+          en: "**A charter** is a written document that records, for example, an order. Charlemagne's charters carried his **monogram**, a sign made of the letters of his name."
+      - type: figure
+        image: images/karl-urkunde-797.jpg
+        alt:
+          de: Beschriftetes Pergament mit brauner Tinte, unten in der Mitte ein verschlungenes Monogramm und ein Kreuz.
+          en: Parchment written in brown ink, with an interlaced monogram and a cross at the bottom centre.
+        caption:
+          de: "Quelle: Urkunde Karls des Großen von 797 mit dem Monogramm des Herrschers. Den Strich in der Mitte zog Karl selbst."
+          en: "Source: charter of Charlemagne from 797 with the ruler's monogram. Charlemagne drew the stroke in the middle himself."
+        source: https://commons.wikimedia.org/wiki/File:Dipl%C3%B4me_de_Charlemagne_donn%C3%A9_le_31_mars_797._-_Archives_Nationales_-_AE-II-42.jpg
+        author: Königliche Kanzlei Karls des Großen; Foto Archives nationales (Paris)
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wozu diente diese Urkunde? Das Quellenkärtchen erklärt es."
+          en: "What was this charter for? The source card explains it."
+      - type: table
+        caption:
+          de: Quellenkärtchen zur Urkunde von 797
+          en: Source card for the charter of 797
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: "Eine Urkunde Karls mit seinem Monogramm, mit dem er zeigte, dass sie echt ist"
+              en: A charter of Charlemagne with his monogram, with which he showed that it was genuine
+          - - de: Wer?
+              en: Who?
+            - de: "Karl selbst zog den Strich in der Mitte, der Schreiber schrieb den Rest"
+              en: "Charlemagne himself drew the stroke in the middle, the scribe wrote the rest"
+          - - de: Wann?
+              en: When?
+            - de: "31. März 797"
+              en: 31 March 797
+          - - de: Für wen?
+              en: For whom?
+            - de: "Für die, die die Urkunde lasen und danach handelten"
+              en: For those who read the charter and acted on it
+          - - de: Warum?
+              en: Why?
+            - de: "Die Urkunde sollte beweisen: Der König hat es angeordnet."
+              en: "The charter was meant to prove: the king ordered this."
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Überrest: ein Rechtsdokument für den Alltag des Reiches"
+              en: "Unintentional: a legal document for the everyday running of the empire"
+      - type: text
+        text:
+          de: "**Eine Münze** ging durch viele Hände. Deshalb eignete sie sich, um zu zeigen, wer herrschte."
+          en: "**A coin** passed through many hands. So it was a good way of showing who ruled."
+      - type: text
+        text:
+          de: |
+            **Quelle: ein Silberdenar Karls.** Ein Denar ist eine kleine Silbermünze. Auf dieser sieht man den Kopf eines Mannes von der Seite. Er trägt einen Kranz aus Lorbeerblättern. Ringsum steht in lateinischen Buchstaben **KAROLVS IMP AVG**. KAROLVS heißt Karl (das V steht für U). IMP AVG ist die Abkürzung für „imperator augustus“, einen Titel der römischen Kaiser. Die Münze nennt Karl also Kaiser.
+
+            [Die Münze auf Wikimedia Commons ansehen](https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg) (externe Seite)
+          en: |
+            **Source: a silver denarius of Charlemagne.** A denarius is a small silver coin. This one shows the head of a man from the side. He wears a wreath of laurel leaves. Around it, in Latin letters, is **KAROLVS IMP AVG**. KAROLVS means Charles (the V stands for U). IMP AVG is short for “imperator augustus”, a title of the Roman emperors. So the coin calls Charlemagne emperor.
+
+            [See the coin on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg) (external site)
+      - type: text
+        text:
+          de: "Was verrät die Münze, und für wen war sie gemacht? Das steht auf dem Quellenkärtchen."
+          en: "What does the coin reveal, and whom was it made for? The source card tells you."
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Denar
+          en: Source card for the denarius
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Eine Silbermünze mit Karls Kopf und dem Kaisertitel
+              en: A silver coin with Charlemagne's head and the imperial title
+          - - de: Wer?
+              en: Who?
+            - de: "Die Münzstätte in Mainz, also die Werkstatt, die dort Münzen prägte, im Auftrag des Kaisers"
+              en: "The mint at Mainz, the workshop that made coins there, on behalf of the emperor"
+          - - de: Wann?
+              en: When?
+            - de: "812 bis 814, nach der Kaiserkrönung"
+              en: "812 to 814, after the imperial coronation"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für alle, die damit zahlten
+              en: For everybody who paid with it
+          - - de: Warum?
+              en: Why?
+            - de: "Die Münze sollte allen zeigen, wer regiert und welchen Titel er hat."
+              en: "The coin was meant to show everybody who ruled and what title he had."
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Überrest: eine Münze für den Alltag, nicht für spätere Leser"
+              en: "Unintentional: a coin for everyday use, not for later readers"
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - id: regieren-aemter
+        type: matching
+        text:
+          de: Wer macht was? Ordne zu.
+          en: Who does what? Match.
+        pairs:
+          - left:
+              de: König
+              en: King
+            right:
+              de: reist von Pfalz zu Pfalz und spricht Recht
+              en: travels from palace to palace and gives judgment
+          - left:
+              de: Graf
+              en: Count
+            right:
+              de: spricht Recht in seiner Gegend und ruft Männer zum Heer
+              en: gives judgment in his region and calls men up for the army
+          - left:
+              de: Königsbote
+              en: Royal envoy
+            right:
+              de: prüft die Grafen und bringt Befehle
+              en: checks the counts and brings orders
+          - left:
+              de: Markgraf
+              en: Margrave
+            right:
+              de: schützt ein Grenzgebiet
+              en: defends a border area
+        explanation:
+          de: "Der König gibt Befehle. Der Graf führt sie in seiner Gegend aus, und der Bote prüft ihn dabei. Der Markgraf schützt die Grenze."
+          en: "The king gives orders. The count carries them out in his region, and the envoy checks him. The margrave defends the border."
+      - id: regieren-bote-ablauf
+        type: ordering
+        text:
+          de: So arbeitet ein Königsbote. Bringe die Schritte in die richtige Reihenfolge.
+          en: This is how a royal envoy works. Put the steps in the right order.
+        items:
+          - de: Der König sendet zwei Königsboten aus
+            en: The king sends out two royal envoys
+          - de: Die Boten reisen in eine Grafschaft
+            en: The envoys travel to a county
+          - de: Sie prüfen Gericht und Abgaben des Grafen
+            en: "They check the count's court and dues"
+          - de: "Sie berichten dem König, was sie gefunden haben"
+            en: They report to the king what they have found
+        explanation:
+          de: "So erfuhr der König, was in Gegenden geschah, die er nicht selbst besuchen konnte."
+          en: "This is how the king learned what happened in regions he could not visit himself."
+      - id: regieren-bote-graf
+        type: true-false
+        text:
+          de: "Königsboten waren Grafen, die ihre eigene Grafschaft kontrollierten."
+          en: Royal envoys were counts who checked their own county.
+        answer: false
+        explanation:
+          de: "Königsboten kamen von außen, meist zu zweit, und prüften die Grafen."
+          en: "Royal envoys came from outside, usually in a pair, and checked the counts."
+      - id: regieren-schreiben
+        type: single-choice
+        text:
+          de: "Einhard schreibt, Karl habe nie gut schreiben gelernt. Was macht die Stelle glaubwürdig?"
+          en: Einhard writes that Charlemagne never learned to write well. What makes the passage believable?
+        options:
+          - text:
+              de: Viele spätere Bücher schreiben es genauso.
+              en: Many later books write it in the same way.
+            correct: false
+            info:
+              de: Spätere Bücher stützen sich oft auf Einhard.
+              en: Later books often rest on Einhard. They are not a second piece of evidence.
+          - text:
+              de: "Sie nennt eine Schwäche Karls, obwohl Einhard ihn ehren will."
+              en: It names a weakness of Charlemagne although Einhard wants to honour him.
+            correct: true
+            info:
+              de: "Ja. Wer jemanden ehren will, erfindet kaum eine Schwäche."
+              en: "Yes. Someone who wants to honour a person is unlikely to make up a weakness."
+          - text:
+              de: "Einhard kannte Karl, also kann er sich nicht irren."
+              en: "Einhard knew Charlemagne, so he cannot be wrong."
+            correct: false
+            info:
+              de: Auch Augenzeugen irren sich.
+              en: Even a witness can be wrong or leave things out.
+        explanation:
+          de: "Bei einer Quelle fragst du: Was wollte der Verfasser? Und was steht darin, das nicht zu dieser Absicht passt?"
+          en: "With a source you ask: what did the author want? And what does it contain that does not fit this aim?"
+      - id: regieren-monogramm
+        type: single-choice
+        text:
+          de: Karl zog den Strich in der Mitte seines Monogramms selbst. Wofür war das Monogramm in Urkunden gedacht?
+          en: Charlemagne drew the stroke in the middle of his monogram himself. What was the monogram in charters for?
+        options:
+          - text:
+              de: "Es sollte zeigen, dass der König die Urkunde angeordnet hat."
+              en: It was meant to show that the king had ordered the charter.
+            correct: true
+            info:
+              de: "Ja, es ersetzte die Unterschrift."
+              en: "Yes, it took the place of a signature."
+          - text:
+              de: "Es zeigt, wie gut Karl mit der Feder umgehen konnte."
+              en: It shows how well Charlemagne could handle a pen.
+            correct: false
+            info:
+              de: Karl schrieb schlecht. Darum zog er nur den Strich.
+              en: Charlemagne wrote badly. That is why he drew only the stroke.
+          - text:
+              de: "Es sollte die Urkunde schöner machen, damit man sie aufhob."
+              en: "It was meant to make the charter more beautiful so that people kept it."
+            correct: false
+            info:
+              de: Es war ein Zeichen auf Pergament, dass die Urkunde echt ist.
+              en: It was a mark on parchment showing that the charter was genuine.
+        explanation:
+          de: "Das Monogramm ist ein Überrest: ein Zeichen aus dem Alltag der Verwaltung, nicht für spätere Leser gemacht."
+          en: "The monogram is an unintentional source: a mark from everyday administration, not made for later readers."
+      - id: regieren-darstellung
+        type: single-choice
+        text:
+          de: "Albrecht Dürer hat Karl den Großen mit Krone und Reichsapfel gemalt. Was können wir aus diesem Bild erfahren?"
+          en: "Albrecht Dürer painted Charlemagne with a crown and orb. What can we learn from this picture?"
+        options:
+          - text:
+              de: "Wie Karl aussah, weil Dürer ein sehr genauer Maler war."
+              en: "What Charlemagne looked like, because Dürer was a very exact painter."
+            correct: false
+            info:
+              de: "Dürer hat Karl nie gesehen."
+              en: "Dürer never saw Charlemagne."
+          - text:
+              de: "Wie man sich Karl lange nach seinem Tod vorstellte."
+              en: "How people imagined Charlemagne long after his death."
+            correct: true
+            info:
+              de: "Ja. Dürers Bild ist eine Darstellung, keine Quelle für Karls Aussehen."
+              en: "Yes. Dürer's picture is an account, not a source for Charlemagne's looks."
+          - text:
+              de: "Welche Krone Karl trug, weil Herrscher ihre Kronen vererbten."
+              en: "Which crown Charlemagne wore, because rulers passed their crowns on."
+            correct: false
+            info:
+              de: "Das Bild entstand viel zu spät, um das zu belegen."
+              en: "The picture was made far too late to prove that."
+        explanation:
+          de: "Aus einer Darstellung erfährst du, wie sich spätere Menschen die Vergangenheit vorstellen."
+          en: "An account tells you how later people imagine the past."
+      - id: regieren-reisen
+        type: multiple-choice
+        text:
+          de: "Was spricht dafür, dass Karl ein Reisekönig war? Wähle alle Gründe."
+          en: What speaks for Charlemagne having been a travelling king? Choose all reasons.
+        options:
+          - text:
+              de: Die Pfalzen lieferten Essen für den Hof.
+              en: The palaces supplied food for the court.
+            correct: true
+            info:
+              de: "Ja, man zog weiter, wenn die Vorräte aufgebraucht waren."
+              en: "Yes, you moved on when the stores were used up."
+          - text:
+              de: "Jede Pfalz gehörte einem Grafen, den der König besuchen musste."
+              en: "Each palace belonged to a count whom the king had to visit."
+            correct: false
+            info:
+              de: "Die Pfalzen waren Königshöfe, keine Höfe der Grafen."
+              en: "The palaces were royal estates, not estates of the counts."
+          - text:
+              de: Das Reich hatte keine festen Beamten in jeder Stadt.
+              en: The empire had no fixed officials in every town.
+            correct: true
+            info:
+              de: "Ja, der König musste selbst kommen."
+              en: "Yes, the king had to come himself."
+        explanation:
+          de: "Der Hof ernährte sich von den Gütern des Reiches. Das Reich war riesig, die Verwaltung dünn."
+          en: The court lived off the estates of the empire. The empire was huge and the administration thin.
